@@ -76,8 +76,26 @@ rolling counter for the month beginning at `cycleStart`.
 ]
 ```
 
-Holdings, cash reserve, asset history, and the long-term rolling counter are
-calculated from these records.
+Holdings, cash reserve, and asset history are calculated from these records.
+They do not drive the long-term rolling counter.
+
+### `data/long-term-valuations.json`
+
+Record the long-term account's total valuation on the first day of each
+month. The latest valuation drives the long-term rolling counter at a 10%
+annual rate until a newer valuation replaces it:
+
+```json
+[
+  {
+    "id": "2026-12-01",
+    "date": "2026-12-01",
+    "title": "December 2026",
+    "valuation": 91250,
+    "notes": ""
+  }
+]
+```
 
 ### `data/financial-statements.json`
 
