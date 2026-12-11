@@ -262,7 +262,7 @@
         '<th>Date</th><th>Record</th><th class="num">Shares</th><th class="num">Amount</th>') + '</section>');
       return;
     }
-    setHeader('Equity Holdings', '#/long-term', []);
+    setHeader('Equity Holdings', '#/long-term', [{label:'Equity Holdings',href:'#/long-term/equity-holdings'},{label:'Cash & Purchases',href:'#/long-term/cash-and-purchases'},{label:'Financial Statements',href:'#/long-term/financial-statements'}]);
     var rows = agg.holdings.map(function (holding) {
       var pct = agg.totalEquity > 0 ? holding.value / agg.totalEquity * 100 : 0;
       var avg = holding.shares > 0 ? money(holding.value / holding.shares) : '—';
@@ -319,7 +319,7 @@
         setHeader('Daily Log', '#/short-term/daily-log', []);
         renderPanel(daily ? dailyDetail(daily) : emptyPanel('The requested page could not be found.'));
       } else {
-        setHeader('Daily Log', '#/short-term', []);
+        setHeader('Daily Log', '#/short-term', [{label:'Daily Log',href:'#/short-term/daily-log'},{label:'Monthly Report',href:'#/short-term/monthly-report'},{label:'Financial Statements',href:'#/short-term/financial-statements'}]);
         var dailyRows = state.daily.slice().sort(byDateDesc).map(function (record) {
           var trades = (record.trades || []).map(function (t) {
             return esc(t.symbol || '—') + (t.note ? ' ' + esc(t.note) : '') +
@@ -341,7 +341,7 @@
         setHeader('Monthly Report', '#/short-term/monthly-report', []);
         renderPanel(monthly ? monthlyDetail(monthly) : emptyPanel('The requested page could not be found.'));
       } else {
-        setHeader('Monthly Report', '#/short-term', []);
+        setHeader('Monthly Report', '#/short-term', [{label:'Daily Log',href:'#/short-term/daily-log'},{label:'Monthly Report',href:'#/short-term/monthly-report'},{label:'Financial Statements',href:'#/short-term/financial-statements'}]);
         var monthlyRows = state.monthly.slice().sort(byDateDesc).map(function (r) {
           var ret = num(r.beginningPrincipal) > 0 && num(r.monthlyPnl) !== null
             ? '<tr><td>Net Return</td><td class="num ' + pnlClass(r.monthlyPnl) + '">' + (r.monthlyPnl >= 0 ? '+' : '') + (r.monthlyPnl / r.beginningPrincipal * 100).toFixed(2) + '%</td></tr>' : '';
@@ -361,7 +361,7 @@
         setHeader('Cash & Purchases', '#/long-term/cash-and-purchases', []);
         renderPanel(cash ? cashDetail(cash) : emptyPanel('The requested page could not be found.'));
       } else {
-        setHeader('Cash & Purchases', '#/long-term', []);
+        setHeader('Cash & Purchases', '#/long-term', [{label:'Equity Holdings',href:'#/long-term/equity-holdings'},{label:'Cash & Purchases',href:'#/long-term/cash-and-purchases'},{label:'Financial Statements',href:'#/long-term/financial-statements'}]);
         var cashBal = 0;
         var totalDebit = 0;
         var totalCredit = 0;
@@ -381,7 +381,7 @@
       return;
     }
     if (page === 'financial-statements' && (section === 'short-term' || section === 'long-term')) {
-      setHeader((section === 'short-term' ? 'Short-Term' : 'Long-Term') + ' Financial Statements', '#/' + section, []);
+      setHeader((section === 'short-term' ? 'Short-Term' : 'Long-Term') + ' Financial Statements', '#/' + section, section === 'short-term' ? [{label:'Daily Log',href:'#/short-term/daily-log'},{label:'Monthly Report',href:'#/short-term/monthly-report'},{label:'Financial Statements',href:'#/short-term/financial-statements'}] : [{label:'Equity Holdings',href:'#/long-term/equity-holdings'},{label:'Cash & Purchases',href:'#/long-term/cash-and-purchases'},{label:'Financial Statements',href:'#/long-term/financial-statements'}]);
       var sRows = '';
       function head(t){return '<tr class="stmt-head"><td colspan="2">'+t+'</td></tr>';}
       function line(label,val,cls){return '<tr><td>'+label+'</td><td class="num '+(cls||'')+'">'+val+'</td></tr>';}
@@ -448,7 +448,7 @@
           return rows;
         }).join('');
       }
-      renderPanel(sRows ? '<section class="panel">' + table(sRows) + '</section>' : emptyPanel('No records yet.'));
+      renderPanel(sRows ? '<section class="panel">' + table(sRows) + '<p class="empty-state">All amounts in USD. Valuations are month-end snapshots; the rolling homepage figure is an estimate between statements. Cost basis: FIFO.</p></section>' : emptyPanel('No records yet.'));
       return;
     }
     if (section === 'long-term' && page === 'equity-holdings') {
