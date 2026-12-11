@@ -390,17 +390,27 @@
           months[key] = months[key] || { date: dateOf(x), title:titleOf(x), inflow: 0, bought: 0, valuation: null };
           months[key].valuation = x.valuation;
         });
-        var balance = 0, cost = 0;
+        var balance = 0, cost = 0, contrib = 0;
         sRows = Object.keys(months).sort().map(function (key) {
           var m = months[key];
-          balance += m.inflow - m.bought; cost += m.bought;
-          m.balance = balance; m.cost = cost;
+          balance += m.inflow - m.bought; cost += m.bought; contrib += m.inflow;
+          m.balance = balance; m.cost = cost; m.contrib = contrib;
           return m;
         }).reverse().flatMap(function (m) {
           var rows=[head(esc(m.title)),head('Balance Sheet'),
             line('Cash and Cash Equivalents',money(m.balance)),
             line('Investments, at Cost',money(m.cost))];
           if (num(m.valuation) !== null) rows.push('<tr class="total-row"><td>Total Assets (Valuation)</td><td class="num">'+money(m.valuation)+'</td></tr>');
+          rows.push(head('Liabilities'));
+          rows.push(line('Total Liabilities',money(0)));
+          rows.push(head('Equity'));
+          rows.push(line('Capital Contributions (Cumulative)',money(m.contrib)));
+          if (num(m.valuation) !== null) rows.push(line('Retained Earnings / Unrealized Gain',signedMoney(num(m.valuation)-m.contrib),pnlClass(num(m.valuation)-m.contrib)));
+          if (num(m.valuation) !== null) rows.push('<tr class="total-row"><td>Total Liabilities and Equity</td><td class="num">'+money(m.valuation)+'</td></tr>');
+          rows.push(head('Statement of Income'));
+          rows.push(line('Dividends and Interest',money(0)));
+          rows.push(line('Realized Gains / (Losses)',money(0)));
+          if (num(m.valuation) !== null) rows.push(line('Unrealized Gains / (Losses)',signedMoney(num(m.valuation)-m.balance-m.cost),pnlClass(num(m.valuation)-m.balance-m.cost)));
           rows.push(head('Statement of Cash Flows'));
           if (m.inflow) rows.push(line('Capital Contributions','+'+money(m.inflow),'pnl-pos'));
           if (m.bought) rows.push(line('Purchases of Investments','-'+money(m.bought),'pnl-neg'));
