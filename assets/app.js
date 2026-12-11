@@ -362,16 +362,28 @@
       return;
     }
     if (page === 'financial-statements' && (section === 'short-term' || section === 'long-term')) {
-      var records = section === 'short-term' ? state.statements.shortTerm : state.statements.longTerm;
-      var base = section + '/financial-statements';
-      if (id) {
-        var statement = findRecord(records, id);
-        setHeader('Financial Statements', '#/' + base, []);
-        renderPanel(statement ? statementDetail(statement) : emptyPanel('The requested page could not be found.'));
+      setHeader('Financial Statements', '#/' + section, []);
+      var sRows = '';
+      if (section === 'short-term') {
+        sRows = state.monthly.slice().sort(byDateDesc).flatMap(function (r) {
+          var rows = ['<tr><td>' + esc(dateOf(r)) + '</td><td>Beginning Principal</td><td class="num">' + money(r.beginningPrincipal) + '</td></tr>',
+            '<tr><td>' + esc(dateOf(r)) + '</td><td>Monthly P&amp;L</td><td class="num ' + pnlClass(r.monthlyPnl) + '">' + signedMoney(r.monthlyPnl) + '</td></tr>'];
+          if (num(r.transferredToLongTerm)) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Transferred to Long-Term</td><td class="num pnl-neg">-' + money(r.transferredToLongTerm) + '</td></tr>');
+          if (num(r.retainedPrincipal) !== null) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Retained Principal</td><td class="num">' + money(r.retainedPrincipal) + '</td></tr>');
+          return rows;
+        }).join('');
       } else {
-        setHeader('Financial Statements', '#/' + section, []);
-        renderPanel(listPanel(records, base, 'No posts published in this category yet.'));
+        sRows = state.cash.slice().sort(byDateDesc).flatMap(function (r) {
+          var bought = (r.items || []).reduce(function (s, i) { return s + (num(i.amount) || 0); }, 0);
+          var rows = ['<tr><td>' + esc(dateOf(r)) + '</td><td>Cash Inflow</td><td class="num pnl-pos">+' + money(r.cashInflow) + '</td></tr>',
+            '<tr><td>' + esc(dateOf(r)) + '</td><td>Purchases</td><td class="num pnl-neg">-' + money(bought) + '</td></tr>',
+            '<tr><td>' + esc(dateOf(r)) + '</td><td>Net Cash</td><td class="num">' + money((num(r.cashInflow) || 0) - bought) + '</td></tr>'];
+          var v = state.valuations.filter(function (x) { return String(dateOf(x)).slice(0, 7) === String(dateOf(r)).slice(0, 7); })[0];
+          if (v) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Valuation</td><td class="num">' + money(v.valuation) + '</td></tr>');
+          return rows;
+        }).join('');
       }
+      renderPanel(sRows ? '<section class="panel">' + table(sRows) + '</section>' : emptyPanel('No records yet.'));
       return;
     }
     if (section === 'long-term' && page === 'equity-holdings') {
