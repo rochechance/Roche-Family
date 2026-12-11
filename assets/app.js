@@ -362,7 +362,7 @@
       return;
     }
     if (page === 'financial-statements' && (section === 'short-term' || section === 'long-term')) {
-      setHeader('Financial Statements', '#/' + section, []);
+      setHeader((section === 'short-term' ? 'Short-Term' : 'Long-Term') + ' Financial Statements', '#/' + section, []);
       var sRows = '';
       if (section === 'short-term') {
         sRows = state.monthly.slice().sort(byDateDesc).flatMap(function (r) {
