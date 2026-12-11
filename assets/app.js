@@ -267,18 +267,18 @@
       var pct = agg.totalEquity > 0 ? holding.value / agg.totalEquity * 100 : 0;
       var avg = holding.shares > 0 ? money(holding.value / holding.shares) : '—';
       return '<tr><td><a class="row-link" href="#/long-term/equity-holdings/' + encodeURIComponent(holding.key) + '">' + esc(assetLabel(holding)) + '</a></td>' +
-        '<td>' + esc(holding.class) + '</td><td class="num">' + shares(holding.shares) + '</td><td class="num">' + avg + '</td>' +
+        '<td class="num">' + shares(holding.shares) + '</td><td class="num">' + avg + '</td>' +
         '<td class="num">' + pct.toFixed(2) + '%</td><td class="num">' + money(holding.value) + '</td></tr>';
     }).join('');
     if (agg.cashReserve > 0 || agg.cashDeficit > 0) {
       var cashPct = agg.totalEquity > 0 ? agg.cashReserve / agg.totalEquity * 100 : 0;
       rows += '<tr><td><a class="row-link" href="#/long-term/equity-holdings/USD">Long-Term Cash Reserve</a>' +
         (agg.cashDeficit > 0 ? '<span class="deficit-note">Unrecorded cash inflow: ' + money(agg.cashDeficit) + '</span>' : '') + '</td>' +
-        '<td>Cash &amp; Equivalents</td><td class="num">—</td><td class="num">—</td><td class="num">' + cashPct.toFixed(2) + '%</td><td class="num">' + money(agg.cashReserve) + '</td></tr>';
+        '<td class="num">—</td><td class="num">—</td><td class="num">' + cashPct.toFixed(2) + '%</td><td class="num">' + money(agg.cashReserve) + '</td></tr>';
     }
-    rows += '<tr class="total-row"><td>Total Net Equity</td><td></td><td></td><td></td><td class="num">100.00%</td><td class="num">' + money(agg.totalEquity) + '</td></tr>';
+    rows += '<tr class="total-row"><td>Total Net Equity</td><td></td><td></td><td class="num">100.00%</td><td class="num">' + money(agg.totalEquity) + '</td></tr>';
     renderPanel('<section class="panel">' + table(rows,
-      '<th>Asset</th><th>Class</th><th class="num">Shares</th><th class="num">Avg Cost</th><th class="num">Allocation</th><th class="num">Book Value</th>') + '</section>');
+      '<th>Asset</th><th class="num">Shares</th><th class="num">Avg Cost</th><th class="num">Allocation</th><th class="num">Book Value</th>') + '</section>');
   }
 
   function route() {

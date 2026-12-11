@@ -5,3 +5,4 @@
 
 .panel{max-width:860px}.data-table td,.data-table th{padding-right:20px}.data-table td:last-child,.data-table th:last-child{padding-right:0}
 .data-table{table-layout:fixed}.data-table td.num,.data-table th.num{text-align:right;font-variant-numeric:tabular-nums}.data-table td:first-child{white-space:nowrap}
+.data-table td{overflow-wrap:break-word}
