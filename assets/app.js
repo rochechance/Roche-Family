@@ -221,20 +221,14 @@
     return detailShell(record, rows ? '<div class="post-article-body">' + table(rows) + '</div>' : '');
   }
   function cashDetail(record) {
-    var inflow = num(record.cashInflow) || 0;
-    var bought = (record.items || []).reduce(function (sum, item) { return sum + (num(item.amount) || 0); }, 0);
-    var rows = '<tr><td>Inflow</td><td class="num">' + money(inflow) + '</td></tr>' +
-      '<tr><td>Bought</td><td class="num">' + money(bought) + '</td></tr>' +
-      '<tr><td>Net Cash</td><td class="num">' + money(inflow - bought) + '</td></tr>';
-    var body = '<div class="post-article-body">' + table(rows) + '</div>';
-    if ((record.items || []).length) {
-      var itemRows = record.items.map(function (item) {
-        return '<tr><td>' + esc(assetLabel(item)) + '</td><td>' + esc(item.class || '') + '</td>' +
-          '<td class="num">' + shares(item.shares) + '</td><td class="num">' + money(item.amount) + '</td></tr>';
-      }).join('');
-      body += '<div class="post-article-body">' + table(itemRows,
-        '<th>Asset</th><th>Class</th><th class="num">Shares</th><th class="num">Amount (USD)</th>') + '</div>';
-    }
+    var itemRows = (record.items || []).map(function (item) {
+      return '<tr><td>' + esc(assetLabel(item)) + '</td>' +
+        '<td class="num">' + shares(item.shares) + '</td><td class="num">' + money(item.amount) + '</td></tr>';
+    }).join('');
+    var body = itemRows
+      ? '<div class="post-article-body">' + table(itemRows,
+        '<th>Asset</th><th class="num">Shares</th><th class="num">Amount (USD)</th>') + '</div>'
+      : '';
     return detailShell(record, body);
   }
   function statementDetail(record) {
