@@ -364,45 +364,49 @@
     if (page === 'financial-statements' && (section === 'short-term' || section === 'long-term')) {
       setHeader((section === 'short-term' ? 'Short-Term' : 'Long-Term') + ' Financial Statements', '#/' + section, []);
       var sRows = '';
+      function head(t){return '<tr class="stmt-head"><td colspan="2">'+t+'</td></tr>';}
+      function line(label,val,cls){return '<tr><td>'+label+'</td><td class="num '+(cls||'')+'">'+val+'</td></tr>';}
       if (section === 'short-term') {
         sRows = state.monthly.slice().sort(byDateDesc).flatMap(function (r) {
-          var rows = ['<tr><td>' + esc(dateOf(r)) + '</td><td>Beginning Principal</td><td class="num">' + money(r.beginningPrincipal) + '</td></tr>',
-            '<tr><td>' + esc(dateOf(r)) + '</td><td>Monthly P&amp;L</td><td class="num ' + pnlClass(r.monthlyPnl) + '">' + signedMoney(r.monthlyPnl) + '</td></tr>'];
-          if (num(r.beginningPrincipal) !== null && num(r.monthlyPnl) !== null) {
-            rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Ending Principal</td><td class="num">' + money(num(r.beginningPrincipal) + num(r.monthlyPnl)) + '</td></tr>');
-          }
-          if (num(r.transferredToLongTerm)) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Transferred to Long-Term</td><td class="num pnl-neg">-' + money(r.transferredToLongTerm) + '</td></tr>');
-          if (num(r.retainedPrincipal) !== null) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Retained Principal</td><td class="num">' + money(r.retainedPrincipal) + '</td></tr>');
-          return rows;
+          var ending=(num(r.beginningPrincipal)||0)+(num(r.monthlyPnl)||0);
+          return [head(esc(titleOf(r))),
+            head('Statement of Income'),
+            line('Net Profit / (Loss)',signedMoney(r.monthlyPnl),pnlClass(r.monthlyPnl)),
+            head('Statement of Changes in Equity'),
+            line('Beginning Principal',money(r.beginningPrincipal)),
+            line('Net Profit / (Loss)',signedMoney(r.monthlyPnl),pnlClass(r.monthlyPnl)),
+            line('Ending Principal',money(ending)),
+            line('Transferred to Long-Term','-'+money(r.transferredToLongTerm),'pnl-neg'),
+            '<tr class="total-row"><td>Retained Principal</td><td class="num">'+money(r.retainedPrincipal)+'</td></tr>'];
         }).join('');
       } else {
-        // One group per month that has cash activity, a valuation, or both.
-        // Cash Balance is cumulative: last month's leftover cash rolls forward,
-        // it is not just this month's inflow minus this month's purchases.
         var months = {};
         state.cash.forEach(function (r) {
           var key = String(dateOf(r)).slice(0, 7);
-          months[key] = months[key] || { date: dateOf(r), inflow: 0, bought: 0, valuation: null };
+          months[key] = months[key] || { date: dateOf(r), title:titleOf(r), inflow: 0, bought: 0, valuation: null };
           months[key].inflow += num(r.cashInflow) || 0;
           months[key].bought += (r.items || []).reduce(function (s, i) { return s + (num(i.amount) || 0); }, 0);
         });
         state.valuations.forEach(function (x) {
           var key = String(dateOf(x)).slice(0, 7);
-          months[key] = months[key] || { date: dateOf(x), inflow: 0, bought: 0, valuation: null };
+          months[key] = months[key] || { date: dateOf(x), title:titleOf(x), inflow: 0, bought: 0, valuation: null };
           months[key].valuation = x.valuation;
         });
-        var balance = 0;
+        var balance = 0, cost = 0;
         sRows = Object.keys(months).sort().map(function (key) {
           var m = months[key];
-          balance += m.inflow - m.bought;
-          m.balance = balance;
+          balance += m.inflow - m.bought; cost += m.bought;
+          m.balance = balance; m.cost = cost;
           return m;
         }).reverse().flatMap(function (m) {
-          var rows = [];
-          if (m.inflow) rows.push('<tr><td>' + esc(m.date) + '</td><td>Cash Inflow</td><td class="num pnl-pos">+' + money(m.inflow) + '</td></tr>');
-          if (m.bought) rows.push('<tr><td>' + esc(m.date) + '</td><td>Purchases</td><td class="num pnl-neg">-' + money(m.bought) + '</td></tr>');
-          if (m.inflow || m.bought) rows.push('<tr><td>' + esc(m.date) + '</td><td>Cash Balance</td><td class="num">' + money(m.balance) + '</td></tr>');
-          if (num(m.valuation) !== null) rows.push('<tr><td>' + esc(m.date) + '</td><td>Valuation</td><td class="num">' + money(m.valuation) + '</td></tr>');
+          var rows=[head(esc(m.title)),head('Balance Sheet'),
+            line('Cash and Cash Equivalents',money(m.balance)),
+            line('Investments, at Cost',money(m.cost))];
+          if (num(m.valuation) !== null) rows.push('<tr class="total-row"><td>Total Assets (Valuation)</td><td class="num">'+money(m.valuation)+'</td></tr>');
+          rows.push(head('Statement of Cash Flows'));
+          if (m.inflow) rows.push(line('Capital Contributions','+'+money(m.inflow),'pnl-pos'));
+          if (m.bought) rows.push(line('Purchases of Investments','-'+money(m.bought),'pnl-neg'));
+          rows.push('<tr class="total-row"><td>Cash, End of Period</td><td class="num">'+money(m.balance)+'</td></tr>');
           return rows;
         }).join('');
       }
