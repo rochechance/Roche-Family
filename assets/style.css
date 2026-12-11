@@ -2,3 +2,5 @@
 .panel{max-width:960px}.data-table td{padding-right:28px}.data-table td:last-child{padding-right:0}.data-table td:first-child,.data-table td.num{white-space:nowrap}
 .panel{max-width:760px}.data-table td{font-size:15px;padding-top:16px;padding-bottom:16px;border-bottom-color:#d8d5cc}
 .stmt-head td{font-weight:600;padding-top:30px;border-bottom:none}
+
+.panel{max-width:860px}.data-table td,.data-table th{padding-right:20px}.data-table td:last-child,.data-table th:last-child{padding-right:0}

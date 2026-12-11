@@ -59,7 +59,7 @@
   function renderCounter(series) {
     stopCounter();
     app.className = 'center-stage';
-    app.innerHTML = '<div class="counter-wrap"><div class="center-number" id="rolling-counter">$0.00</div><span class="currency-unit">USD</span></div>';
+    app.innerHTML = '<div class="counter-wrap"><div class="center-number" id="rolling-counter">$0.00</div></div>';
     var el = document.getElementById('rolling-counter');
     var formatter = new Intl.NumberFormat('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     function render() {
@@ -203,7 +203,7 @@
         return main;
       }).join('');
       body += '<div class="post-article-body">' + table(tradeRows,
-        '<th>Symbol</th><th>Note</th><th class="num">P&amp;L (USD)</th>' + (hasChart ? '<th class="num">Chart</th>' : '')) + '</div>';
+        '<th>Symbol</th><th>Note</th><th class="num">P&amp;L</th>' + (hasChart ? '<th class="num">Chart</th>' : '')) + '</div>';
     }
     return detailShell(record, body);
   }
@@ -215,8 +215,8 @@
       var ret = record.monthlyPnl / record.beginningPrincipal * 100;
       rows += '<tr><td>Net Return</td><td class="num ' + pnlClass(ret) + '">' + (ret >= 0 ? '+' : '') + ret.toFixed(2) + '%</td></tr>';
     }
-    if (num(record.transferredToLongTerm) > 0) rows += '<tr><td>Transferred to Long-Term</td><td class="num">' + money(record.transferredToLongTerm) + '</td></tr>';
-    if (num(record.retainedPrincipal) !== null) rows += '<tr><td>Retained</td><td class="num">' + money(record.retainedPrincipal) + '</td></tr>';
+    if (num(record.transferredToLongTerm) > 0) rows += '<tr><td>Transferred to Long-Term</td><td class="num pnl-neg">-' + money(record.transferredToLongTerm) + '</td></tr>';
+    if (num(record.retainedPrincipal) !== null) rows += '<tr class="total-row"><td>Retained Principal</td><td class="num">' + money(record.retainedPrincipal) + '</td></tr>';
     if (record.cycleStart) rows += '<tr><td>Start</td><td class="num">' + esc(record.cycleStart) + '</td></tr>';
     return detailShell(record, rows ? '<div class="post-article-body">' + table(rows) + '</div>' : '');
   }
@@ -227,7 +227,7 @@
     }).join('');
     var body = itemRows
       ? '<div class="post-article-body">' + table(itemRows,
-        '<th>Asset</th><th class="num">Shares</th><th class="num">Amount (USD)</th>') + '</div>'
+        '<th>Asset</th><th class="num">Shares</th><th class="num">Amount</th>') + '</div>'
       : '';
     return detailShell(record, body);
   }
@@ -246,7 +246,7 @@
       }).join('') : '<tr><td colspan="5" class="empty-state">No cash records yet.</td></tr>';
       cashRows += '<tr class="total-row"><td>Current Reserve</td><td></td><td></td><td></td><td class="num">' + money(agg.cashReserve) + '</td></tr>';
       renderPanel('<section class="panel">' + table(cashRows,
-        '<th>Date</th><th>Record</th><th class="num">Inflow (USD)</th><th class="num">Bought (USD)</th><th class="num">Net Cash (USD)</th>') + '</section>');
+        '<th>Date</th><th>Record</th><th class="num">Inflow</th><th class="num">Bought</th><th class="num">Net Cash</th>') + '</section>');
       return;
     }
     if (assetKey && agg.holdingsByKey[assetKey]) {
@@ -259,7 +259,7 @@
       }).join('');
       historyRows += '<tr class="total-row"><td>Total Holding</td><td></td><td class="num">' + shares(selected.shares) + '</td><td class="num">' + money(selected.value) + '</td></tr>';
       renderPanel('<section class="panel">' + table(historyRows,
-        '<th>Date</th><th>Record</th><th class="num">Shares</th><th class="num">Amount (USD)</th>') + '</section>');
+        '<th>Date</th><th>Record</th><th class="num">Shares</th><th class="num">Amount</th>') + '</section>');
       return;
     }
     setHeader('Equity Holdings', '#/long-term', []);
@@ -278,7 +278,7 @@
     }
     rows += '<tr class="total-row"><td>Total Net Equity</td><td></td><td></td><td></td><td class="num">100.00%</td><td class="num">' + money(agg.totalEquity) + '</td></tr>';
     renderPanel('<section class="panel">' + table(rows,
-      '<th>Asset</th><th>Class</th><th class="num">Shares</th><th class="num">Avg Cost</th><th class="num">Allocation</th><th class="num">Book Value (USD)</th>') + '</section>');
+      '<th>Asset</th><th>Class</th><th class="num">Shares</th><th class="num">Avg Cost</th><th class="num">Allocation</th><th class="num">Book Value</th>') + '</section>');
   }
 
   function route() {
@@ -320,9 +320,18 @@
         renderPanel(daily ? dailyDetail(daily) : emptyPanel('The requested page could not be found.'));
       } else {
         setHeader('Daily Log', '#/short-term', []);
-        renderPanel(listPanel(state.daily, 'short-term/daily-log', 'No posts published in this category yet.', function (record) {
-          return (num(record.dailyPnl) !== null ? '<span class="' + pnlClass(record.dailyPnl) + '">' + signedMoney(record.dailyPnl) + '</span> &middot; ' : '') + esc(dateOf(record));
-        }));
+        var dailyRows = state.daily.slice().sort(byDateDesc).map(function (record) {
+          var trades = (record.trades || []).map(function (t) {
+            return esc(t.symbol || '—') + (t.note ? ' ' + esc(t.note) : '') +
+              ' <span class="' + pnlClass(t.pnl) + '">' + signedMoney(t.pnl) + '</span>';
+          }).join('<br>');
+          return '<tr><td>' + esc(dateOf(record)) + '</td><td>' + (trades || '—') + '</td>' +
+            '<td class="num ' + pnlClass(record.dailyPnl) + '">' + signedMoney(record.dailyPnl) + '</td>' +
+            '<td class="num">' + (num(record.closingBalance) !== null ? money(record.closingBalance) : '—') + '</td></tr>';
+        }).join('');
+        renderPanel(dailyRows
+          ? '<section class="panel">' + table(dailyRows, '<th>Date</th><th>Trades</th><th class="num">Daily P&amp;L</th><th class="num">Closing Balance</th>') + '</section>'
+          : emptyPanel('No records yet.'));
       }
       return;
     }
@@ -333,7 +342,16 @@
         renderPanel(monthly ? monthlyDetail(monthly) : emptyPanel('The requested page could not be found.'));
       } else {
         setHeader('Monthly Report', '#/short-term', []);
-        renderPanel(listPanel(state.monthly, 'short-term/monthly-report', 'No posts published in this category yet.'));
+        var monthlyRows = state.monthly.slice().sort(byDateDesc).map(function (r) {
+          var ret = num(r.beginningPrincipal) > 0 && num(r.monthlyPnl) !== null
+            ? '<tr><td>Net Return</td><td class="num ' + pnlClass(r.monthlyPnl) + '">' + (r.monthlyPnl >= 0 ? '+' : '') + (r.monthlyPnl / r.beginningPrincipal * 100).toFixed(2) + '%</td></tr>' : '';
+          return '<tr class="stmt-head"><td colspan="2">' + esc(titleOf(r)) + '</td></tr>' +
+            '<tr><td>Beginning Principal</td><td class="num">' + money(r.beginningPrincipal) + '</td></tr>' +
+            '<tr><td>Monthly P&amp;L</td><td class="num ' + pnlClass(r.monthlyPnl) + '">' + signedMoney(r.monthlyPnl) + '</td></tr>' + ret +
+            '<tr><td>Transferred to Long-Term</td><td class="num pnl-neg">-' + money(r.transferredToLongTerm) + '</td></tr>' +
+            '<tr class="total-row"><td>Retained Principal</td><td class="num">' + money(r.retainedPrincipal) + '</td></tr>';
+        }).join('');
+        renderPanel(monthlyRows ? '<section class="panel">' + table(monthlyRows) + '</section>' : emptyPanel('No records yet.'));
       }
       return;
     }
@@ -345,14 +363,17 @@
       } else {
         setHeader('Cash & Purchases', '#/long-term', []);
         var cashBal = 0;
-        var journal = [];
+        var totalDebit = 0;
+        var totalCredit = 0;
+        var journal = ['<tr><td></td><td>Opening Balance</td><td class="num"></td><td class="num"></td><td class="num">' + money(0) + '</td></tr>'];
         state.cash.slice().sort(function(a,b){return String(dateOf(a)).localeCompare(String(dateOf(b)));}).forEach(function (record) {
-          if (num(record.cashInflow)) { cashBal += num(record.cashInflow);
+          if (num(record.cashInflow)) { cashBal += num(record.cashInflow); totalDebit += num(record.cashInflow);
             journal.push('<tr><td>'+esc(dateOf(record))+'</td><td>Cash Inflow</td><td class="num pnl-pos">'+money(record.cashInflow)+'</td><td class="num"></td><td class="num">'+money(cashBal)+'</td></tr>'); }
-          (record.items || []).forEach(function (item) { cashBal -= num(item.amount)||0;
+          (record.items || []).forEach(function (item) { cashBal -= num(item.amount)||0; totalCredit += num(item.amount)||0;
             journal.push('<tr><td>'+esc(dateOf(record))+'</td><td>'+esc(assetLabel(item))+' &times; '+shares(item.shares)+'</td><td class="num"></td><td class="num pnl-neg">'+money(item.amount)+'</td><td class="num">'+money(cashBal)+'</td></tr>'); });
         });
-        var cashRows = journal.reverse().join('');
+        journal.push('<tr class="total-row"><td></td><td>Total</td><td class="num">' + money(totalDebit) + '</td><td class="num">' + money(totalCredit) + '</td><td class="num">' + money(cashBal) + '</td></tr>');
+        var cashRows = journal.join('');
         renderPanel(cashRows
           ? '<section class="panel">' + table(cashRows,'<th>Date</th><th>Description</th><th class="num">Debit</th><th class="num">Credit</th><th class="num">Balance</th>') + '</section>'
           : emptyPanel('No posts published in this category yet.'));
@@ -369,13 +390,13 @@
           var ending=(num(r.beginningPrincipal)||0)+(num(r.monthlyPnl)||0);
           return [head(esc(titleOf(r))),
             head('Statement of Income'),
-            line('Net Profit / (Loss)',signedMoney(r.monthlyPnl),pnlClass(r.monthlyPnl)),
+            line('Realized Trading Gains / (Losses)',signedMoney(r.monthlyPnl),pnlClass(r.monthlyPnl)),
+            '<tr class="total-row"><td>Net Profit / (Loss)</td><td class="num '+pnlClass(r.monthlyPnl)+'">'+signedMoney(r.monthlyPnl)+'</td></tr>',
             head('Statement of Changes in Equity'),
             line('Beginning Principal',money(r.beginningPrincipal)),
-            line('Net Profit / (Loss)',signedMoney(r.monthlyPnl),pnlClass(r.monthlyPnl)),
-            line('Ending Principal',money(ending)),
-            line('Transferred to Long-Term','-'+money(r.transferredToLongTerm),'pnl-neg'),
-            '<tr class="total-row"><td>Retained Principal</td><td class="num">'+money(r.retainedPrincipal)+'</td></tr>'];
+            line('Add: Net Profit / (Loss)',signedMoney(r.monthlyPnl),pnlClass(r.monthlyPnl)),
+            line('Less: Transferred to Long-Term','-'+money(r.transferredToLongTerm),'pnl-neg'),
+            '<tr class="total-row"><td>Ending Principal (Retained)</td><td class="num">'+money(r.retainedPrincipal)+'</td></tr>'];
         }).join('');
       } else {
         var months = {};
@@ -390,18 +411,25 @@
           months[key] = months[key] || { date: dateOf(x), title:titleOf(x), inflow: 0, bought: 0, valuation: null };
           months[key].valuation = x.valuation;
         });
-        var balance = 0, cost = 0, contrib = 0;
+        var balance = 0, cost = 0, contrib = 0, prevUnreal = 0;
         sRows = Object.keys(months).sort().map(function (key) {
           var m = months[key];
           balance += m.inflow - m.bought; cost += m.bought; contrib += m.inflow;
           m.balance = balance; m.cost = cost; m.contrib = contrib;
+          m.unreal = num(m.valuation) !== null ? num(m.valuation) - balance - cost : null;
+          m.unrealChange = m.unreal !== null ? m.unreal - prevUnreal : null;
+          if (m.unreal !== null) prevUnreal = m.unreal;
           return m;
         }).reverse().flatMap(function (m) {
-          var rows=[head(esc(m.title)),head('Balance Sheet'),
+          var rows=[head(esc(m.title)),head('Balance Sheet — Assets'),
             line('Cash and Cash Equivalents',money(m.balance)),
             line('Investments, at Cost',money(m.cost))];
-          if (num(m.valuation) !== null) rows.push('<tr class="total-row"><td>Total Assets (Valuation)</td><td class="num">'+money(m.valuation)+'</td></tr>');
-          rows.push(head('Liabilities'));
+          if (num(m.valuation) !== null) {
+            var unreal = num(m.valuation) - m.balance - m.cost;
+            rows.push(line('Unrealized Appreciation / (Depreciation)',signedMoney(unreal),pnlClass(unreal)));
+            rows.push('<tr class="total-row"><td>Total Assets</td><td class="num">'+money(m.valuation)+'</td></tr>');
+          }
+          rows.push(head('Balance Sheet — Liabilities and Equity'));
           rows.push(line('Total Liabilities',money(0)));
           rows.push(head('Equity'));
           rows.push(line('Capital Contributions (Cumulative)',money(m.contrib)));
@@ -410,10 +438,12 @@
           rows.push(head('Statement of Income'));
           rows.push(line('Dividends and Interest',money(0)));
           rows.push(line('Realized Gains / (Losses)',money(0)));
-          if (num(m.valuation) !== null) rows.push(line('Unrealized Gains / (Losses)',signedMoney(num(m.valuation)-m.balance-m.cost),pnlClass(num(m.valuation)-m.balance-m.cost)));
+          if (m.unrealChange !== null) rows.push(line('Unrealized Gains / (Losses)',signedMoney(m.unrealChange),pnlClass(m.unrealChange)));
           rows.push(head('Statement of Cash Flows'));
-          if (m.inflow) rows.push(line('Capital Contributions','+'+money(m.inflow),'pnl-pos'));
-          if (m.bought) rows.push(line('Purchases of Investments','-'+money(m.bought),'pnl-neg'));
+          rows.push(line('Cash, Beginning of Period',money(m.balance - m.inflow + m.bought)));
+          if (m.inflow) rows.push(line('Financing: Capital Contributions','+'+money(m.inflow),'pnl-pos'));
+          if (m.bought) rows.push(line('Investing: Purchases of Investments','-'+money(m.bought),'pnl-neg'));
+          rows.push(line('Net Increase / (Decrease) in Cash',signedMoney(m.inflow - m.bought),pnlClass(m.inflow - m.bought)));
           rows.push('<tr class="total-row"><td>Cash, End of Period</td><td class="num">'+money(m.balance)+'</td></tr>');
           return rows;
         }).join('');
