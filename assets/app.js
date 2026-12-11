@@ -344,8 +344,14 @@
         renderPanel(cash ? cashDetail(cash) : emptyPanel('The requested page could not be found.'));
       } else {
         setHeader('Cash & Purchases', '#/long-term', []);
-        renderPanel(state.cash.length
-          ? state.cash.slice().sort(byDateDesc).map(cashDetail).join('')
+        var cashRows = state.cash.slice().sort(byDateDesc).flatMap(function (record) {
+          return (record.items || []).map(function (item) {
+            return '<tr><td>' + esc(dateOf(record)) + '</td><td>' + esc(assetLabel(item)) + '</td>' +
+              '<td class="num">' + shares(item.shares) + '</td><td class="num">' + money(item.amount) + '</td></tr>';
+          });
+        }).join('');
+        renderPanel(cashRows
+          ? '<section class="panel">' + table(cashRows) + '</section>'
           : emptyPanel('No posts published in this category yet.'));
       }
       return;
