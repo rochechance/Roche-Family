@@ -345,10 +345,15 @@
       } else {
         setHeader('Cash & Purchases', '#/long-term', []);
         var cashRows = state.cash.slice().sort(byDateDesc).flatMap(function (record) {
-          return (record.items || []).map(function (item) {
+          var rows = [];
+          if (num(record.cashInflow)) {
+            rows.push('<tr><td>' + esc(dateOf(record)) + '</td><td>Cash Inflow</td><td class="num"></td>' +
+              '<td class="num pnl-pos">+' + money(record.cashInflow) + '</td></tr>');
+          }
+          return rows.concat((record.items || []).map(function (item) {
             return '<tr><td>' + esc(dateOf(record)) + '</td><td>' + esc(assetLabel(item)) + '</td>' +
-              '<td class="num">' + shares(item.shares) + '</td><td class="num">' + money(item.amount) + '</td></tr>';
-          });
+              '<td class="num">' + shares(item.shares) + '</td><td class="num pnl-neg">-' + money(item.amount) + '</td></tr>';
+          }));
         }).join('');
         renderPanel(cashRows
           ? '<section class="panel">' + table(cashRows) + '</section>'
