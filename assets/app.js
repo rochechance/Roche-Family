@@ -368,18 +368,41 @@
         sRows = state.monthly.slice().sort(byDateDesc).flatMap(function (r) {
           var rows = ['<tr><td>' + esc(dateOf(r)) + '</td><td>Beginning Principal</td><td class="num">' + money(r.beginningPrincipal) + '</td></tr>',
             '<tr><td>' + esc(dateOf(r)) + '</td><td>Monthly P&amp;L</td><td class="num ' + pnlClass(r.monthlyPnl) + '">' + signedMoney(r.monthlyPnl) + '</td></tr>'];
+          if (num(r.beginningPrincipal) !== null && num(r.monthlyPnl) !== null) {
+            rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Ending Principal</td><td class="num">' + money(num(r.beginningPrincipal) + num(r.monthlyPnl)) + '</td></tr>');
+          }
           if (num(r.transferredToLongTerm)) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Transferred to Long-Term</td><td class="num pnl-neg">-' + money(r.transferredToLongTerm) + '</td></tr>');
           if (num(r.retainedPrincipal) !== null) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Retained Principal</td><td class="num">' + money(r.retainedPrincipal) + '</td></tr>');
           return rows;
         }).join('');
       } else {
-        sRows = state.cash.slice().sort(byDateDesc).flatMap(function (r) {
-          var bought = (r.items || []).reduce(function (s, i) { return s + (num(i.amount) || 0); }, 0);
-          var rows = ['<tr><td>' + esc(dateOf(r)) + '</td><td>Cash Inflow</td><td class="num pnl-pos">+' + money(r.cashInflow) + '</td></tr>',
-            '<tr><td>' + esc(dateOf(r)) + '</td><td>Purchases</td><td class="num pnl-neg">-' + money(bought) + '</td></tr>',
-            '<tr><td>' + esc(dateOf(r)) + '</td><td>Net Cash</td><td class="num">' + money((num(r.cashInflow) || 0) - bought) + '</td></tr>'];
-          var v = state.valuations.filter(function (x) { return String(dateOf(x)).slice(0, 7) === String(dateOf(r)).slice(0, 7); })[0];
-          if (v) rows.push('<tr><td>' + esc(dateOf(r)) + '</td><td>Valuation</td><td class="num">' + money(v.valuation) + '</td></tr>');
+        // One group per month that has cash activity, a valuation, or both.
+        // Cash Balance is cumulative: last month's leftover cash rolls forward,
+        // it is not just this month's inflow minus this month's purchases.
+        var months = {};
+        state.cash.forEach(function (r) {
+          var key = String(dateOf(r)).slice(0, 7);
+          months[key] = months[key] || { date: dateOf(r), inflow: 0, bought: 0, valuation: null };
+          months[key].inflow += num(r.cashInflow) || 0;
+          months[key].bought += (r.items || []).reduce(function (s, i) { return s + (num(i.amount) || 0); }, 0);
+        });
+        state.valuations.forEach(function (x) {
+          var key = String(dateOf(x)).slice(0, 7);
+          months[key] = months[key] || { date: dateOf(x), inflow: 0, bought: 0, valuation: null };
+          months[key].valuation = x.valuation;
+        });
+        var balance = 0;
+        sRows = Object.keys(months).sort().map(function (key) {
+          var m = months[key];
+          balance += m.inflow - m.bought;
+          m.balance = balance;
+          return m;
+        }).reverse().flatMap(function (m) {
+          var rows = [];
+          if (m.inflow) rows.push('<tr><td>' + esc(m.date) + '</td><td>Cash Inflow</td><td class="num pnl-pos">+' + money(m.inflow) + '</td></tr>');
+          if (m.bought) rows.push('<tr><td>' + esc(m.date) + '</td><td>Purchases</td><td class="num pnl-neg">-' + money(m.bought) + '</td></tr>');
+          if (m.inflow || m.bought) rows.push('<tr><td>' + esc(m.date) + '</td><td>Cash Balance</td><td class="num">' + money(m.balance) + '</td></tr>');
+          if (num(m.valuation) !== null) rows.push('<tr><td>' + esc(m.date) + '</td><td>Valuation</td><td class="num">' + money(m.valuation) + '</td></tr>');
           return rows;
         }).join('');
       }
