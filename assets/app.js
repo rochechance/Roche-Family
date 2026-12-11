@@ -344,19 +344,17 @@
         renderPanel(cash ? cashDetail(cash) : emptyPanel('The requested page could not be found.'));
       } else {
         setHeader('Cash & Purchases', '#/long-term', []);
-        var cashRows = state.cash.slice().sort(byDateDesc).flatMap(function (record) {
-          var rows = [];
-          if (num(record.cashInflow)) {
-            rows.push('<tr><td>' + esc(dateOf(record)) + '</td><td>Cash Inflow</td><td class="num"></td>' +
-              '<td class="num pnl-pos">+' + money(record.cashInflow) + '</td></tr>');
-          }
-          return rows.concat((record.items || []).map(function (item) {
-            return '<tr><td>' + esc(dateOf(record)) + '</td><td>' + esc(assetLabel(item)) + '</td>' +
-              '<td class="num">' + shares(item.shares) + '</td><td class="num pnl-neg">-' + money(item.amount) + '</td></tr>';
-          }));
-        }).join('');
+        var cashBal = 0;
+        var journal = [];
+        state.cash.slice().sort(function(a,b){return String(dateOf(a)).localeCompare(String(dateOf(b)));}).forEach(function (record) {
+          if (num(record.cashInflow)) { cashBal += num(record.cashInflow);
+            journal.push('<tr><td>'+esc(dateOf(record))+'</td><td>Cash Inflow</td><td class="num pnl-pos">'+money(record.cashInflow)+'</td><td class="num"></td><td class="num">'+money(cashBal)+'</td></tr>'); }
+          (record.items || []).forEach(function (item) { cashBal -= num(item.amount)||0;
+            journal.push('<tr><td>'+esc(dateOf(record))+'</td><td>'+esc(assetLabel(item))+' &times; '+shares(item.shares)+'</td><td class="num"></td><td class="num pnl-neg">'+money(item.amount)+'</td><td class="num">'+money(cashBal)+'</td></tr>'); });
+        });
+        var cashRows = journal.reverse().join('');
         renderPanel(cashRows
-          ? '<section class="panel">' + table(cashRows) + '</section>'
+          ? '<section class="panel">' + table(cashRows,'<th>Date</th><th>Description</th><th class="num">Debit</th><th class="num">Credit</th><th class="num">Balance</th>') + '</section>'
           : emptyPanel('No posts published in this category yet.'));
       }
       return;
