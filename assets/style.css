@@ -1,8 +1,8 @@
 *,::after,::before{box-sizing:border-box;margin:0;padding:0}
-body,html{min-height:100%;width:100%;background:#faf9f6;color:#141413;font-family:"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body,html{min-height:100%;width:100%;background:#faf9f6;color:#141413;font-family:Roboto,sans-serif;-webkit-font-smoothing:antialiased}
 .tb{position:fixed;top:0;left:0;right:0;padding:28px 40px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;background:rgba(250,249,246,.94);backdrop-filter:blur(6px);border-bottom:1px solid #eceae4;z-index:10}
 .bt{font-size:14px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#141413;text-decoration:none;white-space:nowrap}
-.ba{font-family:Georgia,"Times New Roman",serif;font-style:italic;font-weight:400;font-size:16px;letter-spacing:0;text-transform:none}
+.ba{font-family:Roboto,sans-serif;font-style:italic;font-weight:400;font-size:16px;letter-spacing:0;text-transform:none}
 .bt:hover{opacity:.65}
 .tn{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px}
 .tn a{font-size:13px;letter-spacing:.02em;color:#6b6963;text-decoration:none;transition:color .15s}
