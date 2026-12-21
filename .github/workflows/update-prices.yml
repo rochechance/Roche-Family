@@ -1,0 +1,52 @@
+name: Update prices
+on:
+  schedule:
+    - cron: '30 22 * * 1-5'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch VT/BNDW close and update valuation
+        run: |
+          python3 - <<'PY'
+          import csv, io, json, urllib.request
+          from datetime import date
+          def stooq():
+              u='https://stooq.com/q/l/?s=vt.us,bndw.us&f=sd2t2ohlcv&h&e=csv'
+              t=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read().decode()
+              return {r['Symbol'].split('.')[0]:float(r['Close']) for r in csv.DictReader(io.StringIO(t))}
+          def yahoo():
+              out={}
+              for s in ('VT','BNDW'):
+                  u=f'https://query1.finance.yahoo.com/v8/finance/chart/{s}?range=1d&interval=1d'
+                  d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30))
+                  out[s]=float(d['chart']['result'][0]['meta']['regularMarketPrice'])
+              return out
+          try: px=stooq()
+          except Exception: px=yahoo()
+          assert px['VT']>0 and px['BNDW']>0, px
+          cash=json.load(open('data/cash-and-purchases.json'))
+          shares={}; cash_left=0.0
+          for r in cash:
+              cash_left+=r.get('cashInflow',0)
+              for i in r.get('items',[]):
+                  shares[i['ticker']]=shares.get(i['ticker'],0)+i['shares']; cash_left-=i['amount']
+          val=round(cash_left+sum(shares[t]*px[t] for t in px),2)
+          today=date.today().isoformat()
+          vals=json.load(open('data/long-term-valuations.json'))
+          entry={'id':'v-'+today,'date':today,'title':date.today().strftime('%B %Y'),
+                 'valuation':val,'notes':f"VT {px['VT']} / BNDW {px['BNDW']} close"}
+          vals=[v for v in vals if v.get('date')!=today]+[entry]
+          json.dump(vals,open('data/long-term-valuations.json','w'),indent=2)
+          print(entry)
+          PY
+      - name: Commit
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add data/long-term-valuations.json
+          git diff --cached --quiet || git commit -m "Daily valuation update" && git push
