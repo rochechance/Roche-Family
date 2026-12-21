@@ -4,7 +4,22 @@
     "date": "2026-12-21",
     "title": "Initial funding",
     "cashInflow": 100000000,
-    "items": [],
-    "notes": ""
+    "items": [
+      {
+        "asset": "Vanguard Total World Stock ETF",
+        "ticker": "VT",
+        "class": "Equities",
+        "shares": 303561,
+        "amount": 44999882.64
+      },
+      {
+        "asset": "Vanguard Total World Bond ETF",
+        "ticker": "BNDW",
+        "class": "Fixed Income",
+        "shares": 677710,
+        "amount": 44999944.0
+      }
+    ],
+    "notes": "45% VT / 45% BNDW / 10% cash, prices 2026-12-18 close"
   }
 ]
