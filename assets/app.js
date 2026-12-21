@@ -98,9 +98,9 @@ return p(rows?sec(tbl(rows)):em('No records yet.'));}
 if(se==='long-term'&&page==='cash-and-purchases'){if(id)return dp('Cash & Purchases','long-term/cash-and-purchases',S.cash,cd);
 hd('Cash & Purchases','#/long-term',LONG);let bal=0;const j=[];
 for(const r of[...S.cash].sort(asc)){if(n(r.cashInflow)){bal+=n(r.cashInflow);
-j.push(tr([es2(dO(r)),'Cash Inflow'+(r.title?' — '+es2(r.title):''),N(''),N(''),NP(sg2(r.cashInflow),'pp'),N(mo(bal))]));}
+j.push(tr([es2(dO(r)),'Cash Inflow'+(r.title?' — '+es2(r.title):''),N(''),N(''),NP(sg2(r.cashInflow),''),N(mo(bal))]));}
 for(const i of r.items||[]){bal-=n(i.amount)||0;
-j.push(tr([es2(dO(r)),es2(i.ticker||i.asset),N(sh2(i.shares)),N(mo(n(i.amount)/n(i.shares))),NP(sg2(-n(i.amount)),'pn'),N(mo(bal))]));}}
+j.push(tr([es2(dO(r)),es2(i.ticker||i.asset),N(sh2(i.shares)),N(mo(n(i.amount)/n(i.shares))),NP(sg2(-n(i.amount)),''),N(mo(bal))]));}}
 j.reverse();
 return p(sec(tbl(j.join(''),th('Date','Description','!Shares','!Price','!Amount','!Balance'))).replace('class="p"','class="p dl dl2"'));}
 if(page==='financial-statements'&&(se==='short-term'||se==='long-term')){hd((se==='short-term'?'Short-Term':'Long-Term')+' Financial Statements','#/'+se,se==='short-term'?SHORT:LONG);
