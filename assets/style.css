@@ -52,3 +52,4 @@ body,html{min-height:100%;width:100%;background:#faf9f6;color:#141413;font-famil
 table tr{break-inside:avoid}
 }
 .dl .dt td{padding-top:10px;padding-bottom:10px;border-bottom-color:#eceae4}.dl .dt th:nth-child(1){width:26%}.dl .dt th:nth-child(2){width:32%}.dl .dt th:nth-child(3){width:21%}.dl .dt th:nth-child(4){width:21%}
+.dl2 .dt th:nth-child(1){width:18%}.dl2 .dt th:nth-child(2){width:24%}.dl2 .dt th:nth-child(3){width:12%}.dl2 .dt th:nth-child(4){width:15%}.dl2 .dt th:nth-child(5){width:16%}.dl2 .dt th:nth-child(6){width:15%}
