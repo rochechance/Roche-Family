@@ -90,8 +90,8 @@ return ct2([...ss(),...ls()]);}
 if(!page&&(se==='short-term'||se==='long-term')){const short=se==='short-term';
 hd(short?'Short-Term Investment':'Long-Term Investment','#/',short?SHORT:LONG);return ct2(short?ss():ls());}
 if(se==='short-term'&&page==='daily-log'){if(id)return dp('Daily Log','short-term/daily-log',S.daily,dd);
-hd('Daily Log','#/short-term',SHORT);const rows=[...S.daily].sort(desc).map(r=>tr([es2(dO(r)),(r.trades||[]).map(t=>es2(t.symbol||'—')+(t.note?' '+es2(t.note):'')+` <span class="${pc(t.pnl)}">${sg2(t.pnl)}</span>`).join('<br>')||'—',NP(sg2(r.dailyPnl),pc(r.dailyPnl)),N(n(r.closingBalance)!==null?mo(r.closingBalance):'—')])).join('');
-return p(rows?sec(tbl(rows,th('Date','Trades','!Daily P&amp;L','!Closing Balance'))):em('No records yet.'));}
+hd('Daily Log','#/short-term',SHORT);const rows=[...S.daily].sort(desc).flatMap(r=>(r.trades||[]).map((t,i,a)=>`<tr onclick="this.nextElementSibling.hidden^=1"><td>${es2(dO(r))} ${es2(t.time||'')}</td><td>${es2(t.symbol)} ${es2(t.period||'')}</td><td class="n ${pc(t.pnl)}">${sg2(t.pnl)}</td><td class="n">${mo(r.closingBalance-a.slice(i+1).reduce((s,x)=>s+x.pnl,0))}</td></tr><tr class="cp" hidden><td colspan="4"><img class="ci" src="${t.chart||''}"></td></tr>`)).join('');
+return p(rows?sec(tbl(rows,th('Date','Trade','!P&amp;L','!Closing Balance'))).replace('class="p"','class="p dl"'):em('No records yet.'));}
 if(se==='short-term'&&page==='monthly-report'){if(id)return dp('Monthly Report','short-term/monthly-report',S.monthly,md);
 hd('Monthly Report','#/short-term',SHORT);const rows=[...S.monthly].sort(desc).map(r=>`<tr class="sh"><td colspan="2">${es2(tO(r))}</td></tr>`+row2('Beginning Principal',mo(r.beginningPrincipal))+row2('Monthly P&amp;L',sg2(r.monthlyPnl),'n '+pc(r.monthlyPnl))+(n(r.beginningPrincipal)>0&&n(r.monthlyPnl)!==null?row2('Net Return',(r.monthlyPnl>=0?'+':'')+(r.monthlyPnl/r.beginningPrincipal*100).toFixed(2)+'%','n '+pc(r.monthlyPnl)):'')+row2('Transferred to Long-Term','-'+mo(r.transferredToLongTerm),'n pn')+row2('Retained Principal',mo(r.retainedPrincipal),'n','tt')).join('');
 return p(rows?sec(tbl(rows)):em('No records yet.'));}

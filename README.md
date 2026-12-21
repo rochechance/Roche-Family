@@ -9,7 +9,7 @@ Pages: `#/`, `#/short-term`, `#/short-term/daily-log`,
 
 ## Data
 
-- `daily-log.json`: `[{id,date,title,dailyPnl,closingBalance,trades:[{symbol,note,pnl,chart}],notes}]`
+- `daily-log.json`: `[{id,date,title,dailyPnl,closingBalance,trades:[{time,symbol,period,pnl,chart}],notes}]`
 - `monthly-reports.json`: `[{id,date,title,beginningPrincipal,monthlyPnl,transferredToLongTerm,retainedPrincipal,cycleStart,notes}]`. Latest `retainedPrincipal` rolls toward double by the next month.
 - `cash-and-purchases.json`: `[{id,date,title,cashInflow,items:[{asset,ticker,class,shares,amount}],notes}]`. Drives holdings, cash reserve, and asset history.
 - `long-term-valuations.json`: `[{id,date,title,valuation,notes}]`. Record total long-term valuation monthly; latest rolls at 10% annually.
