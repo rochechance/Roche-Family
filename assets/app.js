@@ -45,9 +45,9 @@
   }
 
   function setHeader(title, href, links) {
-    brand.textContent = title;
+    brand.innerHTML = esc(title).replace(/&amp;/g, '<span class="brand-amp">&amp;</span>');
     brand.href = href;
-    document.title = title === 'Roche Family Trust' ? title : title + ' · Roche Family Trust';
+    document.title = title === 'Chance Roche & Family' ? 'Roche Family Trust' : title + ' · Roche Family Trust';
     nav.innerHTML = (links || []).map(function (link) {
       return '<a href="' + esc(link.href) + '">' + esc(link.label) + '</a>';
     }).join('');
@@ -288,7 +288,7 @@
     var id = parts[2] || '';
 
     if (!section) {
-      setHeader('Roche Family Trust', '#/', [
+      setHeader('Chance Roche & Family', '#/', [
         { label: 'Short-Term Investment', href: '#/short-term' },
         { label: 'Long-Term Investment', href: '#/long-term' }
       ]);
