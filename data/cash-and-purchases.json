@@ -59,8 +59,8 @@
         "asset": "SpaceX",
         "ticker": "SPCX",
         "class": "Equities",
-        "shares": 6589,
-        "amount": 1000012.53
+        "shares": 6588,
+        "amount": 999860.76
       },
       {
         "asset": "Microsoft",
