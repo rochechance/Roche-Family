@@ -36,10 +36,10 @@
       },
       {
         "asset": "Anthropic",
-        "ticker": "Anthropic",
+        "ticker": "ANT",
         "class": "Equities",
-        "shares": 1,
-        "amount": 1000000
+        "shares": 6734,
+        "amount": 999999.0
       },
       {
         "asset": "Alphabet (Google)",
@@ -57,10 +57,10 @@
       },
       {
         "asset": "SpaceX",
-        "ticker": "SpaceX",
+        "ticker": "SPCX",
         "class": "Equities",
-        "shares": 1,
-        "amount": 1000000
+        "shares": 6589,
+        "amount": 1000012.53
       },
       {
         "asset": "Microsoft",
@@ -70,6 +70,6 @@
         "amount": 999638.04
       }
     ],
-    "notes": "1% each from cash, prices 2026-12-21 close; Anthropic/SpaceX private, at cost; OpenAI placeholder 0, not yet listed"
+    "notes": "1% each from cash, prices 2026-12-21 close; OpenAI placeholder 0, not yet listed"
   }
 ]
