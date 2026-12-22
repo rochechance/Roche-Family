@@ -21,5 +21,48 @@
       }
     ],
     "notes": "45% VT / 45% BNDW / 10% cash, prices 2026-12-18 close"
+  },
+  {
+    "id": "c2",
+    "date": "2026-12-22",
+    "title": "1% each: Anthropic, Google, Meta, SpaceX, Microsoft",
+    "items": [
+      {
+        "asset": "Anthropic",
+        "ticker": "Anthropic",
+        "class": "Equities",
+        "shares": 1,
+        "amount": 1000000
+      },
+      {
+        "asset": "Alphabet (Google)",
+        "ticker": "GOOGL",
+        "class": "Equities",
+        "shares": 3446,
+        "amount": 999891.36
+      },
+      {
+        "asset": "Meta Platforms",
+        "ticker": "META",
+        "class": "Equities",
+        "shares": 1384,
+        "amount": 999926.16
+      },
+      {
+        "asset": "SpaceX",
+        "ticker": "SpaceX",
+        "class": "Equities",
+        "shares": 1,
+        "amount": 1000000
+      },
+      {
+        "asset": "Microsoft",
+        "ticker": "MSFT",
+        "class": "Equities",
+        "shares": 2179,
+        "amount": 999638.04
+      }
+    ],
+    "notes": "1% each from cash, prices 2026-12-21 close; Anthropic/SpaceX private, at cost"
   }
 ]
