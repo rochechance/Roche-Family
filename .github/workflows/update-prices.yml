@@ -42,11 +42,12 @@ jobs:
                  'valuation':val,'notes':f"VT {px['VT']} / BNDW {px['BNDW']} close"}
           vals=[v for v in vals if v.get('date')!=today]+[entry]
           json.dump(vals,open('data/long-term-valuations.json','w'),indent=2)
+          json.dump({'date':today,**px},open('data/prices.json','w'),indent=2)
           print(entry)
           PY
       - name: Commit
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add data/long-term-valuations.json
+          git add data/long-term-valuations.json data/prices.json
           git diff --cached --quiet || git commit -m "Daily valuation update" && git push

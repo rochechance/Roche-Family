@@ -57,12 +57,15 @@ function ep(key){const a=ag(),link=(rt,text)=>`<a class="rl" href="${rt}">${text
 const recLink=r=>link('#/long-term/cash-and-purchases/'+sg(r,S.cash.indexOf(r)),es2(tO(r)));if(key==='USD'||(key&&a.byKey[key])){const usd=key==='USD',sel=a.byKey[key];
 hd(usd?'Long-Term Cash Reserve':key+' History','#/long-term/equity-holdings');const rows=usd?(a.cH.length?a.cH.map(e=>tr([es2(e.date),recLink(e.r),N(mo(e.inf)),N(mo(e.dep)),N(mo(e.netCash))])).join(''):'<tr><td colspan="5" class="es">No cash records yet.</td></tr>')+tr(['Current Reserve','','','',N(mo(a.cR))],'tt'):[...sel.hist].reverse().map(e=>tr([es2(e.date),recLink(e.r),N(sh2(e.sh2)),N(mo(e.amt))])).join('')+tr(['Total Holding','',N(sh2(sel.sh2)),N(mo(sel.v))],'tt');
 p(sec(tbl(rows,usd?th('Date','Record','!Inflow','!Bought','!Net Cash'):th('Date','Record','!Shares','!Amount'))));return;}
-hd('Equity Holdings','#/long-term',LONG);const pct=v=>(a.tE>0?v/a.tE*100:0).toFixed(2)+'%';
-let rows=a.hs.map(h=>tr([link('#/long-term/equity-holdings/'+encodeURIComponent(h.key),es2(lb(h))),N(sh2(h.sh2)),N(h.sh2>0?mo(h.v/h.sh2):'—'),N(pct(h.v)),N(mo(h.v))])).join('');
+hd('Equity Holdings','#/long-term',LONG);
+const mv=h=>{const px=n(S.prices[h.key]);return px>0?h.sh2*px:h.v;};
+const tot=a.hs.reduce((s,h)=>s+mv(h),0)+a.cR;
+const pct=v=>(tot>0?v/tot*100:0).toFixed(2)+'%';
+let rows=a.hs.map(h=>{const px=n(S.prices[h.key]);return tr([link('#/long-term/equity-holdings/'+encodeURIComponent(h.key),es2(lb(h))),N(sh2(h.sh2)),N(px>0?mo(px):'—'),N(pct(mv(h))),N(mo(mv(h)))]);}).join('');
 if(a.cR>0||a.cD>0)
 rows+=tr([link('#/long-term/equity-holdings/USD','Long-Term Cash Reserve')+(a.cD>0?`<span class="dn">Unrecorded cash inf: ${mo(a.cD)}</span>`:''),N('—'),N('—'),N(pct(a.cR)),N(mo(a.cR))]);
-rows+=tr(['Total Net Equity','','',N('100.00%'),N(mo(a.tE))],'tt');
-p(sec(tbl(rows,th('Asset','!Shares','!Avg Cost','!Allocation','!Book Value'))));}
+rows+=tr(['Total Net Equity','','',N('100.00%'),N(mo(tot))],'tt');
+p(sec(tbl(rows,th('Asset','!Shares','!Price','!Allocation','!Market Value'))));}
 function stmt(se){const head=t=>`<tr class="sh"><td colspan="2">${t}</td></tr>`;
 const line=(l,v,cls='')=>row2(l,v,'n '+cls),total=(l,v,cls='')=>row2(l,v,'n '+cls,'tt');
 if(se==='short-term')return[...S.monthly].sort(desc).flatMap(r=>[head(es2(tO(r))),head('Statement of Income'),line('Realized Trading Gains / (Losses)',sg2(r.monthlyPnl),pc(r.monthlyPnl)),total('Net Profit / (Loss)',sg2(r.monthlyPnl),pc(r.monthlyPnl)),head('Statement of Changes in Equity'),line('Beginning Principal',mo(r.beginningPrincipal)),line('Add: Net Profit / (Loss)',sg2(r.monthlyPnl),pc(r.monthlyPnl)),line('Less: Transferred to Long-Term','-'+mo(r.transferredToLongTerm),'pn'),total('Ending Principal (Retained)',mo(r.retainedPrincipal))]).join('');
@@ -90,7 +93,7 @@ return ct2([...ss(),...ls()]);}
 if(!page&&(se==='short-term'||se==='long-term')){const short=se==='short-term';
 hd(short?'Short-Term Investment':'Long-Term Investment','#/',short?SHORT:LONG);return ct2(short?ss():ls());}
 if(se==='short-term'&&page==='daily-log'){if(id)return dp('Capital Activity','short-term/daily-log',S.daily,dd);
-hd('Capital Activity','#/short-term',SHORT);const rows=[...S.daily].sort(desc).flatMap(r=>(r.trades&&r.trades.length?r.trades:[{symbol:'Initial funding',pnl:r.dailyPnl||0}]).map((t,i,a)=>`<tr onclick="this.nextElementSibling.hidden^=1"><td>${es2(dO(r))} ${es2(t.time||'')}</td><td>${es2(t.symbol)} ${es2(t.period||'')}</td><td class="n ${pc(t.pnl)}">${sg2(t.pnl)}</td><td class="n">${mo(r.closingBalance-a.slice(i+1).reduce((s,x)=>s+x.pnl,0))}</td></tr><tr class="cp" hidden><td colspan="4"><img class="ci" src="${t.chart||''}"></td></tr>`)).join('');
+hd('Capital Activity','#/short-term',SHORT);const rows=[...S.daily].sort(desc).flatMap(r=>(r.trades&&r.trades.length?r.trades:[{symbol:'Initial funding',pnl:r.closingBalance}]).map((t,i,a)=>`<tr onclick="this.nextElementSibling.hidden^=1"><td>${es2(dO(r))} ${es2(t.time||'')}</td><td>${es2(t.symbol)} ${es2(t.period||'')}</td><td class="n ${pc(t.pnl)}">${sg2(t.pnl)}</td><td class="n">${mo(r.closingBalance-a.slice(i+1).reduce((s,x)=>s+x.pnl,0))}</td></tr><tr class="cp" hidden><td colspan="4"><img class="ci" src="${t.chart||''}"></td></tr>`)).join('');
 return p(rows?sec(tbl(rows,th('Date','Trade','!P&amp;L','!Closing Balance'))).replace('class="p"','class="p dl"'):em('No records yet.'));}
 if(se==='short-term'&&page==='monthly-report'){if(id)return dp('Monthly Report','short-term/monthly-report',S.monthly,md);
 hd('Monthly Report','#/short-term',SHORT);const rows=[...S.monthly].sort(desc).map(r=>`<tr class="sh"><td colspan="2">${es2(tO(r))}</td></tr>`+row2('Beginning Principal',mo(r.beginningPrincipal))+row2('Monthly P&amp;L',sg2(r.monthlyPnl),'n '+pc(r.monthlyPnl))+(n(r.beginningPrincipal)>0&&n(r.monthlyPnl)!==null?row2('Net Return',(r.monthlyPnl>=0?'+':'')+(r.monthlyPnl/r.beginningPrincipal*100).toFixed(2)+'%','n '+pc(r.monthlyPnl)):'')+row2('Transferred to Long-Term','-'+mo(r.transferredToLongTerm),'n pn')+row2('Retained Principal',mo(r.retainedPrincipal),'n','tt')).join('');
@@ -112,5 +115,5 @@ document.addEventListener('click',e=>{const btn=e.target?.closest?.('.ct');if(!b
 if(!row)return;const show=row.hasAttribute('hidden');row.toggleAttribute('hidden',!show);btn.textContent=show?'Hide':'View';
 btn.setAttribute('aria-expanded',String(show));});addEventListener('hashchange',rt);
 const load=p=>fetch(p,{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json();}).catch(()=>[]);
-Promise.all(['daily-log','monthly-reports','cash-and-purchases','long-term-valuations'].map(n=>load(`data/${n}.json`))).then(([daily,monthly,cash,valuations])=>{S={daily:Array.isArray(daily)?daily:[],monthly:Array.isArray(monthly)?monthly:[],cash:Array.isArray(cash)?cash:[],valuations:Array.isArray(valuations)?valuations:[]};
+Promise.all(['daily-log','monthly-reports','cash-and-purchases','long-term-valuations','prices'].map(n=>load(`data/${n}.json`))).then(([daily,monthly,cash,valuations,prices])=>{S={daily:Array.isArray(daily)?daily:[],monthly:Array.isArray(monthly)?monthly:[],cash:Array.isArray(cash)?cash:[],valuations:Array.isArray(valuations)?valuations:[],prices:prices&&!Array.isArray(prices)?prices:{}};
 rt();});})();
