@@ -101,7 +101,7 @@ if(se==='long-term'&&page==='cash-and-purchases'){if(id)return dp('Cash & Purcha
 hd('Cash & Purchases','#/long-term',LONG);let bal=0;const j=[];
 for(const r of[...S.cash].sort(asc)){if(n(r.cashInflow)){bal+=n(r.cashInflow);
 j.push(tr([es2(dO(r)),'Cash Inflow',N(''),N(''),NP(sg2(r.cashInflow),''),N(mo(bal))]));}
-for(const i of r.items||[]){bal-=n(i.amount)||0;
+for(const i of r.items||[]){if(!n(i.amount)&&!n(i.shares))continue;bal-=n(i.amount)||0;
 j.push(tr([es2(dO(r)),es2(i.ticker||i.asset),N(sh2(i.shares)),N(n(i.shares)>0?mo(n(i.amount)/n(i.shares)):'—'),NP(sg2(-n(i.amount)),''),N(mo(bal))]));}}
 j.reverse();
 return p(sec(tbl(j.join(''),th('Date','Description','!Shares','!Price','!Amount','!Balance'))).replace('class="p"','class="p dl dl2"'));}
