@@ -28,6 +28,13 @@
     "title": "1% each: Anthropic, Google, Meta, SpaceX, Microsoft",
     "items": [
       {
+        "asset": "OpenAI",
+        "ticker": "OpenAI",
+        "class": "Equities",
+        "shares": 0,
+        "amount": 0
+      },
+      {
         "asset": "Anthropic",
         "ticker": "Anthropic",
         "class": "Equities",
@@ -63,6 +70,6 @@
         "amount": 999638.04
       }
     ],
-    "notes": "1% each from cash, prices 2026-12-21 close; Anthropic/SpaceX private, at cost"
+    "notes": "1% each from cash, prices 2026-12-21 close; Anthropic/SpaceX private, at cost; OpenAI placeholder 0, not yet listed"
   }
 ]
