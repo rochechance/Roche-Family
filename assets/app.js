@@ -34,7 +34,6 @@ if(!tk&&!as)continue;const key=tk||as.toUpperCase(),amt=n(i.amount)||0,qty=n(i.s
 dep+=amt;bT+=amt;const h=hs[key]??={key,asset:as||key,ticker:tk||'—',sh2:0,v:0,hist:[]};
 if(as)h.asset=as;h.sh2+=qty;h.v+=amt;h.hist.push({date:dO(r),r:r,sh2:qty,amt});}
 if(inf||dep)cH.push({date:dO(r),r:r,inf,dep,netCash:inf-dep});}
-for(const k in hs)if(Math.abs(hs[k].sh2)<0.00001&&Math.abs(hs[k].v)<0.01)delete hs[k];
 const cR=Math.max(0,iT-bT);return{hs:Object.values(hs).sort((a,b)=>b.v-a.v),byKey:hs,cH:cH.reverse(),cR,cD:Math.max(0,bT-iT),tE:bT+cR};}
 const month1=()=>new Date().toISOString().slice(0,8)+'01';function ss(){const la=[...S.monthly].sort((a,b)=>String(b.cycleStart||b.date||'').localeCompare(String(a.cycleStart||a.date||''))).find(r=>n(r.retainedPrincipal)!==null);
 const start=new Date((la?la.cycleStart||la.date:month1())+'T00:00:00Z');
