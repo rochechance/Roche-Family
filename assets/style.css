@@ -11,7 +11,7 @@ body,html{min-height:100%;width:100%;background:#faf9f6;color:#141413;font-famil
 .cs.f{justify-content:flex-start;padding-top:124px}
 .cw{display:flex;align-items:baseline;justify-content:center;gap:12px;text-align:center}
 .cn{font-size:clamp(32px,6.5vw,82px);font-weight:600;letter-spacing:.01em;font-variant-numeric:tabular-nums;white-space:nowrap}
-.p{width:100%;max-width:860px}
+.p{width:100%}
 .ph{font-size:24px;font-weight:600;letter-spacing:.01em;margin-bottom:24px}
 .tw{width:100%;overflow-x:auto}
 .dt{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}
