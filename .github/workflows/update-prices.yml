@@ -16,19 +16,19 @@ jobs:
           import csv, io, json, urllib.request
           from datetime import date
           def stooq():
-              u='https://stooq.com/q/l/?s=vt.us,bndw.us,googl.us,meta.us,msft.us,ant.us,spcx.us,brk-b.us,aapl.us,tsla.us&f=sd2t2ohlcv&h&e=csv'
+              u='https://stooq.com/q/l/?s=vt.us,bndw.us,googl.us,meta.us,ant.us,brk-b.us,aapl.us&f=sd2t2ohlcv&h&e=csv'
               t=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30).read().decode()
               return {r['Symbol'].split('.')[0].replace('-','.'):float(r['Close']) for r in csv.DictReader(io.StringIO(t))}
           def yahoo():
               out={}
-              for s in ('VT','BNDW','GOOGL','META','MSFT','ANT','SPCX','BRK.B','AAPL','TSLA'):
+              for s in ('VT','BNDW','GOOGL','META','ANT','BRK.B','AAPL'):
                   u=f"https://query1.finance.yahoo.com/v8/finance/chart/{s.replace('.','-')}?range=1d&interval=1d"
                   d=json.load(urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=30))
                   out[s]=float(d['chart']['result'][0]['meta']['regularMarketPrice'])
               return out
           try: px=stooq()
           except Exception: px=yahoo()
-          assert all(px[t]>0 for t in ('VT','BNDW','GOOGL','META','MSFT','ANT','SPCX','BRK.B','AAPL','TSLA')), px
+          assert all(px[t]>0 for t in ('VT','BNDW','GOOGL','META','ANT','BRK.B','AAPL')), px
           cash=json.load(open('data/cash-and-purchases.json'))
           shares={}; cash_left=0.0; private=0.0
           for r in cash:

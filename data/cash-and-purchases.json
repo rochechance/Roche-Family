@@ -25,11 +25,18 @@
   {
     "id": "c2",
     "date": "2026-12-22",
-    "title": "1% each: Anthropic, Google, Meta, SpaceX, Microsoft",
+    "title": "1% each: Anthropic, Google, Meta",
     "items": [
       {
         "asset": "OpenAI",
         "ticker": "OpenAI",
+        "class": "Equities",
+        "shares": 0,
+        "amount": 0
+      },
+      {
+        "asset": "ByteDance",
+        "ticker": "ByteDance",
         "class": "Equities",
         "shares": 0,
         "amount": 0
@@ -54,23 +61,9 @@
         "class": "Equities",
         "shares": 1384,
         "amount": 999926.16
-      },
-      {
-        "asset": "SpaceX",
-        "ticker": "SPCX",
-        "class": "Equities",
-        "shares": 6588,
-        "amount": 999860.76
-      },
-      {
-        "asset": "Microsoft",
-        "ticker": "MSFT",
-        "class": "Equities",
-        "shares": 2179,
-        "amount": 999638.04
       }
     ],
-    "notes": "1% each from cash, prices 2026-12-21 close; OpenAI placeholder 0, not yet listed"
+    "notes": "1% each from cash, prices 2026-12-21 close; OpenAI and ByteDance placeholders 0, not yet listed"
   },
   {
     "id": "c3",
@@ -101,27 +94,5 @@
       }
     ],
     "notes": "1% from cash, price 2026-12-21 close"
-  },
-  {
-    "id": "c5",
-    "date": "2026-12-22",
-    "title": "1% Tesla",
-    "items": [
-      {
-        "asset": "ByteDance",
-        "ticker": "ByteDance",
-        "class": "Equities",
-        "shares": 0,
-        "amount": 0
-      },
-      {
-        "asset": "Tesla",
-        "ticker": "TSLA",
-        "class": "Equities",
-        "shares": 2554,
-        "amount": 999993.16
-      }
-    ],
-    "notes": "1% Tesla from cash, price 2026-12-21 close; ByteDance placeholder 0, not yet listed"
   }
 ]
