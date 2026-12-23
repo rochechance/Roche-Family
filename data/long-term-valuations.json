@@ -12,5 +12,12 @@
     "title": "December 2026",
     "valuation": 99997761.98,
     "notes": "VT 148.8 / BNDW 66.23 close"
+  },
+  {
+    "id": "v-2026-12-23",
+    "date": "2026-12-23",
+    "title": "December 2026",
+    "valuation": 100651494.06,
+    "notes": "VT 149.89 / BNDW 66.22 close"
   }
 ]
