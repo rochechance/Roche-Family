@@ -9,23 +9,16 @@
         "asset": "Vanguard Total World Stock ETF",
         "ticker": "VT",
         "class": "Equities",
-        "shares": 269832,
-        "amount": 39999895.68
-      },
-      {
-        "asset": "Vanguard Total World Bond ETF",
-        "ticker": "BNDW",
-        "class": "Fixed Income",
-        "shares": 301204,
-        "amount": 19999945.6
+        "shares": 337290,
+        "amount": 49999869.6
       }
     ],
-    "notes": "VT 40% / BNDW 20% of 100M, prices 2026-12-18 close"
+    "notes": "VT 50% of 100M, price 2026-12-18 close"
   },
   {
     "id": "c2",
     "date": "2026-12-22",
-    "title": "Anthropic, Google, Meta: 40%/6 each",
+    "title": "Anthropic, Google, Meta: 50%/6 each",
     "items": [
       {
         "asset": "OpenAI",
@@ -45,39 +38,39 @@
         "asset": "Anthropic",
         "ticker": "ANT",
         "class": "Equities",
-        "shares": 44893,
-        "amount": 6666610.5
+        "shares": 56116,
+        "amount": 8333226.0
       },
       {
         "asset": "Alphabet (Google)",
         "ticker": "GOOGL",
         "class": "Equities",
-        "shares": 22975,
-        "amount": 6666426.0
+        "shares": 28719,
+        "amount": 8333105.04
       },
       {
         "asset": "Meta Platforms",
         "ticker": "META",
         "class": "Equities",
-        "shares": 9227,
-        "amount": 6666415.23
+        "shares": 11534,
+        "amount": 8333199.66
       }
     ],
-    "notes": "Six companies split 40% equally; OpenAI and ByteDance placeholders 0, not yet listed, their share held in cash; prices 2026-12-21 close"
+    "notes": "Six companies split 50% equally; OpenAI and ByteDance placeholders 0, not yet listed, their share held in cash; prices 2026-12-21 close"
   },
   {
     "id": "c4",
     "date": "2026-12-22",
-    "title": "Apple: 40%/6",
+    "title": "Apple: 50%/6",
     "items": [
       {
         "asset": "Apple",
         "ticker": "AAPL",
         "class": "Equities",
-        "shares": 19492,
-        "amount": 6666458.92
+        "shares": 24365,
+        "amount": 8333073.65
       }
     ],
-    "notes": "Six companies split 40% equally, price 2026-12-21 close"
+    "notes": "Six companies split 50% equally, price 2026-12-21 close"
   }
 ]
