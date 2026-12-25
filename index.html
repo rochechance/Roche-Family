@@ -976,7 +976,7 @@
         
             <button type="button" class="header-action-btn" id="ov-letter-btn" aria-haspopup="dialog" aria-controls="ov-letter-drawer">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><polyline points="4,7 12,13 20,7"></polyline></svg>
-                <span>Partner Letter</span>
+                <span>Ledger</span>
             </button>
         </div>
     </div>
@@ -1096,7 +1096,7 @@
     <div class="ov-letter-head" style="justify-content:flex-end">
         <button type="button" class="ov-letter-close" id="ov-letter-close" aria-label="Close">&times;</button>
     </div>
-    <div class="ov-letter-body"><div class="ov-letter-panel" id="ov-letter-panel-letter"></div></div>
+    <div class="ov-letter-body"><div class="ov-letter-panel" id="ov-letter-panel-ledger"></div></div>
 </aside>
 
 <!-- Asset Traceability Slide-Over Drawer -->
@@ -2944,16 +2944,107 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     const liveInitialTotal = typeof getTargetPriceAt === 'function' ? getTargetPriceAt(simNow()) : cfg.totalMarketValue;
     window.__syncLivePortfolioValues(liveInitialTotal, computeCurrentRate());
 
-    (function renderLetter(){
-        const L=DEFAULT_PARTNER_MEMORANDUM.letter, el=document.getElementById('ov-letter-panel-letter');
-        if(!el||!L)return;
-        el.innerHTML=`<div class="ov-letter-date">${escapeHtml(L.date)}</div>
-        <h2 class="ov-letter-title font-display">${escapeHtml(L.title)}</h2>
-        <p>${escapeHtml(L.salutation)}</p><p>${escapeHtml(L.intro)}</p>
-        <blockquote class="ov-letter-quote">${escapeHtml(L.quote)}</blockquote>
-        <div class="ov-letter-pillars">${(L.pillars||[]).map(x=>`<div class="ov-letter-pillar"><strong>${escapeHtml(x.heading)}</strong> &mdash; ${escapeHtml(x.body)}</div>`).join('')}</div>
-        <p>${escapeHtml(L.closing)}</p>
-        <div class="ov-letter-sign">${escapeHtml(L.signoffName)}<span>${escapeHtml(L.signoffRole)}</span></div>`;
+    (function renderLedger(){
+        const letterPanelLedger=document.getElementById('ov-letter-panel-ledger');
+        if (!letterPanelLedger) return;
+        const txs = (typeof ALL_TRANSACTIONS !== 'undefined' && Array.isArray(ALL_TRANSACTIONS)) ? ALL_TRANSACTIONS : [];
+        if (txs.length === 0) {
+            letterPanelLedger.innerHTML = '<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>No transactions recorded in ledger.js yet.</p>';
+            return;
+        }
+        const totalDeposits = txs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
+        const totalBuys = txs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
+        const rowsHtml = [...txs].reverse().map(t => {
+            const badgeCls = t.type === 'buy' ? 'is-buy' : (t.type === 'deposit' ? 'is-deposit' : (t.type === 'sell' ? 'is-sell' : ''));
+            const shStr = t.shares > 0 ? t.shares.toLocaleString('en-US', { maximumFractionDigits: 4 }) : '&mdash;';
+            return `
+                <tr>
+                    <td class="font-mono">${escapeHtml(t.date)}</td>
+                    <td><span class="ov-tx-badge ${badgeCls}">${escapeHtml(t.rawType)}</span></td>
+                    <td class="font-mono">${escapeHtml(t.ticker)}</td>
+                    <td class="is-num font-mono">${fmtMoney(t.amount)}</td>
+                    <td class="is-num font-mono">${shStr}</td>
+                    <td>${escapeHtml(t.note || '—')}</td>
+                </tr>
+            `;
+        }).join('');
+        letterPanelLedger.innerHTML = `
+            <div class="ov-letter-date">Append-Only Event Ledger &middot; ${txs.length} Entries</div>
+            <h2 class="ov-letter-title font-display">Full Capital &amp; Trade History</h2>
+            <div class="ov-gov-grid" style="margin-bottom:14px;">
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Cumulative Deposits</span>
+                    <span class="ov-gov-v font-mono">${fmtMoney(totalDeposits)}</span>
+                    <span class="ov-gov-note">Total cash transferred in</span>
+                </div>
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Total Deployed</span>
+                    <span class="ov-gov-v font-mono">${fmtMoney(totalBuys)}</span>
+                    <span class="ov-gov-note">Gross capital invested</span>
+                </div>
+            </div>
+            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Yearly Summary</h3>
+            <table class="ov-ledger-table" style="margin-top:0;margin-bottom:18px;">
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th class="is-num">Deposits</th>
+                        <th class="is-num">Deployed</th>
+                        <th class="is-num">Dividends</th>
+                        <th class="is-num">Year-End NAV</th>
+                        <th class="is-num">Annual TWR</th>
+                    </tr>
+                </thead>
+                <tbody>${(() => {
+                    const yearsSet = new Set();
+                    txs.forEach(t => yearsSet.add(t.date.slice(0, 4)));
+                    if (typeof FULL_DATA !== 'undefined') FULL_DATA.forEach(d => yearsSet.add(String(d.year)));
+                    const years = Array.from(yearsSet).filter(y => y.length === 4).sort().reverse();
+                    const nowTs = simNow();
+                    const dataStart = (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0) ? FULL_DATA[0].timestamp : 0;
+                    return years.map(yrStr => {
+                        const yNum = parseInt(yrStr, 10);
+                        const yTxs = txs.filter(t => t.date.startsWith(yrStr));
+                        const yDep = yTxs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
+                        const yBuy = yTxs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
+                        const yDiv = yTxs.filter(t => t.type === 'dividend').reduce((s, t) => s + t.amount, 0);
+                        const yStart = Math.max(dataStart, new Date(yNum, 0, 1).getTime());
+                        const yEnd = Math.min(nowTs, new Date(yNum + 1, 0, 1).getTime());
+                        let navStr = '&mdash;', twrStr = '&mdash;', twrCls = '';
+                        if (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0 && yEnd > yStart) {
+                            const endVal = getTargetPriceAt(yEnd);
+                            const yrRet = getDepositAdjustedReturn(yStart, yEnd);
+                            const pct = yrRet.twr * 100;
+                            navStr = fmtMoney(endVal);
+                            twrStr = `${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%`;
+                            twrCls = pct >= 0 ? 'ov-ret-pos' : 'ov-ret-neg';
+                        }
+                        return `<tr>
+                            <td class="font-mono">${escapeHtml(yrStr)}</td>
+                            <td class="is-num font-mono">${fmtMoney(yDep)}</td>
+                            <td class="is-num font-mono">${fmtMoney(yBuy)}</td>
+                            <td class="is-num font-mono">${fmtMoney(yDiv)}</td>
+                            <td class="is-num font-mono">${navStr}</td>
+                            <td class="is-num font-mono ${twrCls}">${twrStr}</td>
+                        </tr>`;
+                    }).join('');
+                })()}</tbody>
+            </table>
+            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Chronological Transactions</h3>
+            <table class="ov-ledger-table" style="margin-top:0;">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Type</th>
+                        <th>Asset</th>
+                        <th class="is-num">Amount (${escapeHtml(cfg.currency)})</th>
+                        <th class="is-num">Shares</th>
+                        <th>Note</th>
+                    </tr>
+                </thead>
+                <tbody>${rowsHtml}</tbody>
+            </table>
+        `;
     })();
     const traceDrawer = document.getElementById('ov-trace-drawer');
     const traceBackdrop = document.getElementById('ov-trace-backdrop');
