@@ -973,6 +973,11 @@
         <div class="header-right">
             <button type="button" class="header-action-btn" data-home="short"><span>Short-Term</span></button>
             <button type="button" class="header-action-btn" data-home="long"><span>Long-Term</span></button>
+        
+            <button type="button" class="header-action-btn" id="ov-letter-btn" aria-haspopup="dialog" aria-controls="ov-letter-drawer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><polyline points="4,7 12,13 20,7"></polyline></svg>
+                <span>Partner Letter</span>
+            </button>
         </div>
     </div>
 </header>
@@ -1086,6 +1091,14 @@
 </footer>
 
 
+<div class="ov-drawer-backdrop" id="ov-letter-backdrop"></div>
+<aside class="ov-letter-drawer" id="ov-letter-drawer" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="ov-letter-head" style="justify-content:flex-end">
+        <button type="button" class="ov-letter-close" id="ov-letter-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="ov-letter-body"><div class="ov-letter-panel" id="ov-letter-panel-letter"></div></div>
+</aside>
+
 <!-- Asset Traceability Slide-Over Drawer -->
 <div class="ov-drawer-backdrop" id="ov-trace-backdrop"></div>
 <aside class="ov-letter-drawer" id="ov-trace-drawer" role="dialog" aria-modal="true" aria-labelledby="ov-trace-title" aria-hidden="true">
@@ -1136,6 +1149,44 @@ const CURRENCY_SYMBOL = CURRENCY_CODE === 'CNY' || CURRENCY_CODE === 'JPY' ? '¥
 if (typeof simNow !== 'function') {
     window.simNow = function() { return window.__FUTURE_NOW || Date.now(); };
 }
+
+const DEFAULT_PARTNER_MEMORANDUM = {
+    kicker: "Partner Memorandum · Private Ledger",
+    tabs: { letter: "Letter", governance: "Governance & Risk" },
+    letter: {
+        date: "2026 Annual Letter",
+        title: "Compounding Permanent Capital.",
+        salutation: "Dear Partners,",
+        intro: "Chance Roche & Family operates on a simple permanent-capital discipline: channel monthly surplus cash flow into irreplaceable productive businesses and hold through cycles without forced selling.",
+        quote: "“Volatility is not the enemy of permanent capital; permanent impairment is. Our discipline is measured in decades, audited every second.”",
+        pillars: [
+            { heading: "I. Monthly Capital Deployment", body: "Monthly surplus cash is transferred into the brokerage account and deployed into high-conviction productive assets." },
+            { heading: "II. Buy-and-Hold Compounding", body: "Positions are underwritten for multi-year ownership, minimizing turnover, friction, and emotional trading." },
+            { heading: "III. Cash-Flow & Return Separation", body: "New monthly principal is separated from market appreciation so true compounding skill remains transparent." }
+        ],
+        closing: "Holdings, geographic exposure, and deposit-adjusted returns are aggregated automatically from a single minimal ledger.",
+        signoffName: "Managing Partners",
+        signoffRole: "Chance Roche & Family · Investment Committee"
+    },
+    governance: {
+        date: "Institutional Charter · Risk Framework",
+        title: "Governance & Capital Safeguards",
+        intro: "Operating rules designed to protect permanent capital, avoid forced liquidation, and keep portfolio accounting effortless.",
+        metrics: [
+            { key: "Turnover Policy", value: "Buy & Hold", note: "Long-term compounding horizon" },
+            { key: "Net Portfolio Leverage", value: "0.00x", note: "Unencumbered capital base" },
+            { key: "Return Basis", value: "TWR (Dietz)", note: "Deposits excluded from returns" },
+            { key: "Reporting Currency", value: CURRENCY_CODE, note: "Unified base currency" },
+            { key: "Update Cadence", value: "Monthly", note: "Actual + next-month target" },
+            { key: "Asset Classes", value: "4 Buckets", note: "Equities, Bonds, RE, Infra" }
+        ],
+        pillars: [
+            { heading: "Zero Margin Debt", body: "All positions are funded strictly from earned cash flow and reinvested dividends with zero margin borrowing." },
+            { heading: "Principal vs. Gain Clarity", body: "Monthly deposits are logged explicitly so cumulative principal and net market gains are never conflated." },
+            { heading: "Single Source of Truth", body: "Asset-class cards, country exposure maps, and position weights are derived automatically from HOLDINGS_LIST." }
+        ]
+    }
+};
 
 const DEFAULT_PORTFOLIO_META = {
     currency: CURRENCY_CODE,
@@ -2813,7 +2864,12 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     // ---------------------------------------------------------------------
     // Feature 2: Partner Letter Slide-Over Drawer
     // ---------------------------------------------------------------------
-    function closeLetterDrawer() {}
+    const letterBtn=document.getElementById('ov-letter-btn'),letterDrawer=document.getElementById('ov-letter-drawer'),
+          letterBackdrop=document.getElementById('ov-letter-backdrop'),letterClose=document.getElementById('ov-letter-close');
+    function closeLetterDrawer(){if(letterDrawer)letterDrawer.classList.remove('open');if(letterBackdrop)letterBackdrop.classList.remove('open');}
+    if(letterBtn)letterBtn.addEventListener('click',()=>{letterDrawer.classList.add('open');letterBackdrop.classList.add('open');});
+    if(letterClose)letterClose.addEventListener('click',closeLetterDrawer);
+    if(letterBackdrop)letterBackdrop.addEventListener('click',closeLetterDrawer);
     const brandHome = document.getElementById('ov-brand-home');
 
     // ---------------------------------------------------------------------
@@ -2887,6 +2943,17 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     const liveInitialTotal = typeof getTargetPriceAt === 'function' ? getTargetPriceAt(simNow()) : cfg.totalMarketValue;
     window.__syncLivePortfolioValues(liveInitialTotal, computeCurrentRate());
 
+    (function renderLetter(){
+        const L=DEFAULT_PARTNER_MEMORANDUM.letter, el=document.getElementById('ov-letter-panel-letter');
+        if(!el||!L)return;
+        el.innerHTML=`<div class="ov-letter-date">${escapeHtml(L.date)}</div>
+        <h2 class="ov-letter-title font-display">${escapeHtml(L.title)}</h2>
+        <p>${escapeHtml(L.salutation)}</p><p>${escapeHtml(L.intro)}</p>
+        <blockquote class="ov-letter-quote">${escapeHtml(L.quote)}</blockquote>
+        <div class="ov-letter-pillars">${(L.pillars||[]).map(x=>`<div class="ov-letter-pillar"><strong>${escapeHtml(x.heading)}</strong> &mdash; ${escapeHtml(x.body)}</div>`).join('')}</div>
+        <p>${escapeHtml(L.closing)}</p>
+        <div class="ov-letter-sign">${escapeHtml(L.signoffName)}<span>${escapeHtml(L.signoffRole)}</span></div>`;
+    })();
     const traceDrawer = document.getElementById('ov-trace-drawer');
     const traceBackdrop = document.getElementById('ov-trace-backdrop');
     const traceClose = document.getElementById('ov-trace-close');
