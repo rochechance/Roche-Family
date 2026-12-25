@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Fetch VT/BNDW close and update valuation
+      - name: Fetch closing prices and update valuation
         run: |
           python3 - <<'PY'
           import csv, io, json, urllib.request
@@ -40,7 +40,7 @@ jobs:
           today=date.today().isoformat()
           vals=json.load(open('data/long-term-valuations.json'))
           entry={'id':'v-'+today,'date':today,'title':date.today().strftime('%B %Y'),
-                 'valuation':val,'notes':f"VT {px['VT']} / BNDW {px['BNDW']} close"}
+                 'valuation':val,'notes':' '.join(f"{t} {px[t]}" for t in ('VT','GOOGL','META','ANT','AAPL'))+' close'}
           vals=[v for v in vals if v.get('date')!=today]+[entry]
           json.dump(vals,open('data/long-term-valuations.json','w'),indent=2)
           json.dump({'date':today,**px},open('data/prices.json','w'),indent=2)

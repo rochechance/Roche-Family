@@ -1,1 +1,489 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Roche Family Trust</title><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,600;1,400&display=swap"><link rel="stylesheet" href="assets/style.css?v=20261222c"><header class="tb"><a class="bt" id="bt" href="#/">Chance Roche <span class="ba">&amp;</span> Family</a><nav class="tn" id="tn" aria-label="Navigation"></nav></header><main class="cs" id="app"></main><script src="assets/app.js?v=20261222c"></script>
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roche Family Trust</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+:root{--bg:#f5f3ee;--ink:#211f1a;--muted:rgba(33,31,26,.5);--gold:#9a7d3f;--gold-t:#6f5826;--deep:#2c3a30;--deep-l:#3e5343;--deep-m:rgba(44,58,48,.45);--line:rgba(44,58,48,.14);--pos:#3e6b4e;--neg:#a64234}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button{font-family:Roboto,sans-serif;cursor:pointer;background:none;border:none;color:inherit}
+.num{font-variant-numeric:tabular-nums}
+header{padding:16px 24px;border-bottom:1px solid rgba(44,58,48,.12);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;cursor:pointer}
+.brand .ba{font-style:italic;font-weight:400}
+.hnav{display:inline-flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hbtn{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--deep-l);padding:2px 0;border-bottom:1px solid transparent;display:inline-flex;align-items:center;gap:6px}
+.hbtn:hover,.hbtn.on{color:var(--gold-t);border-bottom-color:var(--gold)}
+.hbtn svg{width:13px;height:13px}
+main{padding:clamp(18px,2.8vh,34px) 24px clamp(16px,2.4vh,28px);min-height:calc(100dvh - 115px);display:flex;flex-direction:column}
+.subnav{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.subnav a{font-size:10.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--deep-m);padding-bottom:3px;border-bottom:1.5px solid transparent}
+.subnav a:hover,.subnav a.on{color:var(--ink);border-bottom-color:var(--gold)}
+.ov-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:14px 36px;padding-bottom:clamp(16px,2.4vh,28px);border-bottom:1px solid rgba(44,58,48,.18)}
+.eyebrow{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--deep-m);margin-bottom:10px}
+.total-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.total{font-size:clamp(34px,4.2vw,62px);font-weight:400;line-height:1;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+.unit{font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-t)}
+.kpis{display:inline-flex;align-items:flex-end;padding-bottom:4px}
+.kpi{padding:0 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:5px}
+.kpi:first-child{padding-left:0}.kpi:last-child{border-right:none;padding-right:0}
+.kpi-k{font-size:9.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--deep-m);white-space:nowrap}
+.kpi-vrow{display:flex;align-items:baseline;gap:7px;white-space:nowrap}
+.kpi-v{font-size:16px;font-weight:500;font-variant-numeric:tabular-nums}
+.kpi-sub{font-size:11px;color:var(--gold-t);font-variant-numeric:tabular-nums}
+.pos{color:var(--pos)}.neg{color:var(--neg)}
+.chart-wrap{position:relative;flex:1;min-height:340px;margin-top:clamp(14px,2.2vh,26px)}
+#chart{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;display:block}
+.tip{position:absolute;pointer-events:none;background:var(--deep);color:var(--bg);border:1px solid var(--gold);padding:7px 10px;font-size:11.5px;line-height:1.45;white-space:nowrap;opacity:0;transition:opacity .12s;z-index:5}
+.note{font-size:11px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
+footer{min-height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-top:1px solid rgba(44,58,48,.2);color:var(--deep-l);font-size:10px;letter-spacing:.14em}
+footer .accent{color:var(--gold-t)}
+.back{display:inline-flex;align-items:center;gap:7px;border-bottom:1px solid rgba(44,58,48,.24);padding:4px 0;font-size:10.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
+.back:hover{border-bottom-color:var(--gold);color:var(--gold-t)}
+.detail-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
+.toggle{display:inline-flex;align-items:center;gap:8px}
+.toggle button{font-size:10px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--deep-m);padding:2px 0;border-bottom:1.5px solid transparent}
+.toggle button.on{color:var(--ink);border-bottom-color:var(--gold)}
+.toggle .sep{width:1px;height:10px;background:rgba(44,58,48,.2)}
+.tbl-wrap{border-top:1px solid var(--deep);overflow-x:auto}
+table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
+thead th{padding:14px;font-size:10.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--deep-m);border-bottom:1px solid rgba(44,58,48,.22);white-space:nowrap}
+thead th:first-child{padding-left:0}thead th:last-child{padding-right:0}
+th.n,td.n{text-align:right}
+tbody td{padding:15px 14px;font-size:13.5px;border-bottom:1px solid rgba(44,58,48,.09);vertical-align:middle;white-space:nowrap}
+tbody td:first-child{padding-left:0}tbody td:last-child{padding-right:0}
+tbody tr.click{cursor:pointer}tbody tr:hover{background:rgba(44,58,48,.025)}
+tr.tt td{font-weight:600;border-bottom:none;padding-top:18px}
+tr.sh td{font-weight:600;padding-top:28px;border-bottom:none;letter-spacing:.06em;text-transform:uppercase;font-size:11px;color:var(--deep)}
+.wt{color:var(--gold-t);font-weight:500}.dim{color:var(--deep-m)}
+.treemap{position:relative;height:min(56vh,520px);min-height:340px;border-top:1px solid var(--deep);padding-top:14px}
+.tm-canvas{position:relative;width:100%;height:100%;background:rgba(44,58,48,.04)}
+.tile{position:absolute;border:1.5px solid var(--bg);padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;color:#f5f3ee}
+.tile:hover{filter:brightness(1.08);border-color:var(--gold);z-index:4}
+.tile .tn2{font-size:12px;font-weight:500;line-height:1.25}
+.tile .tm2{display:flex;justify-content:space-between;gap:8px;font-size:11px;margin-top:4px}
+.backdrop{position:fixed;inset:0;background:rgba(33,31,26,.34);z-index:90;opacity:0;pointer-events:none;transition:opacity .25s}
+.backdrop.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(540px,100vw);background:#faf8f4;border-left:1px solid rgba(44,58,48,.2);box-shadow:-20px 0 48px rgba(33,31,26,.12);z-index:100;transform:translateX(100%);transition:transform .3s cubic-bezier(.16,1,.3,1);display:flex;flex-direction:column}
+.drawer.open{transform:translateX(0)}
+.d-head{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;border-bottom:1px solid var(--line)}
+.d-kicker{font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-t)}
+.d-close{border:1px solid rgba(44,58,48,.2);width:28px;height:28px;font-size:16px;color:var(--deep)}
+.d-close:hover{border-color:var(--gold);color:var(--gold-t)}
+.d-tabs{display:flex;gap:20px;padding:0 32px;border-bottom:1px solid rgba(44,58,48,.12)}
+.d-tabs button{font-size:10.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--deep-m);padding:12px 0 10px;border-bottom:1.5px solid transparent}
+.d-tabs button.on{color:var(--ink);border-bottom-color:var(--gold)}
+.d-body{flex:1;overflow-y:auto;padding:32px 36px 44px}
+.d-date{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--deep-m);margin-bottom:10px}
+.d-title{font-size:28px;font-weight:500;line-height:1.2;margin:0 0 22px}
+.d-body p{font-size:14px;line-height:1.8;color:#312f2a;margin:0 0 16px}
+.quote{border-left:2px solid var(--gold);padding:4px 0 4px 16px;margin:22px 0;font-style:italic;font-size:16.5px;line-height:1.6;color:var(--deep)}
+.pillars{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:22px 0;display:flex;flex-direction:column;gap:10px}
+.pillar{font-size:13px;line-height:1.6;color:var(--deep)}.pillar strong{color:var(--ink);font-weight:600}
+.gov{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin:18px 0 24px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.gov-i{display:flex;flex-direction:column;gap:4px}
+.gov-k{font-size:9.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--deep-m)}
+.gov-v{font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
+.gov-n{font-size:11px;color:var(--gold-t)}
+.ledger td,.ledger th{padding:8px 6px;font-size:12px}
+.badge{display:inline-block;padding:1px 6px;border-radius:3px;font-size:10px;background:rgba(44,58,48,.08)}
+.badge.buy{background:rgba(62,107,78,.14);color:#2d533b}.badge.dep{background:rgba(140,122,75,.16);color:#68572d}
+@media(min-width:768px){header{padding:18px 48px}.brand{font-size:24px}main{padding-left:48px;padding-right:48px}footer{padding:0 48px;font-size:12px}}
+@media(max-width:900px){.kpis{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-top:14px;border-top:1px solid rgba(44,58,48,.1)}.kpi{padding:0 10px;min-width:0}.kpi-v{font-size:13px}.kpi-vrow{flex-wrap:wrap;gap:2px 5px;white-space:normal}.kpi-sub{font-size:10px}.kpi-k{white-space:normal}}
+@media(max-width:640px){header{padding:14px 16px}main{padding:24px 16px 40px}.brand{font-size:17px}footer{padding:0 14px;font-size:9.5px}.chart-wrap{min-height:280px}}
+</style></head>
+<body>
+<header>
+  <div class="brand" id="brand" title="Return to Portfolio Overview">Chance Roche <span class="ba">&amp;</span> Family</div>
+  <nav class="hnav" id="hnav"></nav>
+</header>
+<main id="app"></main>
+<footer><span>&copy; <span id="yr">2026</span> <span class="accent">Chance Roche &amp; Family</span>. All rights reserved.</span><span id="foot-r"></span></footer>
+<div class="backdrop" id="backdrop"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="d-head"><span class="d-kicker" id="d-kicker"></span><button class="d-close" id="d-close" aria-label="Close">&times;</button></div>
+  <div class="d-tabs" id="d-tabs" hidden></div>
+  <div class="d-body" id="d-body"></div>
+</aside>
+<script>
+const $=id=>document.getElementById(id),app=$('app');
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=v=>(+v||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const mo=v=>'$'+fmt(v),sg=v=>((+v||0)<0?'-$':'+$')+fmt(Math.abs(+v||0));
+const sh=v=>(+v||0).toLocaleString('en-US',{maximumFractionDigits:4});
+const pc=v=>(+v||0)>=0?'pos':'neg';
+let S={daily:[],monthly:[],cash:[],vals:[],prices:{}};
+let timer=null,chartPts=[],hoverI=-1;
+
+/* ---- our data model (unchanged): JSON + daily GitHub Actions prices ---- */
+function holdings(){
+  const hs={};let inflow=0,bought=0;
+  for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
+    inflow+=+r.cashInflow||0;
+    for(const i of r.items||[]){
+      const tk=String(i.ticker||'').toUpperCase();if(!tk)continue;
+      const h=hs[tk]??={ticker:tk,asset:i.asset||tk,shares:0,cost:0,hist:[]};
+      h.shares+=+i.shares||0;h.cost+=+i.amount||0;bought+=+i.amount||0;
+      h.hist.push({date:r.date,shares:+i.shares||0,amount:+i.amount||0});
+    }
+  }
+  const META={VT:['Vanguard Total World Stock ETF','Global Equity','Global'],ANT:['Anthropic (ANT)','Artificial Intelligence','United States'],
+    GOOGL:['Alphabet (GOOGL)','Internet','United States'],META:['Meta Platforms (META)','Social Media','United States'],
+    AAPL:['Apple (AAPL)','Consumer Electronics','United States'],OPENAI:['OpenAI','Artificial Intelligence','United States'],
+    BYTEDANCE:['ByteDance','Internet','China']};
+  const rows=Object.values(hs).map(h=>{
+    const px=+S.prices[h.ticker]||0,m= META[h.ticker]||[h.asset,'—','—'];
+    const value=h.shares>0&&px>0?h.shares*px:0;
+    return {...h,name:m[0],sector:m[1],country:m[2],price:px,value,
+      pnl:value-h.cost,ret:h.cost>0?(value-h.cost)/h.cost*100:null};
+  }).sort((a,b)=>b.value-a.value||b.cost-a.cost);
+  const cash=Math.max(0,inflow-bought);
+  const total=rows.reduce((s,h)=>s+h.value,0)+cash;
+  rows.forEach(h=>h.weight=total>0?h.value/total*100:0);
+  return {rows,cash,total,inflow,bought};
+}
+const latestMonthly=()=>[...S.monthly].sort((a,b)=>String(b.cycleStart||b.date).localeCompare(String(a.cycleStart||a.date)))[0];
+const latestVal=()=>[...S.vals].sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0];
+function shortAt(t){
+  const m=latestMonthly();if(!m)return 0;
+  const start=new Date((m.cycleStart||m.date)+'T00:00:00Z').getTime();
+  const end=Date.UTC(new Date(start).getUTCFullYear(),new Date(start).getUTCMonth()+1,1);
+  const raw=Math.min(1,Math.max(0,(t-start)/(end-start)));
+  return (+m.retainedPrincipal||0)*Math.pow(2,raw);
+}
+function longAt(t){
+  const v=latestVal();if(!v)return holdings().total;
+  const pts=[...S.vals].sort((a,b)=>String(a.date).localeCompare(String(b.date)))
+    .map(x=>[new Date(x.date+'T00:00:00Z').getTime(),+x.valuation]);
+  const pxT=new Date((S.prices.date||v.date)+'T00:00:00Z').getTime(),pxV=holdings().total;
+  const ex=pts.find(p=>p[0]===pxT);if(ex)ex[1]=pxV;else pts.push([pxT,pxV]);
+  pts.sort((a,b)=>a[0]-b[0]);
+  const vt=pts[pts.length-1][0],vv=pts[pts.length-1][1];
+  if(t<=vt){
+    if(t<=pts[0][0])return pts[0][1];
+    for(let i=1;i<pts.length;i++)if(t<=pts[i][0]){
+      const [t0,v0]=pts[i-1],[t1,v1]=pts[i];return v0+(v1-v0)*(t-t0)/(t1-t0);}
+    return pts[pts.length-1][1];
+  }
+  return vv*Math.pow(1.10,(t-vt)/(365*864e5));
+}
+const totalAt=t=>shortAt(t)+longAt(t);
+
+/* ---- header / subnav ---- */
+const NAV=[['Overview','#/'],['Short-Term','#/short-term'],['Long-Term','#/long-term'],['Equities','#/long-term/equity-holdings']];
+function renderNav(route){
+  $('hnav').innerHTML=NAV.map(([l,h])=>`<a class="hbtn${route===h?' on':''}" href="${h}">${l}</a>`).join('')
+    +`<button class="hbtn" id="letter-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><polyline points="4,7 12,13 20,7"/></svg><span>Partner Letter</span></button>`;
+  $('letter-btn').onclick=()=>openLetter('letter');
+}
+const SUB={short:[['Capital Activity','#/short-term/daily-log'],['Monthly Report','#/short-term/monthly-report'],['Financial Statements','#/short-term/financial-statements']],
+  long:[['Equity Holdings','#/long-term/equity-holdings'],['Cash & Purchases','#/long-term/cash-and-purchases'],['Financial Statements','#/long-term/financial-statements']]};
+const subnav=(k,cur)=>`<div class="subnav">${SUB[k].map(([l,h])=>`<a href="${h}" class="${cur===h?'on':''}">${l}</a>`).join('')}</div>`;
+
+/* ---- three homepages on the base layout ---- */
+function home(kind){
+  const now=Date.now(),m=latestMonthly(),v=latestVal(),H=holdings();
+  const start=new Date((m.cycleStart||m.date)+'T00:00:00Z').getTime();
+  const cycleEnd=Date.UTC(new Date(start).getUTCFullYear(),new Date(start).getUTCMonth()+1,1);
+  const cfg={
+    total:{route:'#/',eye:'Total Market Value',fn:totalAt,base:2e8,
+      kpis:()=>[['Since Inception',sg(totalAt(now)-2e8),((totalAt(now)/2e8-1)*100).toFixed(2)+'%',pc(totalAt(now)-2e8)],
+                ['Short-Term',mo(shortAt(now)),'doubling cycle',''],['Long-Term',mo(longAt(now)),'VT 50% · six companies 50%','']],
+      from:start,to:cycleEnd,note:'Short-term retained principal compounds through the calendar-month cycle; long-term is marked to daily closing prices.'},
+    short:{route:'#/short-term',eye:'Short-Term Investment',fn:shortAt,base:+m.retainedPrincipal,
+      kpis:()=>[['Since Inception',sg(shortAt(now)-m.retainedPrincipal),((shortAt(now)/m.retainedPrincipal-1)*100).toFixed(2)+'%',pc(shortAt(now)-m.retainedPrincipal)],
+                ['Cycle Target',mo(m.retainedPrincipal*2),new Date(cycleEnd).toISOString().slice(0,10),''],
+                ['Retained Principal',mo(m.retainedPrincipal),'from '+ (m.cycleStart||m.date),'']],
+      from:start,to:cycleEnd,note:'Rolling projection between statements: retained principal doubles over the calendar-month cycle.'},
+    long:{route:'#/long-term',eye:'Long-Term Investment',fn:longAt,base:H.inflow,
+      kpis:()=>[['Since Inception',sg(longAt(now)-H.inflow),((longAt(now)/H.inflow-1)*100).toFixed(2)+'%',pc(longAt(now)-H.inflow)],
+                ['Cash Reserve',mo(H.cash),(H.total?H.cash/H.total*100:0).toFixed(2)+'% held for OpenAI · ByteDance',''],
+                ['Prices As Of',esc(S.prices.date||'—'),'daily close, updated automatically','']],
+      from:start,to:Math.max(now+864e5,Date.UTC(2026,11,31)),note:'VT 50%, six companies split 50% equally. OpenAI and ByteDance are reserved placeholders; their share is held in cash.'}
+  }[kind];
+  renderNav(cfg.route);
+  app.innerHTML=(kind==='total'?'':subnav(kind,cfg.route))+`
+    <div class="ov-head"><div><div class="eyebrow">${cfg.eye}</div>
+      <div class="total-row"><span class="total" id="big">$0.00</span><span class="unit">USD</span></div></div>
+      <div class="kpis">${cfg.kpis().map(([k,val,sub,cls])=>`<div class="kpi"><span class="kpi-k">${k}</span>
+        <div class="kpi-vrow"><span class="kpi-v ${cls}">${val}</span><span class="kpi-sub">${sub}</span></div></div>`).join('')}</div></div>
+    <div class="chart-wrap"><canvas id="chart"></canvas><div class="tip" id="tip"></div></div>
+    <div class="note">${cfg.note}</div>`;
+  const tick=()=>{$('big').textContent=mo(cfg.fn(Date.now()));};
+  tick();clearInterval(timer);timer=setInterval(tick,100);
+  const N=140;chartPts=Array.from({length:N+1},(_,i)=>{const t=cfg.from+(cfg.to-cfg.from)*i/N;return[t,cfg.fn(t)];});
+  drawChart();bindChart();
+}
+function drawChart(){
+  const c=$('chart');if(!c||!chartPts.length)return;
+  const r=c.parentElement.getBoundingClientRect(),dpr=devicePixelRatio||1;
+  c.width=r.width*dpr;c.height=r.height*dpr;
+  const x=c.getContext('2d');x.scale(dpr,dpr);
+  const W=r.width,H=r.height,L=8,R=92,T=14,B=30,pw=W-L-R,ph=H-T-B;
+  let lo=Math.min(...chartPts.map(p=>p[1])),hi=Math.max(...chartPts.map(p=>p[1]));
+  const pad=(hi-lo)*0.12||hi*0.01;lo-=pad;hi+=pad;
+  const X=t=>L+(t-chartPts[0][0])/(chartPts[chartPts.length-1][0]-chartPts[0][0])*pw;
+  const Y=v=>T+ph-(v-lo)/(hi-lo)*ph;
+  x.font='10.5px Roboto, sans-serif';x.fillStyle='rgba(111,88,38,.85)';
+  for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4,y=Y(v);
+    x.strokeStyle='rgba(44,58,48,.06)';x.beginPath();x.moveTo(L,y);x.lineTo(L+pw,y);x.stroke();
+    x.fillText('$'+(v/1e6).toFixed(v>1.5e8?0:1)+'M',L+pw+10,y+3);}
+  const fmtD=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
+  const xn=W<600?2:4;for(let i=0;i<=xn;i++){const t=chartPts[0][0]+(chartPts[chartPts.length-1][0]-chartPts[0][0])*i/xn;
+    x.fillStyle='rgba(44,58,48,.45)';x.fillText(fmtD(t),Math.min(X(t),L+pw-44),H-8);}
+  x.beginPath();chartPts.forEach(([t,v],i)=>i?x.lineTo(X(t),Y(v)):x.moveTo(X(t),Y(v)));
+  x.strokeStyle='#2c3a30';x.lineWidth=1.6;x.stroke();
+  x.lineTo(X(chartPts[chartPts.length-1][0]),T+ph);x.lineTo(L,T+ph);x.closePath();
+  x.fillStyle='rgba(44,58,48,.05)';x.fill();
+  const now=Date.now();
+  if(now>chartPts[0][0]&&now<chartPts[chartPts.length-1][0]){
+    x.strokeStyle='rgba(154,125,63,.45)';x.setLineDash([3,3]);
+    x.beginPath();x.moveTo(X(now),T);x.lineTo(X(now),T+ph);x.stroke();x.setLineDash([]);}
+  if(hoverI>=0&&chartPts[hoverI]){const[t,v]=chartPts[hoverI];
+    x.strokeStyle='rgba(33,31,26,.15)';x.beginPath();x.moveTo(X(t),T);x.lineTo(X(t),T+ph);x.stroke();
+    x.fillStyle='#9a7d3f';x.beginPath();x.arc(X(t),Y(v),3.5,0,7);x.fill();}
+  c._geom={L,pw};
+}
+function bindChart(){
+  const c=$('chart'),tip=$('tip');if(!c)return;
+  c.onmousemove=e=>{const r=c.getBoundingClientRect(),g=c._geom;if(!g)return;
+    const ratio=Math.min(1,Math.max(0,(e.clientX-r.left-g.L)/g.pw));
+    hoverI=Math.round(ratio*(chartPts.length-1));drawChart();
+    const[t,v]=chartPts[hoverI];
+    tip.innerHTML=new Date(t).toISOString().slice(0,10)+'<br><b>'+mo(v)+'</b>';
+    tip.style.opacity=1;tip.style.left=Math.min(r.width-150,e.clientX-r.left+14)+'px';
+    tip.style.top=(e.clientY-r.top-10)+'px';};
+  c.onmouseleave=()=>{hoverI=-1;tip.style.opacity=0;drawChart();};
+}
+addEventListener('resize',()=>drawChart());
+
+/* ---- spliced existing pages, in the base layout ---- */
+const tbl=(head,rows)=>`<div class="tbl-wrap"><table><thead><tr>${head.map(h=>h[0]==='!'?`<th class="n">${h.slice(1)}</th>`:`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
+function pageHead(kind,route,eye,title){
+  renderNav(kind==='long'?'#/long-term':'#/short-term');
+  return subnav(kind,route)+`<div class="ov-head" style="margin-bottom:26px"><div>
+    <div class="eyebrow">${eye}</div><div class="total-row"><span class="total" style="font-size:clamp(26px,3vw,40px)">${title}</span></div></div></div>`;
+}
+function capitalActivity(){
+  const rows=[...S.daily].sort((a,b)=>String(b.date).localeCompare(String(a.date)))
+    .flatMap(r=>(r.trades&&r.trades.length?r.trades:[{symbol:'Initial funding',pnl:r.closingBalance}])
+      .map((t,i,a)=>`<tr><td>${esc(r.date)} ${esc(t.time||'')}</td><td>${esc(t.symbol)} ${esc(t.period||'')}</td>
+        <td class="n ${pc(t.pnl)}">${sg(t.pnl)}</td>
+        <td class="n">${mo(r.closingBalance-a.slice(i+1).reduce((s,x)=>s+(+x.pnl||0),0))}</td></tr>`)).join('');
+  app.innerHTML=pageHead('short','#/short-term/daily-log','Short-Term Investment','Capital Activity')
+    +tbl(['Date','Trade','!P&amp;L','!Closing Balance'],rows||'<tr><td colspan="4" class="dim">No records yet.</td></tr>');
+}
+function monthlyReport(){
+  const rows=[...S.monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(r=>
+    `<tr class="sh"><td colspan="2">${esc(r.title||r.date)}</td></tr>
+     <tr><td>Beginning Principal</td><td class="n">${mo(r.beginningPrincipal)}</td></tr>
+     <tr><td>Monthly P&amp;L</td><td class="n ${pc(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
+     ${r.beginningPrincipal>0?`<tr><td>Net Return</td><td class="n ${pc(r.monthlyPnl)}">${(r.monthlyPnl>=0?'+':'')+(r.monthlyPnl/r.beginningPrincipal*100).toFixed(2)}%</td></tr>`:''}
+     <tr><td>Transferred to Long-Term</td><td class="n neg">-${mo(r.transferredToLongTerm)}</td></tr>
+     <tr class="tt"><td>Retained Principal</td><td class="n">${mo(r.retainedPrincipal)}</td></tr>`).join('');
+  app.innerHTML=pageHead('short','#/short-term/monthly-report','Short-Term Investment','Monthly Report')+tbl(['','!'],rows);
+}
+function statements(kind){
+  let rows='';
+  if(kind==='short'){
+    rows=[...S.monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(r=>
+      `<tr class="sh"><td colspan="2">${esc(r.title||r.date)} — Statement of Income</td></tr>
+       <tr><td>Realized Trading Gains / (Losses)</td><td class="n ${pc(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
+       <tr class="sh"><td colspan="2">Statement of Changes in Equity</td></tr>
+       <tr><td>Beginning Principal</td><td class="n">${mo(r.beginningPrincipal)}</td></tr>
+       <tr><td>Add: Net Profit / (Loss)</td><td class="n ${pc(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
+       <tr><td>Less: Transferred to Long-Term</td><td class="n neg">-${mo(r.transferredToLongTerm)}</td></tr>
+       <tr class="tt"><td>Ending Principal (Retained)</td><td class="n">${mo(r.retainedPrincipal)}</td></tr>`).join('');
+  }else{
+    const H=holdings(),v=latestVal(),val=v?+v.valuation:H.total,un=val-H.cash-H.bought;
+    rows=`<tr class="sh"><td colspan="2">Balance Sheet — Assets</td></tr>
+      <tr><td>Cash and Cash Equivalents</td><td class="n">${mo(H.cash)}</td></tr>
+      <tr><td>Investments, at Cost</td><td class="n">${mo(H.bought)}</td></tr>
+      <tr><td>Unrealized Appreciation / (Depreciation)</td><td class="n ${pc(un)}">${sg(un)}</td></tr>
+      <tr class="tt"><td>Total Assets</td><td class="n">${mo(val)}</td></tr>
+      <tr class="sh"><td colspan="2">Liabilities and Equity</td></tr>
+      <tr><td>Total Liabilities</td><td class="n">${mo(0)}</td></tr>
+      <tr><td>Capital Contributions (Cumulative)</td><td class="n">${mo(H.inflow)}</td></tr>
+      <tr><td>Retained Earnings / Unrealized Gain</td><td class="n ${pc(val-H.inflow)}">${sg(val-H.inflow)}</td></tr>
+      <tr class="tt"><td>Total Liabilities and Equity</td><td class="n">${mo(val)}</td></tr>
+      <tr class="sh"><td colspan="2">Statement of Income</td></tr>
+      <tr><td>Dividends and Interest</td><td class="n">${mo(0)}</td></tr>
+      <tr><td>Realized Gains / (Losses)</td><td class="n">${mo(0)}</td></tr>
+      <tr><td>Unrealized Gains / (Losses)</td><td class="n ${pc(un)}">${sg(un)}</td></tr>`;
+  }
+  app.innerHTML=pageHead(kind,`#/${kind}-term/financial-statements`,kind==='short'?'Short-Term Investment':'Long-Term Investment','Financial Statements')
+    +tbl(['','!USD'],rows)+`<div class="note">All amounts in USD. Valuations are marked to daily closing prices${S.prices.date?' as of '+esc(S.prices.date):''}; the rolling homepage figure is an estimate between statements. Cost basis: FIFO.</div>`;
+}
+function cashPurchases(){
+  let bal=0;const j=[];
+  for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
+    if(+r.cashInflow){bal+=+r.cashInflow;
+      j.push(`<tr><td>${esc(r.date)}</td><td>Cash Inflow</td><td class="n"></td><td class="n"></td><td class="n">${sg(r.cashInflow)}</td><td class="n">${mo(bal)}</td></tr>`);}
+    for(const i of r.items||[]){if(!+i.amount&&!+i.shares)continue;bal-=+i.amount||0;
+      j.push(`<tr><td>${esc(r.date)}</td><td>${esc(i.ticker||i.asset)}</td><td class="n">${sh(i.shares)}</td>
+        <td class="n">${+i.shares>0?mo(i.amount/i.shares):'—'}</td><td class="n">${sg(-i.amount)}</td><td class="n">${mo(bal)}</td></tr>`);}
+  }
+  app.innerHTML=pageHead('long','#/long-term/cash-and-purchases','Long-Term Investment','Cash &amp; Purchases')
+    +tbl(['Date','Description','!Shares','!Price','!Amount','!Balance'],j.reverse().join(''));
+}
+let eqMode='table';
+function equities(){
+  renderNav('#/long-term/equity-holdings');
+  const H=holdings();
+  const cashRow={ticker:'CASH',name:'Long-Term Cash Reserve',sector:'Cash',country:'—',value:H.cash,
+    weight:H.total?H.cash/H.total*100:0,cost:H.cash,shares:0,price:0,pnl:0,ret:null,hist:[]};
+  const all=[...H.rows,cashRow];
+  const head=`<div class="detail-nav"><a class="back" href="#/long-term">‹ Back to Overview</a>
+    <div class="toggle"><button data-m="table" class="${eqMode==='table'?'on':''}">Table</button><span class="sep"></span>
+    <button data-m="treemap" class="${eqMode==='treemap'?'on':''}">Treemap</button></div></div>
+    <div class="ov-head" style="border-bottom:none;padding-bottom:18px"><div><div class="eyebrow">Equities</div>
+    <div class="total-row"><span class="total">${mo(H.total)}</span><span class="unit">USD</span></div></div></div>`;
+  let body='';
+  if(eqMode==='table'){
+    body=tbl(['Asset','Sector','Country','!Weight','!Market Value','!Return'],
+      all.map((h,i)=>`<tr class="click" data-i="${i}"><td>${esc(h.name)}</td><td class="dim">${esc(h.sector)}</td>
+        <td class="dim">${esc(h.country)}</td><td class="n wt">${h.weight.toFixed(2)}%</td>
+        <td class="n">${mo(h.value)}</td>
+        <td class="n ${h.ret===null?'dim':pc(h.ret)}">${h.ret===null?'—':(h.ret>=0?'+':'')+h.ret.toFixed(2)+'%'}</td></tr>`).join('')
+      +`<tr class="tt"><td>Total Net Equity</td><td></td><td></td><td class="n">100.00%</td><td class="n">${mo(H.total)}</td><td></td></tr>`)
+      +`<div class="note">Prices as of ${esc(S.prices.date||'—')}, updated automatically each trading day. OpenAI and ByteDance are reserved placeholders at $0; their share is held in the cash reserve. Click a row for its cost ledger.</div>`;
+  }else{
+    body=`<div class="treemap"><div class="tm-canvas" id="tm"></div></div>
+      <div class="note">Area is weight. OpenAI and ByteDance hold $0 and have no area; their reserved share is the cash block.</div>`;
+  }
+  app.innerHTML=subnav('long','#/long-term/equity-holdings')+head+body;
+  app.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{eqMode=b.dataset.m;equities();});
+  app.querySelectorAll('tr.click').forEach(tr=>tr.onclick=()=>openTrace(all[+tr.dataset.i],H));
+  if(eqMode==='treemap')renderTreemap(all.filter(h=>h.value>0));
+}
+function renderTreemap(items){
+  const el=$('tm');if(!el)return;
+  const W=el.clientWidth,Hh=el.clientHeight,total=items.reduce((s,h)=>s+h.value,0);
+  const cols=['#2c3a30','#3e5343','#556b57','#6f5826','#8a6d35','#a64234','#7d8a7a','#4a5d4e'];
+  const out=[];
+  (function layout(list,x,y,w,h){
+    if(!list.length)return;
+    if(list.length===1){out.push([list[0],x,y,w,h]);return;}
+    const sum=list.reduce((s,i)=>s+i.value,0);let acc=0,cut=1;
+    while(cut<list.length-1&&acc+list[cut-1].value<sum/2){acc+=list[cut-1].value;cut++;}
+    const a=list.slice(0,cut),b=list.slice(cut),r=a.reduce((s,i)=>s+i.value,0)/sum;
+    if(w>=h){layout(a,x,y,w*r,h);layout(b,x+w*r,y,w*(1-r),h);}
+    else{layout(a,x,y,w,h*r);layout(b,x,y+h*r,w,h*(1-r));}
+  })(items,0,0,W,Hh);
+  el.innerHTML=out.map(([h,x,y,w,hh],i)=>`<div class="tile" style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;background:${h.ticker==='CASH'?'#8b8d84':cols[i%cols.length]}">
+    <div class="tn2">${esc(h.name)}</div><div class="tm2"><span>${mo(h.value)}</span><b>${h.weight.toFixed(2)}%</b></div></div>`).join('');
+}
+
+/* ---- drawers: partner letter + position traceability ---- */
+function openDrawer(kicker,html,tabs){
+  $('d-kicker').textContent=kicker;$('d-body').innerHTML=html;
+  const t=$('d-tabs');
+  if(tabs){t.hidden=false;t.innerHTML=tabs.map(([k,l])=>`<button data-t="${k}">${l}</button>`).join('');
+    t.querySelectorAll('button').forEach(b=>b.onclick=()=>openLetter(b.dataset.t));}
+  else t.hidden=true;
+  $('drawer').classList.add('open');$('backdrop').classList.add('open');
+  $('drawer').setAttribute('aria-hidden','false');
+}
+function closeDrawer(){$('drawer').classList.remove('open');$('backdrop').classList.remove('open');
+  $('drawer').setAttribute('aria-hidden','true');}
+$('d-close').onclick=closeDrawer;$('backdrop').onclick=closeDrawer;
+addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();});
+function ledgerRows(){
+  const out=[];
+  for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
+    if(+r.cashInflow)out.push({date:r.date,type:'入金',cls:'dep',tk:'CASH',amt:+r.cashInflow,shares:0,note:'Initial funding'});
+    for(const i of r.items||[])if(+i.amount||+i.shares)
+      out.push({date:r.date,type:'买入',cls:'buy',tk:i.ticker,amt:+i.amount,shares:+i.shares,note:i.asset||''});
+  }
+  return out;
+}
+function openLetter(tab){
+  const H=holdings();
+  let html='';
+  if(tab==='letter'){
+    html=`<div class="d-date">2026 Annual Letter</div><h2 class="d-title">Compounding Permanent Capital.</h2>
+    <p>Dear Partners,</p>
+    <p>Chance Roche &amp; Family runs two books. The long-term book holds permanent capital in irreplaceable productive businesses and holds through cycles without forced selling. The short-term book trades intraday price action and retains its principal on a monthly cycle.</p>
+    <blockquote class="quote">“Volatility is not the enemy of permanent capital; permanent impairment is. Our discipline is measured in decades, audited every second.”</blockquote>
+    <div class="pillars">
+      <div class="pillar"><strong>I. Long-Term Allocation</strong> — VT 50% for global breadth; six companies split the other 50% equally. OpenAI and ByteDance places are reserved in cash until they list.</div>
+      <div class="pillar"><strong>II. Buy-and-Hold Compounding</strong> — Positions are underwritten for multi-year ownership, minimizing turnover, friction, and emotional trading.</div>
+      <div class="pillar"><strong>III. Principal vs. Gain Clarity</strong> — Funding, purchases, and market appreciation are kept in separate columns so true compounding remains transparent.</div>
+    </div>
+    <p>Holdings are marked to daily closing prices automatically. Every position can be traced back to its purchase record.</p>
+    <div class="d-title" style="font-size:17px;margin-top:26px">Managing Partners<div class="d-date" style="margin-top:4px">Chance Roche &amp; Family · Investment Committee</div></div>`;
+  }else if(tab==='governance'){
+    html=`<div class="d-date">Institutional Charter · Risk Framework</div><h2 class="d-title">Governance &amp; Capital Safeguards</h2>
+    <p>Operating rules designed to protect permanent capital, avoid forced liquidation, and keep portfolio accounting effortless.</p>
+    <div class="gov">
+      <div class="gov-i"><span class="gov-k">Turnover Policy</span><span class="gov-v">Buy &amp; Hold</span><span class="gov-n">Long-term compounding horizon</span></div>
+      <div class="gov-i"><span class="gov-k">Net Leverage</span><span class="gov-v">0.00x</span><span class="gov-n">Unencumbered capital base</span></div>
+      <div class="gov-i"><span class="gov-k">Allocation</span><span class="gov-v">VT 50% · Six 50%</span><span class="gov-n">Equal split, placeholders in cash</span></div>
+      <div class="gov-i"><span class="gov-k">Reporting Currency</span><span class="gov-v">USD</span><span class="gov-n">Unified base currency</span></div>
+      <div class="gov-i"><span class="gov-k">Price Updates</span><span class="gov-v">Daily Close</span><span class="gov-n">Automatic, each trading day</span></div>
+      <div class="gov-i"><span class="gov-k">Cash Reserve</span><span class="gov-v">${mo(H.cash)}</span><span class="gov-n">Reserved for OpenAI · ByteDance</span></div>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><strong>Zero Margin Debt</strong> — All positions are funded strictly from contributed capital with zero margin borrowing.</div>
+      <div class="pillar"><strong>Single Source of Truth</strong> — Holdings, weights, and statements are all derived from the same purchase records and daily prices.</div>
+    </div>`;
+  }else{
+    const txs=ledgerRows();
+    html=`<div class="d-date">Append-Only Event Ledger · ${txs.length} Entries</div><h2 class="d-title">Full Capital &amp; Trade History</h2>
+    <div class="gov">
+      <div class="gov-i"><span class="gov-k">Cumulative Funding</span><span class="gov-v">${mo(H.inflow)}</span><span class="gov-n">Total cash transferred in</span></div>
+      <div class="gov-i"><span class="gov-k">Total Deployed</span><span class="gov-v">${mo(H.bought)}</span><span class="gov-n">Gross capital invested</span></div>
+    </div>
+    <div class="tbl-wrap" style="border-top:none"><table class="ledger"><thead><tr><th>Date</th><th>Type</th><th>Asset</th><th class="n">Amount (USD)</th><th class="n">Shares</th></tr></thead>
+    <tbody>${[...txs].reverse().map(t=>`<tr><td>${esc(t.date)}</td><td><span class="badge ${t.cls}">${t.type}</span></td>
+      <td>${esc(t.tk)}</td><td class="n">${mo(t.amt)}</td><td class="n">${t.shares?sh(t.shares):'—'}</td></tr>`).join('')}</tbody></table></div>`;
+  }
+  openDrawer('Partner Memorandum · Private Circulation',html,
+    [['letter','Letter'],['governance','Governance & Risk'],['ledger','Ledger']]);
+  $('d-tabs').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
+}
+function openTrace(h,H){
+  const avg=h.shares>0?h.cost/h.shares:0;
+  const txs=(h.hist||[]).filter(t=>t.amount||t.shares).map(t=>`<tr><td>${esc(t.date)}</td>
+    <td><span class="badge buy">买入</span></td><td class="n">${sh(t.shares)}</td><td class="n">${mo(t.amount)}</td>
+    <td class="n">${t.shares>0?mo(t.amount/t.shares):'—'}</td></tr>`).join('');
+  openDrawer('Position Traceability · Cost Ledger',`
+    <div class="d-date">${esc(h.sector)} · ${esc(h.country)}</div><h2 class="d-title">${esc(h.name)}</h2>
+    <div class="gov">
+      <div class="gov-i"><span class="gov-k">Current Value</span><span class="gov-v">${mo(h.value)}</span><span class="gov-n">${h.weight.toFixed(2)}% of portfolio</span></div>
+      <div class="gov-i"><span class="gov-k">Cumulative Cost</span><span class="gov-v">${mo(h.cost)}</span><span class="gov-n">${(h.hist||[]).filter(t=>t.amount).length} buys</span></div>
+      <div class="gov-i"><span class="gov-k">Avg Cost / Share</span><span class="gov-v">${avg?mo(avg):'—'}</span><span class="gov-n">${sh(h.shares)} shares held</span></div>
+      <div class="gov-i"><span class="gov-k">Current Price</span><span class="gov-v">${h.price?mo(h.price):'—'}</span><span class="gov-n">As of ${esc(S.prices.date||'—')}</span></div>
+      <div class="gov-i"><span class="gov-k">Unrealized Return</span><span class="gov-v ${h.ret===null?'':pc(h.ret)}">${h.ret===null?'—':(h.ret>=0?'+':'')+h.ret.toFixed(2)+'%'}</span><span class="gov-n">${h.cost?sg(h.pnl):'Reserved placeholder'}</span></div>
+    </div>
+    ${txs?`<div class="tbl-wrap" style="border-top:none"><table class="ledger"><thead><tr><th>Date</th><th>Type</th><th class="n">Shares</th><th class="n">Amount</th><th class="n">Unit Price</th></tr></thead><tbody>${txs}</tbody></table></div>`
+      :'<p>No purchases recorded yet. This place is reserved; its share is held in the cash reserve.</p>'}`);
+}
+
+/* ---- router ---- */
+function route(){
+  clearInterval(timer);hoverI=-1;closeDrawer();
+  const h=location.hash||'#/';
+  if(h==='#/'||h==='#')return home('total');
+  if(h==='#/short-term')return home('short');
+  if(h==='#/long-term')return home('long');
+  if(h==='#/short-term/daily-log')return capitalActivity();
+  if(h==='#/short-term/monthly-report')return monthlyReport();
+  if(h==='#/short-term/financial-statements')return statements('short');
+  if(h==='#/long-term/financial-statements')return statements('long');
+  if(h==='#/long-term/cash-and-purchases')return cashPurchases();
+  if(h==='#/long-term/equity-holdings')return equities();
+  return home('total');
+}
+$('brand').onclick=()=>{location.hash='#/';};
+addEventListener('hashchange',route);
+const load=p=>fetch(p,{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
+Promise.all(['daily-log','monthly-reports','cash-and-purchases','long-term-valuations','prices']
+  .map(n=>load('data/'+n+'.json'))).then(([daily,monthly,cash,vals,prices])=>{
+  S={daily,monthly,cash,vals,prices:prices&&!Array.isArray(prices)?prices:{}};
+  $('yr').textContent=new Date().getFullYear();
+  $('foot-r').textContent=S.prices.date?'PRICES AS OF '+S.prices.date:'';
+  route();
+});
+</script></body></html>
