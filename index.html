@@ -2712,8 +2712,9 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             window.addEventListener('resize', fitFirstScreen);
             const nav = detailView.querySelector('.ov-detail-nav');
             if (nav) { nav.style.justifyContent = 'flex-end'; nav.style.margin = '24px 0 14px'; }
-            if (treemapWrapEl) { treemapWrapEl.style.borderTop = 'none'; treemapWrapEl.style.paddingTop = '0'; }
-            if (tableWrapEl) tableWrapEl.style.borderTop = 'none';
+            if (treemapWrapEl) { treemapWrapEl.style.borderTop = 'none'; treemapWrapEl.style.paddingTop = '0';
+                treemapWrapEl.style.height = 'calc(100dvh - 130px)'; treemapWrapEl.style.minHeight = '420px'; }
+            if (tableWrapEl) { tableWrapEl.style.borderTop = 'none'; tableWrapEl.style.minHeight = 'calc(100dvh - 130px)'; }
             if (typeof resize === 'function') setTimeout(resize, 50);
             detailView.style.position = 'static';
             const dh = detailView.querySelector('.ov-detail-header');
