@@ -1419,7 +1419,7 @@ function parseHoldingsList() {
                     txs: led ? led.txs : []
                 };
             })
-            .filter(h => h.value > 0);
+            .filter(h => h.value >= 0); // keep $0 placeholders (OpenAI / ByteDance)
     }
     if (typeof HOLDINGS_LIST === 'string' && HOLDINGS_LIST.trim().length > 0) {
         const classMap = {
