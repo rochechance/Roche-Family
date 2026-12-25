@@ -2757,6 +2757,8 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             if (wrap) { wrap.style.height = '440px'; wrap.style.flex = 'none'; wrap.style.minHeight = '440px'; }
             if (typeof resize === 'function') setTimeout(resize, 50);
             detailView.style.position = 'static';
+            const dh = detailView.querySelector('.ov-detail-header');
+            if (dh) dh.style.display = 'none'; // total already shown above the chart
             detailView.style.clear = 'both';
             detailView.style.marginTop = '8px';
         } else {
