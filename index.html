@@ -3357,9 +3357,20 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
   if (kind==='short') {
     const ov = document.getElementById('ov-overview-view');
     const row = document.createElement('div');
-    row.className = 'ov-mini-toggle'; row.style.marginBottom = '18px';
+    row.className = 'ov-mini-toggle';
     row.innerHTML = SUB[kind].map(([l,h])=>`<button type="button" class="ov-mini-toggle-btn" data-go="${h}">${l}</button>`).join('<span class="ov-mini-sep"></span>');
-    ov.insertBefore(row, ov.firstChild);
+    // second screen: chart fills first screen, entries below
+    const fit=()=>{const hh=(document.querySelector('header')||{}).offsetHeight||44;
+      ov.style.display='flex';ov.style.flexDirection='column';
+      ov.style.height=(window.innerHeight-hh-56)+'px';
+      const wrap=document.querySelector('.ov-chart-stage-wrap');
+      if(wrap){wrap.style.flex='1';wrap.style.minHeight='0';}
+      const stage=document.getElementById('chart-stage');
+      if(stage){stage.style.height='100%';stage.style.flex='1';}
+      if(typeof resize==='function')resize();};
+    fit();addEventListener('resize',fit);
+    row.style.cssText='display:flex;justify-content:flex-end;gap:14px;margin:24px 0 14px;min-height:calc(100dvh - 80px);align-items:flex-start';
+    ov.after(row);
     row.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{ location.hash=b.dataset.go; }));
   }
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
