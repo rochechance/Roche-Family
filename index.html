@@ -2727,11 +2727,20 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
 
         const topScreenEl = document.querySelector('.top-screen');
         renderDetailTable();
-        overviewView.hidden = true;
+        const embedded = window.__HOME_KIND === 'long';
+        if (embedded) {
+            // Table/Treemap live directly under the long-term homepage chart
+            overviewView.after(detailView);
+            const back = document.getElementById('ov-detail-back');
+            if (back) back.style.display = 'none';
+            detailView.style.marginTop = '8px';
+        } else {
+            overviewView.hidden = true;
+        }
         detailView.hidden = false;
         if (topScreenEl) topScreenEl.classList.add('is-detail-open');
         document.body.classList.add('is-detail-open');
-        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (!embedded) window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function closeAssetDetail() {
@@ -3312,7 +3321,9 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                 openLetterDrawer();
             } else {
                 closeLetterDrawer();
-                if (detailView && !detailView.hidden) closeAssetDetail();
+                if (window.__HOME_KIND === 'long' && raw === 'long-term') {
+                    if (detailView && detailView.hidden) openAssetDetail('equities');
+                } else if (detailView && !detailView.hidden) closeAssetDetail();
             }
         } finally {
             isApplyingRoute = false;
