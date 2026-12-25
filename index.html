@@ -3398,7 +3398,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
   });
   const SUB = {
     short:[['Capital Activity','#/short-term/daily-log'],['Monthly Report','#/short-term/monthly-report'],['Financial Statements','#/short-term/financial-statements']],
-    long:[['Equity Holdings','#/long-term'],['Financial Statements','#/long-term/financial-statements']]
+    long:[['Equity Holdings','#/long-term'],['Cash & Purchases','#/long-term/cash-and-purchases'],['Financial Statements','#/long-term/financial-statements']]
   };
   if (kind!=='total') {
     const ov = document.getElementById('ov-overview-view');
@@ -3502,33 +3502,6 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
         b.addEventListener('click',()=>{location.hash=b.dataset.go;}));
       document.getElementById('splice-body').innerHTML=p[3](S);
       view.hidden=false;window.scrollTo(0,0);
-    });
-  }
-  if (kind==='long') {
-    load().then(S=>{
-      const detail=document.getElementById('ov-detail-view');
-      if(!detail||document.getElementById('cash-bottom'))return;
-      let bal=0;const rows=[];
-      for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
-        if(+r.cashInflow){bal+=+r.cashInflow;
-          rows.push(`<tr><td>${esc(r.date)}</td><td>Cash Inflow</td><td class="is-num"></td><td class="is-num"></td><td class="is-num">${sg(r.cashInflow)}</td><td class="is-num">${mo(bal)}</td></tr>`);}
-        for(const i of r.items||[]){if(!+i.amount&&!+i.shares)continue;bal-=+i.amount||0;
-          rows.push(`<tr><td>${esc(r.date)}</td><td>${esc(i.ticker||i.asset)}</td><td class="is-num">${sh(i.shares)}</td>
-            <td class="is-num">${+i.shares>0?mo(i.amount/i.shares):'—'}</td><td class="is-num">${sg(-i.amount)}</td><td class="is-num">${mo(bal)}</td></tr>`);}
-      }
-      rows.reverse();
-      const sec=document.createElement('div');sec.id='cash-bottom';sec.style.marginTop='36px';
-      sec.innerHTML=`<div class="ov-eyebrow">Cash &amp; Purchases</div>
-        <div class="ov-table-wrap"><table class="ov-holdings-table"><thead><tr>
-        <th>Date</th><th>Description</th><th class="is-num">Shares</th><th class="is-num">Price</th>
-        <th class="is-num">Amount</th><th class="is-num">Balance</th></tr></thead>
-        <tbody id="cash-bottom-body"></tbody></table></div><div id="cash-sentinel" style="height:1px"></div>`;
-      detail.appendChild(sec);
-      const body=sec.querySelector('#cash-bottom-body');let shown=0;
-      const more=()=>{body.insertAdjacentHTML('beforeend',rows.slice(shown,shown+50).join(''));shown+=50;};
-      more();
-      new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<rows.length)more();})
-        .observe(sec.querySelector('#cash-sentinel'));
     });
   }
   addEventListener('hashchange',()=>{
