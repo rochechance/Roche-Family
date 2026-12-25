@@ -2866,6 +2866,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     // ---------------------------------------------------------------------
     const letterBtn=document.getElementById('ov-letter-btn'),letterDrawer=document.getElementById('ov-letter-drawer'),
           letterBackdrop=document.getElementById('ov-letter-backdrop'),letterClose=document.getElementById('ov-letter-close');
+    function openLetterDrawer(){if(letterDrawer)letterDrawer.classList.add('open');if(letterBackdrop)letterBackdrop.classList.add('open');}
     function closeLetterDrawer(){if(letterDrawer)letterDrawer.classList.remove('open');if(letterBackdrop)letterBackdrop.classList.remove('open');}
     if(letterBtn)letterBtn.addEventListener('click',()=>{letterDrawer.classList.add('open');letterBackdrop.classList.add('open');});
     if(letterClose)letterClose.addEventListener('click',closeLetterDrawer);
@@ -3098,7 +3099,6 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                 }
             } else if (raw === 'letter' || raw === 'letter/governance') {
                 if (detailView && !detailView.hidden) closeAssetDetail();
-                setLetterTab(raw === 'letter/governance' ? 'governance' : 'letter', false);
                 openLetterDrawer();
             } else {
                 closeLetterDrawer();
