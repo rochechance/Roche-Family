@@ -1155,7 +1155,7 @@ document.addEventListener('keydown', e => {
 const CURRENCY_CODE = (typeof PORTFOLIO_CURRENCY !== 'undefined' && PORTFOLIO_CURRENCY) ? PORTFOLIO_CURRENCY : 'CNY';
 const CURRENCY_SYMBOL = CURRENCY_CODE === 'CNY' || CURRENCY_CODE === 'JPY' ? '¥' : '$';
 if (typeof simNow !== 'function') {
-    window.simNow = function() { return Date.now(); };
+    window.simNow = function() { return window.__FUTURE_NOW || Date.now(); };
 }
 
 const DEFAULT_PORTFOLIO_META = {
@@ -1610,7 +1610,7 @@ function getAutoSpanBounds(now) {
     }
     const start = FULL_DATA[0].timestamp;
     const lastDataTs = FULL_DATA[FULL_DATA.length - 1].timestamp;
-    let end = now;
+    let end = Math.max(now, lastDataTs);
     if (end <= start) {
         end = lastDataTs > start ? lastDataTs : start + 86400000;
     }
@@ -2979,7 +2979,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             const totalPrincipal = getCumulativePrincipalAt(nowTs);
             const gainAbs = liveTotal - totalPrincipal;
             // Deposit-adjusted TWR over the (simulated) 10-year history
-            const gainPct = totalPrincipal > 0 ? gainAbs / totalPrincipal * 100 : 0;
+            const gainPct = getDepositAdjustedReturn(startTs, FULL_DATA[FULL_DATA.length - 1].timestamp).twr * 100;
             if (kpiIncPct) {
                 kpiIncPct.textContent = `${gainPct >= 0 ? '+' : ''}${gainPct.toFixed(2)}%`;
                 kpiIncPct.classList.toggle('is-pos', gainPct >= 0);
@@ -2987,10 +2987,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             }
             if (kpiIncAbs) kpiIncAbs.textContent = `${gainAbs >= 0 ? '+' : '-'}${fmtMoney(Math.abs(gainAbs))}`;
 
-            const elapsedDays = Math.max(1, (nowTs - startTs) / 86400000);
-            const cagrVal = elapsedDays >= 365
-                ? Math.pow(1 + gainPct / 100, 365 / elapsedDays) - 1
-                : gainPct / 100;
+            const cagrVal = getAnnualizedCagr();
             if (kpiCagrEl) kpiCagrEl.textContent = `${cagrVal >= 0 ? '+' : ''}${(cagrVal * 100).toFixed(2)}%`;
             if (kpiProjEl) kpiProjEl.textContent = `Since ${FULL_DATA[0].year}`;
 

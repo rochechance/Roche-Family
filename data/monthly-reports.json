@@ -1,13 +1,5402 @@
 [
-  {
-    "id": "m1",
-    "date": "2026-12-21",
-    "cycleStart": "2026-12-21",
-    "title": "December 2026",
-    "beginningPrincipal": 100000000,
-    "monthlyPnl": 0,
-    "transferredToLongTerm": 0,
-    "retainedPrincipal": 100000000,
-    "notes": "Initial funding"
-  }
+ {
+  "date": "2027-01-21",
+  "title": "2027 01",
+  "cycleStart": "2027-01-21",
+  "beginningPrincipal": 100000000.0,
+  "monthlyPnl": 7497688.4,
+  "transferredToLongTerm": 6897873.33,
+  "retainedPrincipal": 100599815.07
+ },
+ {
+  "date": "2027-02-21",
+  "title": "2027 02",
+  "cycleStart": "2027-02-21",
+  "beginningPrincipal": 100599815.07,
+  "monthlyPnl": 8029458.83,
+  "transferredToLongTerm": 7387102.13,
+  "retainedPrincipal": 101242171.78
+ },
+ {
+  "date": "2027-03-21",
+  "title": "2027 03",
+  "cycleStart": "2027-03-21",
+  "beginningPrincipal": 101242171.78,
+  "monthlyPnl": 8543094.51,
+  "transferredToLongTerm": 7859646.95,
+  "retainedPrincipal": 101925619.34
+ },
+ {
+  "date": "2027-04-21",
+  "title": "2027 04",
+  "cycleStart": "2027-04-21",
+  "beginningPrincipal": 101925619.34,
+  "monthlyPnl": 9025625.11,
+  "transferredToLongTerm": 8303575.1,
+  "retainedPrincipal": 102647669.35
+ },
+ {
+  "date": "2027-05-21",
+  "title": "2027 05",
+  "cycleStart": "2027-05-21",
+  "beginningPrincipal": 102647669.35,
+  "monthlyPnl": 9464659.72,
+  "transferredToLongTerm": 8707486.94,
+  "retainedPrincipal": 103404842.13
+ },
+ {
+  "date": "2027-06-21",
+  "title": "2027 06",
+  "cycleStart": "2027-06-21",
+  "beginningPrincipal": 103404842.13,
+  "monthlyPnl": 9848704.18,
+  "transferredToLongTerm": 9060807.84,
+  "retainedPrincipal": 104192738.46
+ },
+ {
+  "date": "2027-07-21",
+  "title": "2027 07",
+  "cycleStart": "2027-07-21",
+  "beginningPrincipal": 104192738.46,
+  "monthlyPnl": 10167476.4,
+  "transferredToLongTerm": 9354078.29,
+  "retainedPrincipal": 105006136.57
+ },
+ {
+  "date": "2027-08-21",
+  "title": "2027 08",
+  "cycleStart": "2027-08-21",
+  "beginningPrincipal": 105006136.57,
+  "monthlyPnl": 10412212.88,
+  "transferredToLongTerm": 9579235.85,
+  "retainedPrincipal": 105839113.6
+ },
+ {
+  "date": "2027-09-21",
+  "title": "2027 09",
+  "cycleStart": "2027-09-21",
+  "beginningPrincipal": 105839113.6,
+  "monthlyPnl": 10575957.51,
+  "transferredToLongTerm": 9729880.91,
+  "retainedPrincipal": 106685190.2
+ },
+ {
+  "date": "2027-10-21",
+  "title": "2027 10",
+  "cycleStart": "2027-10-21",
+  "beginningPrincipal": 106685190.2,
+  "monthlyPnl": 10653821.93,
+  "transferredToLongTerm": 9801516.18,
+  "retainedPrincipal": 107537495.96
+ },
+ {
+  "date": "2027-11-21",
+  "title": "2027 11",
+  "cycleStart": "2027-11-21",
+  "beginningPrincipal": 107537495.96,
+  "monthlyPnl": 10643205.31,
+  "transferredToLongTerm": 9791748.88,
+  "retainedPrincipal": 108388952.38
+ },
+ {
+  "date": "2027-12-21",
+  "title": "2027 12",
+  "cycleStart": "2027-12-21",
+  "beginningPrincipal": 108388952.38,
+  "monthlyPnl": 10543960.53,
+  "transferredToLongTerm": 9700443.69,
+  "retainedPrincipal": 109232469.22
+ },
+ {
+  "date": "2028-01-21",
+  "title": "2028 01",
+  "cycleStart": "2028-01-21",
+  "beginningPrincipal": 109232469.22,
+  "monthlyPnl": 10358494.36,
+  "transferredToLongTerm": 9529814.81,
+  "retainedPrincipal": 110061148.77
+ },
+ {
+  "date": "2028-02-21",
+  "title": "2028 02",
+  "cycleStart": "2028-02-21",
+  "beginningPrincipal": 110061148.77,
+  "monthlyPnl": 10091790.3,
+  "transferredToLongTerm": 9284447.07,
+  "retainedPrincipal": 110868492.0
+ },
+ {
+  "date": "2028-03-21",
+  "title": "2028 03",
+  "cycleStart": "2028-03-21",
+  "beginningPrincipal": 110868492.0,
+  "monthlyPnl": 9751345.56,
+  "transferredToLongTerm": 8971237.92,
+  "retainedPrincipal": 111648599.64
+ },
+ {
+  "date": "2028-04-21",
+  "title": "2028 04",
+  "cycleStart": "2028-04-21",
+  "beginningPrincipal": 111648599.64,
+  "monthlyPnl": 9347017.43,
+  "transferredToLongTerm": 8599256.03,
+  "retainedPrincipal": 112396361.04
+ },
+ {
+  "date": "2028-05-21",
+  "title": "2028 05",
+  "cycleStart": "2028-05-21",
+  "beginningPrincipal": 112396361.04,
+  "monthlyPnl": 8890778.53,
+  "transferredToLongTerm": 8179516.24,
+  "retainedPrincipal": 113107623.32
+ },
+ {
+  "date": "2028-06-21",
+  "title": "2028 06",
+  "cycleStart": "2028-06-21",
+  "beginningPrincipal": 113107623.32,
+  "monthlyPnl": 8396386.09,
+  "transferredToLongTerm": 7724675.21,
+  "retainedPrincipal": 113779334.21
+ },
+ {
+  "date": "2028-07-21",
+  "title": "2028 07",
+  "cycleStart": "2028-07-21",
+  "beginningPrincipal": 113779334.21,
+  "monthlyPnl": 7878975.23,
+  "transferredToLongTerm": 7248657.21,
+  "retainedPrincipal": 114409652.22
+ },
+ {
+  "date": "2028-08-21",
+  "title": "2028 08",
+  "cycleStart": "2028-08-21",
+  "beginningPrincipal": 114409652.22,
+  "monthlyPnl": 7354591.23,
+  "transferredToLongTerm": 6766223.93,
+  "retainedPrincipal": 114998019.52
+ },
+ {
+  "date": "2028-09-21",
+  "title": "2028 09",
+  "cycleStart": "2028-09-21",
+  "beginningPrincipal": 114998019.52,
+  "monthlyPnl": 6839680.07,
+  "transferredToLongTerm": 6292505.67,
+  "retainedPrincipal": 115545193.93
+ },
+ {
+  "date": "2028-10-21",
+  "title": "2028 10",
+  "cycleStart": "2028-10-21",
+  "beginningPrincipal": 115545193.93,
+  "monthlyPnl": 6350558.96,
+  "transferredToLongTerm": 5842514.24,
+  "retainedPrincipal": 116053238.65
+ },
+ {
+  "date": "2028-11-21",
+  "title": "2028 11",
+  "cycleStart": "2028-11-21",
+  "beginningPrincipal": 116053238.65,
+  "monthlyPnl": 5902890.0,
+  "transferredToLongTerm": 5430658.8,
+  "retainedPrincipal": 116525469.85
+ },
+ {
+  "date": "2028-12-21",
+  "title": "2028 12",
+  "cycleStart": "2028-12-21",
+  "beginningPrincipal": 116525469.85,
+  "monthlyPnl": 5511179.9,
+  "transferredToLongTerm": 5070285.51,
+  "retainedPrincipal": 116966364.24
+ },
+ {
+  "date": "2029-01-21",
+  "title": "2029 01",
+  "cycleStart": "2029-01-21",
+  "beginningPrincipal": 116966364.24,
+  "monthlyPnl": 5188326.35,
+  "transferredToLongTerm": 4773260.24,
+  "retainedPrincipal": 117381430.35
+ },
+ {
+  "date": "2029-02-21",
+  "title": "2029 02",
+  "cycleStart": "2029-02-21",
+  "beginningPrincipal": 117381430.35,
+  "monthlyPnl": 4945228.6,
+  "transferredToLongTerm": 4549610.31,
+  "retainedPrincipal": 117777048.63
+ },
+ {
+  "date": "2029-03-21",
+  "title": "2029 03",
+  "cycleStart": "2029-03-21",
+  "beginningPrincipal": 117777048.63,
+  "monthlyPnl": 4790475.04,
+  "transferredToLongTerm": 4407237.04,
+  "retainedPrincipal": 118160286.64
+ },
+ {
+  "date": "2029-04-21",
+  "title": "2029 04",
+  "cycleStart": "2029-04-21",
+  "beginningPrincipal": 118160286.64,
+  "monthlyPnl": 4730116.08,
+  "transferredToLongTerm": 4351706.8,
+  "retainedPrincipal": 118538695.92
+ },
+ {
+  "date": "2029-05-21",
+  "title": "2029 05",
+  "cycleStart": "2029-05-21",
+  "beginningPrincipal": 118538695.92,
+  "monthlyPnl": 4767525.09,
+  "transferredToLongTerm": 4386123.08,
+  "retainedPrincipal": 118920097.93
+ },
+ {
+  "date": "2029-06-21",
+  "title": "2029 06",
+  "cycleStart": "2029-06-21",
+  "beginningPrincipal": 118920097.93,
+  "monthlyPnl": 4903345.8,
+  "transferredToLongTerm": 4511078.13,
+  "retainedPrincipal": 119312365.59
+ },
+ {
+  "date": "2029-07-21",
+  "title": "2029 07",
+  "cycleStart": "2029-07-21",
+  "beginningPrincipal": 119312365.59,
+  "monthlyPnl": 5135520.79,
+  "transferredToLongTerm": 4724679.12,
+  "retainedPrincipal": 119723207.26
+ },
+ {
+  "date": "2029-08-21",
+  "title": "2029 08",
+  "cycleStart": "2029-08-21",
+  "beginningPrincipal": 119723207.26,
+  "monthlyPnl": 5459392.41,
+  "transferredToLongTerm": 5022641.02,
+  "retainedPrincipal": 120159958.65
+ },
+ {
+  "date": "2029-09-21",
+  "title": "2029 09",
+  "cycleStart": "2029-09-21",
+  "beginningPrincipal": 120159958.65,
+  "monthlyPnl": 5867866.22,
+  "transferredToLongTerm": 5398436.92,
+  "retainedPrincipal": 120629387.95
+ },
+ {
+  "date": "2029-10-21",
+  "title": "2029 10",
+  "cycleStart": "2029-10-21",
+  "beginningPrincipal": 120629387.95,
+  "monthlyPnl": 6351626.16,
+  "transferredToLongTerm": 5843496.06,
+  "retainedPrincipal": 121137518.04
+ },
+ {
+  "date": "2029-11-21",
+  "title": "2029 11",
+  "cycleStart": "2029-11-21",
+  "beginningPrincipal": 121137518.04,
+  "monthlyPnl": 6899391.31,
+  "transferredToLongTerm": 6347440.01,
+  "retainedPrincipal": 121689469.34
+ },
+ {
+  "date": "2029-12-21",
+  "title": "2029 12",
+  "cycleStart": "2029-12-21",
+  "beginningPrincipal": 121689469.34,
+  "monthlyPnl": 7498205.14,
+  "transferredToLongTerm": 6898348.73,
+  "retainedPrincipal": 122289325.76
+ },
+ {
+  "date": "2030-01-21",
+  "title": "2030 01",
+  "cycleStart": "2030-01-21",
+  "beginningPrincipal": 122289325.76,
+  "monthlyPnl": 8133749.83,
+  "transferredToLongTerm": 7483049.84,
+  "retainedPrincipal": 122940025.74
+ },
+ {
+  "date": "2030-02-21",
+  "title": "2030 02",
+  "cycleStart": "2030-02-21",
+  "beginningPrincipal": 122940025.74,
+  "monthlyPnl": 8790680.28,
+  "transferredToLongTerm": 8087425.86,
+  "retainedPrincipal": 123643280.16
+ },
+ {
+  "date": "2030-03-21",
+  "title": "2030 03",
+  "cycleStart": "2030-03-21",
+  "beginningPrincipal": 123643280.16,
+  "monthlyPnl": 9452973.84,
+  "transferredToLongTerm": 8696735.93,
+  "retainedPrincipal": 124399518.07
+ },
+ {
+  "date": "2030-04-21",
+  "title": "2030 04",
+  "cycleStart": "2030-04-21",
+  "beginningPrincipal": 124399518.07,
+  "monthlyPnl": 10104293.25,
+  "transferredToLongTerm": 9295949.79,
+  "retainedPrincipal": 125207861.53
+ },
+ {
+  "date": "2030-05-21",
+  "title": "2030 05",
+  "cycleStart": "2030-05-21",
+  "beginningPrincipal": 125207861.53,
+  "monthlyPnl": 10728360.81,
+  "transferredToLongTerm": 9870091.95,
+  "retainedPrincipal": 126066130.4
+ },
+ {
+  "date": "2030-06-21",
+  "title": "2030 06",
+  "cycleStart": "2030-06-21",
+  "beginningPrincipal": 126066130.4,
+  "monthlyPnl": 11309341.87,
+  "transferredToLongTerm": 10404594.52,
+  "retainedPrincipal": 126970877.75
+ },
+ {
+  "date": "2030-07-21",
+  "title": "2030 07",
+  "cycleStart": "2030-07-21",
+  "beginningPrincipal": 126970877.75,
+  "monthlyPnl": 11832234.62,
+  "transferredToLongTerm": 10885655.85,
+  "retainedPrincipal": 127917456.52
+ },
+ {
+  "date": "2030-08-21",
+  "title": "2030 08",
+  "cycleStart": "2030-08-21",
+  "beginningPrincipal": 127917456.52,
+  "monthlyPnl": 12283261.75,
+  "transferredToLongTerm": 11300600.81,
+  "retainedPrincipal": 128900117.46
+ },
+ {
+  "date": "2030-09-21",
+  "title": "2030 09",
+  "cycleStart": "2030-09-21",
+  "beginningPrincipal": 128900117.46,
+  "monthlyPnl": 12650257.44,
+  "transferredToLongTerm": 11638236.84,
+  "retainedPrincipal": 129912138.05
+ },
+ {
+  "date": "2030-10-21",
+  "title": "2030 10",
+  "cycleStart": "2030-10-21",
+  "beginningPrincipal": 129912138.05,
+  "monthlyPnl": 12923040.28,
+  "transferredToLongTerm": 11889197.06,
+  "retainedPrincipal": 130945981.27
+ },
+ {
+  "date": "2030-11-21",
+  "title": "2030 11",
+  "cycleStart": "2030-11-21",
+  "beginningPrincipal": 130945981.27,
+  "monthlyPnl": 13093760.72,
+  "transferredToLongTerm": 12046259.86,
+  "retainedPrincipal": 131993482.13
+ },
+ {
+  "date": "2030-12-21",
+  "title": "2030 12",
+  "cycleStart": "2030-12-21",
+  "beginningPrincipal": 131993482.13,
+  "monthlyPnl": 13157208.95,
+  "transferredToLongTerm": 12104632.23,
+  "retainedPrincipal": 133046058.85
+ },
+ {
+  "date": "2031-01-21",
+  "title": "2031 01",
+  "cycleStart": "2031-01-21",
+  "beginningPrincipal": 133046058.85,
+  "monthlyPnl": 13111067.96,
+  "transferredToLongTerm": 12062182.52,
+  "retainedPrincipal": 134094944.28
+ },
+ {
+  "date": "2031-02-21",
+  "title": "2031 02",
+  "cycleStart": "2031-02-21",
+  "beginningPrincipal": 134094944.28,
+  "monthlyPnl": 12956095.72,
+  "transferredToLongTerm": 11919608.06,
+  "retainedPrincipal": 135131431.94
+ },
+ {
+  "date": "2031-03-21",
+  "title": "2031 03",
+  "cycleStart": "2031-03-21",
+  "beginningPrincipal": 135131431.94,
+  "monthlyPnl": 12696221.44,
+  "transferredToLongTerm": 11680523.73,
+  "retainedPrincipal": 136147129.66
+ },
+ {
+  "date": "2031-04-21",
+  "title": "2031 04",
+  "cycleStart": "2031-04-21",
+  "beginningPrincipal": 136147129.66,
+  "monthlyPnl": 12338542.81,
+  "transferredToLongTerm": 11351459.38,
+  "retainedPrincipal": 137134213.08
+ },
+ {
+  "date": "2031-05-21",
+  "title": "2031 05",
+  "cycleStart": "2031-05-21",
+  "beginningPrincipal": 137134213.08,
+  "monthlyPnl": 11893214.93,
+  "transferredToLongTerm": 10941757.74,
+  "retainedPrincipal": 138085670.28
+ },
+ {
+  "date": "2031-06-21",
+  "title": "2031 06",
+  "cycleStart": "2031-06-21",
+  "beginningPrincipal": 138085670.28,
+  "monthlyPnl": 11373226.64,
+  "transferredToLongTerm": 10463368.51,
+  "retainedPrincipal": 138995528.41
+ },
+ {
+  "date": "2031-07-21",
+  "title": "2031 07",
+  "cycleStart": "2031-07-21",
+  "beginningPrincipal": 138995528.41,
+  "monthlyPnl": 10794065.55,
+  "transferredToLongTerm": 9930540.3,
+  "retainedPrincipal": 139859053.65
+ },
+ {
+  "date": "2031-08-21",
+  "title": "2031 08",
+  "cycleStart": "2031-08-21",
+  "beginningPrincipal": 139859053.65,
+  "monthlyPnl": 10173280.02,
+  "transferredToLongTerm": 9359417.62,
+  "retainedPrincipal": 140672916.05
+ },
+ {
+  "date": "2031-09-21",
+  "title": "2031 09",
+  "cycleStart": "2031-09-21",
+  "beginningPrincipal": 140672916.05,
+  "monthlyPnl": 9529952.31,
+  "transferredToLongTerm": 8767556.12,
+  "retainedPrincipal": 141435312.24
+ },
+ {
+  "date": "2031-10-21",
+  "title": "2031 10",
+  "cycleStart": "2031-10-21",
+  "beginningPrincipal": 141435312.24,
+  "monthlyPnl": 8884103.11,
+  "transferredToLongTerm": 8173374.86,
+  "retainedPrincipal": 142146040.48
+ },
+ {
+  "date": "2031-11-21",
+  "title": "2031 11",
+  "cycleStart": "2031-11-21",
+  "beginningPrincipal": 142146040.48,
+  "monthlyPnl": 8256052.35,
+  "transferredToLongTerm": 7595568.16,
+  "retainedPrincipal": 142806524.67
+ },
+ {
+  "date": "2031-12-21",
+  "title": "2031 12",
+  "cycleStart": "2031-12-21",
+  "beginningPrincipal": 142806524.67,
+  "monthlyPnl": 7665763.8,
+  "transferredToLongTerm": 7052502.7,
+  "retainedPrincipal": 143419785.78
+ },
+ {
+  "date": "2032-01-21",
+  "title": "2032 01",
+  "cycleStart": "2032-01-21",
+  "beginningPrincipal": 143419785.78,
+  "monthlyPnl": 7132202.31,
+  "transferredToLongTerm": 6561626.12,
+  "retainedPrincipal": 143990361.96
+ },
+ {
+  "date": "2032-02-21",
+  "title": "2032 02",
+  "cycleStart": "2032-02-21",
+  "beginningPrincipal": 143990361.96,
+  "monthlyPnl": 6672731.02,
+  "transferredToLongTerm": 6138912.54,
+  "retainedPrincipal": 144524180.44
+ },
+ {
+  "date": "2032-03-21",
+  "title": "2032 03",
+  "cycleStart": "2032-03-21",
+  "beginningPrincipal": 144524180.44,
+  "monthlyPnl": 6302573.37,
+  "transferredToLongTerm": 5798367.5,
+  "retainedPrincipal": 145028386.31
+ },
+ {
+  "date": "2032-04-21",
+  "title": "2032 04",
+  "cycleStart": "2032-04-21",
+  "beginningPrincipal": 145028386.31,
+  "monthlyPnl": 6034359.56,
+  "transferredToLongTerm": 5551610.79,
+  "retainedPrincipal": 145511135.08
+ },
+ {
+  "date": "2032-05-21",
+  "title": "2032 05",
+  "cycleStart": "2032-05-21",
+  "beginningPrincipal": 145511135.08,
+  "monthlyPnl": 5877771.93,
+  "transferredToLongTerm": 5407550.18,
+  "retainedPrincipal": 145981356.83
+ },
+ {
+  "date": "2032-06-21",
+  "title": "2032 06",
+  "cycleStart": "2032-06-21",
+  "beginningPrincipal": 145981356.83,
+  "monthlyPnl": 5839297.16,
+  "transferredToLongTerm": 5372153.39,
+  "retainedPrincipal": 146448500.6
+ },
+ {
+  "date": "2032-07-21",
+  "title": "2032 07",
+  "cycleStart": "2032-07-21",
+  "beginningPrincipal": 146448500.6,
+  "monthlyPnl": 5922087.25,
+  "transferredToLongTerm": 5448320.27,
+  "retainedPrincipal": 146922267.58
+ },
+ {
+  "date": "2032-08-21",
+  "title": "2032 08",
+  "cycleStart": "2032-08-21",
+  "beginningPrincipal": 146922267.58,
+  "monthlyPnl": 6125925.59,
+  "transferredToLongTerm": 5635851.54,
+  "retainedPrincipal": 147412341.63
+ },
+ {
+  "date": "2032-09-21",
+  "title": "2032 09",
+  "cycleStart": "2032-09-21",
+  "beginningPrincipal": 147412341.63,
+  "monthlyPnl": 6447290.26,
+  "transferredToLongTerm": 5931507.04,
+  "retainedPrincipal": 147928124.85
+ },
+ {
+  "date": "2032-10-21",
+  "title": "2032 10",
+  "cycleStart": "2032-10-21",
+  "beginningPrincipal": 147928124.85,
+  "monthlyPnl": 6879503.16,
+  "transferredToLongTerm": 6329142.9,
+  "retainedPrincipal": 148478485.1
+ },
+ {
+  "date": "2032-11-21",
+  "title": "2032 11",
+  "cycleStart": "2032-11-21",
+  "beginningPrincipal": 148478485.1,
+  "monthlyPnl": 7412952.32,
+  "transferredToLongTerm": 6819916.13,
+  "retainedPrincipal": 149071521.29
+ },
+ {
+  "date": "2032-12-21",
+  "title": "2032 12",
+  "cycleStart": "2032-12-21",
+  "beginningPrincipal": 149071521.29,
+  "monthlyPnl": 8035374.26,
+  "transferredToLongTerm": 7392544.31,
+  "retainedPrincipal": 149714351.23
+ },
+ {
+  "date": "2033-01-21",
+  "title": "2033 01",
+  "cycleStart": "2033-01-21",
+  "beginningPrincipal": 149714351.23,
+  "monthlyPnl": 8732183.96,
+  "transferredToLongTerm": 8033609.24,
+  "retainedPrincipal": 150412925.95
+ },
+ {
+  "date": "2033-02-21",
+  "title": "2033 02",
+  "cycleStart": "2033-02-21",
+  "beginningPrincipal": 150412925.95,
+  "monthlyPnl": 9486842.11,
+  "transferredToLongTerm": 8727894.74,
+  "retainedPrincipal": 151171873.32
+ },
+ {
+  "date": "2033-03-21",
+  "title": "2033 03",
+  "cycleStart": "2033-03-21",
+  "beginningPrincipal": 151171873.32,
+  "monthlyPnl": 10281250.97,
+  "transferredToLongTerm": 9458750.89,
+  "retainedPrincipal": 151994373.39
+ },
+ {
+  "date": "2033-04-21",
+  "title": "2033 04",
+  "cycleStart": "2033-04-21",
+  "beginningPrincipal": 151994373.39,
+  "monthlyPnl": 11096172.85,
+  "transferredToLongTerm": 10208479.02,
+  "retainedPrincipal": 152882067.22
+ },
+ {
+  "date": "2033-05-21",
+  "title": "2033 05",
+  "cycleStart": "2033-05-21",
+  "beginningPrincipal": 152882067.22,
+  "monthlyPnl": 11911667.0,
+  "transferredToLongTerm": 10958733.64,
+  "retainedPrincipal": 153835000.58
+ },
+ {
+  "date": "2033-06-21",
+  "title": "2033 06",
+  "cycleStart": "2033-06-21",
+  "beginningPrincipal": 153835000.58,
+  "monthlyPnl": 12707541.93,
+  "transferredToLongTerm": 11690938.58,
+  "retainedPrincipal": 154851603.94
+ },
+ {
+  "date": "2033-07-21",
+  "title": "2033 07",
+  "cycleStart": "2033-07-21",
+  "beginningPrincipal": 154851603.94,
+  "monthlyPnl": 13463821.05,
+  "transferredToLongTerm": 12386715.36,
+  "retainedPrincipal": 155928709.62
+ },
+ {
+  "date": "2033-08-21",
+  "title": "2033 08",
+  "cycleStart": "2033-08-21",
+  "beginningPrincipal": 155928709.62,
+  "monthlyPnl": 14161218.69,
+  "transferredToLongTerm": 13028321.2,
+  "retainedPrincipal": 157061607.12
+ },
+ {
+  "date": "2033-09-21",
+  "title": "2033 09",
+  "cycleStart": "2033-09-21",
+  "beginningPrincipal": 157061607.12,
+  "monthlyPnl": 14781622.71,
+  "transferredToLongTerm": 13599092.9,
+  "retainedPrincipal": 158244136.93
+ },
+ {
+  "date": "2033-10-21",
+  "title": "2033 10",
+  "cycleStart": "2033-10-21",
+  "beginningPrincipal": 158244136.93,
+  "monthlyPnl": 15308577.1,
+  "transferredToLongTerm": 14083890.93,
+  "retainedPrincipal": 159468823.1
+ },
+ {
+  "date": "2033-11-21",
+  "title": "2033 11",
+  "cycleStart": "2033-11-21",
+  "beginningPrincipal": 159468823.1,
+  "monthlyPnl": 15727755.71,
+  "transferredToLongTerm": 14469535.25,
+  "retainedPrincipal": 160727043.56
+ },
+ {
+  "date": "2033-12-21",
+  "title": "2033 12",
+  "cycleStart": "2033-12-21",
+  "beginningPrincipal": 160727043.56,
+  "monthlyPnl": 16027414.8,
+  "transferredToLongTerm": 14745221.61,
+  "retainedPrincipal": 162009236.74
+ },
+ {
+  "date": "2034-01-21",
+  "title": "2034 01",
+  "cycleStart": "2034-01-21",
+  "beginningPrincipal": 162009236.74,
+  "monthlyPnl": 16198809.04,
+  "transferredToLongTerm": 14902904.32,
+  "retainedPrincipal": 163305141.46
+ },
+ {
+  "date": "2034-02-21",
+  "title": "2034 02",
+  "cycleStart": "2034-02-21",
+  "beginningPrincipal": 163305141.46,
+  "monthlyPnl": 16236553.24,
+  "transferredToLongTerm": 14937628.98,
+  "retainedPrincipal": 164604065.72
+ },
+ {
+  "date": "2034-03-21",
+  "title": "2034 03",
+  "cycleStart": "2034-03-21",
+  "beginningPrincipal": 164604065.72,
+  "monthlyPnl": 16138910.42,
+  "transferredToLongTerm": 14847797.58,
+  "retainedPrincipal": 165895178.56
+ },
+ {
+  "date": "2034-04-21",
+  "title": "2034 04",
+  "cycleStart": "2034-04-21",
+  "beginningPrincipal": 165895178.56,
+  "monthlyPnl": 15907986.63,
+  "transferredToLongTerm": 14635347.7,
+  "retainedPrincipal": 167167817.49
+ },
+ {
+  "date": "2034-05-21",
+  "title": "2034 05",
+  "cycleStart": "2034-05-21",
+  "beginningPrincipal": 167167817.49,
+  "monthlyPnl": 15549814.5,
+  "transferredToLongTerm": 14305829.34,
+  "retainedPrincipal": 168411802.65
+ },
+ {
+  "date": "2034-06-21",
+  "title": "2034 06",
+  "cycleStart": "2034-06-21",
+  "beginningPrincipal": 168411802.65,
+  "monthlyPnl": 15074310.61,
+  "transferredToLongTerm": 13868365.76,
+  "retainedPrincipal": 169617747.5
+ },
+ {
+  "date": "2034-07-21",
+  "title": "2034 07",
+  "cycleStart": "2034-07-21",
+  "beginningPrincipal": 169617747.5,
+  "monthlyPnl": 14495096.78,
+  "transferredToLongTerm": 13335489.03,
+  "retainedPrincipal": 170777355.24
+ },
+ {
+  "date": "2034-08-21",
+  "title": "2034 08",
+  "cycleStart": "2034-08-21",
+  "beginningPrincipal": 170777355.24,
+  "monthlyPnl": 13829182.14,
+  "transferredToLongTerm": 12722847.57,
+  "retainedPrincipal": 171883689.81
+ },
+ {
+  "date": "2034-09-21",
+  "title": "2034 09",
+  "cycleStart": "2034-09-21",
+  "beginningPrincipal": 171883689.81,
+  "monthlyPnl": 13096510.07,
+  "transferredToLongTerm": 12048789.26,
+  "retainedPrincipal": 172931410.61
+ },
+ {
+  "date": "2034-10-21",
+  "title": "2034 10",
+  "cycleStart": "2034-10-21",
+  "beginningPrincipal": 172931410.61,
+  "monthlyPnl": 12319382.24,
+  "transferredToLongTerm": 11333831.66,
+  "retainedPrincipal": 173916961.19
+ },
+ {
+  "date": "2034-11-21",
+  "title": "2034 11",
+  "cycleStart": "2034-11-21",
+  "beginningPrincipal": 173916961.19,
+  "monthlyPnl": 11521780.05,
+  "transferredToLongTerm": 10600037.65,
+  "retainedPrincipal": 174838703.6
+ },
+ {
+  "date": "2034-12-21",
+  "title": "2034 12",
+  "cycleStart": "2034-12-21",
+  "beginningPrincipal": 174838703.6,
+  "monthlyPnl": 10728609.97,
+  "transferredToLongTerm": 9870321.17,
+  "retainedPrincipal": 175696992.39
+ },
+ {
+  "date": "2035-01-21",
+  "title": "2035 01",
+  "cycleStart": "2035-01-21",
+  "beginningPrincipal": 175696992.39,
+  "monthlyPnl": 9964904.88,
+  "transferredToLongTerm": 9167712.49,
+  "retainedPrincipal": 176494184.79
+ },
+ {
+  "date": "2035-02-21",
+  "title": "2035 02",
+  "cycleStart": "2035-02-21",
+  "beginningPrincipal": 176494184.79,
+  "monthlyPnl": 9255016.13,
+  "transferredToLongTerm": 8514614.84,
+  "retainedPrincipal": 177234586.08
+ },
+ {
+  "date": "2035-03-21",
+  "title": "2035 03",
+  "cycleStart": "2035-03-21",
+  "beginningPrincipal": 177234586.08,
+  "monthlyPnl": 8621831.61,
+  "transferredToLongTerm": 7932085.08,
+  "retainedPrincipal": 177924332.6
+ },
+ {
+  "date": "2035-04-21",
+  "title": "2035 04",
+  "cycleStart": "2035-04-21",
+  "beginningPrincipal": 177924332.6,
+  "monthlyPnl": 8086052.84,
+  "transferredToLongTerm": 7439168.62,
+  "retainedPrincipal": 178571216.83
+ },
+ {
+  "date": "2035-05-21",
+  "title": "2035 05",
+  "cycleStart": "2035-05-21",
+  "beginningPrincipal": 178571216.83,
+  "monthlyPnl": 7665560.04,
+  "transferredToLongTerm": 7052315.24,
+  "retainedPrincipal": 179184461.64
+ },
+ {
+  "date": "2035-06-21",
+  "title": "2035 06",
+  "cycleStart": "2035-06-21",
+  "beginningPrincipal": 179184461.64,
+  "monthlyPnl": 7374887.55,
+  "transferredToLongTerm": 6784896.55,
+  "retainedPrincipal": 179774452.64
+ },
+ {
+  "date": "2035-07-21",
+  "title": "2035 07",
+  "cycleStart": "2035-07-21",
+  "beginningPrincipal": 179774452.64,
+  "monthlyPnl": 7224825.16,
+  "transferredToLongTerm": 6646839.15,
+  "retainedPrincipal": 180352438.65
+ },
+ {
+  "date": "2035-08-21",
+  "title": "2035 08",
+  "cycleStart": "2035-08-21",
+  "beginningPrincipal": 180352438.65,
+  "monthlyPnl": 7222152.68,
+  "transferredToLongTerm": 6644380.47,
+  "retainedPrincipal": 180930210.87
+ },
+ {
+  "date": "2035-09-21",
+  "title": "2035 09",
+  "cycleStart": "2035-09-21",
+  "beginningPrincipal": 180930210.87,
+  "monthlyPnl": 7369508.19,
+  "transferredToLongTerm": 6779947.54,
+  "retainedPrincipal": 181519771.52
+ },
+ {
+  "date": "2035-10-21",
+  "title": "2035 10",
+  "cycleStart": "2035-10-21",
+  "beginningPrincipal": 181519771.52,
+  "monthlyPnl": 7665383.51,
+  "transferredToLongTerm": 7052152.83,
+  "retainedPrincipal": 182133002.2
+ },
+ {
+  "date": "2035-11-21",
+  "title": "2035 11",
+  "cycleStart": "2035-11-21",
+  "beginningPrincipal": 182133002.2,
+  "monthlyPnl": 8104235.72,
+  "transferredToLongTerm": 7455896.86,
+  "retainedPrincipal": 182781341.06
+ },
+ {
+  "date": "2035-12-21",
+  "title": "2035 12",
+  "cycleStart": "2035-12-21",
+  "beginningPrincipal": 182781341.06,
+  "monthlyPnl": 8676700.19,
+  "transferredToLongTerm": 7982564.18,
+  "retainedPrincipal": 183475477.08
+ },
+ {
+  "date": "2036-01-21",
+  "title": "2036 01",
+  "cycleStart": "2036-01-21",
+  "beginningPrincipal": 183475477.08,
+  "monthlyPnl": 9369888.94,
+  "transferredToLongTerm": 8620297.83,
+  "retainedPrincipal": 184225068.19
+ },
+ {
+  "date": "2036-02-21",
+  "title": "2036 02",
+  "cycleStart": "2036-02-21",
+  "beginningPrincipal": 184225068.19,
+  "monthlyPnl": 10167758.31,
+  "transferredToLongTerm": 9354337.64,
+  "retainedPrincipal": 185038488.86
+ },
+ {
+  "date": "2036-03-21",
+  "title": "2036 03",
+  "cycleStart": "2036-03-21",
+  "beginningPrincipal": 185038488.86,
+  "monthlyPnl": 11051531.34,
+  "transferredToLongTerm": 10167408.83,
+  "retainedPrincipal": 185922611.36
+ },
+ {
+  "date": "2036-04-21",
+  "title": "2036 04",
+  "cycleStart": "2036-04-21",
+  "beginningPrincipal": 185922611.36,
+  "monthlyPnl": 12000162.64,
+  "transferredToLongTerm": 11040149.63,
+  "retainedPrincipal": 186882624.37
+ },
+ {
+  "date": "2036-05-21",
+  "title": "2036 05",
+  "cycleStart": "2036-05-21",
+  "beginningPrincipal": 186882624.37,
+  "monthlyPnl": 12990836.1,
+  "transferredToLongTerm": 11951569.21,
+  "retainedPrincipal": 187921891.26
+ },
+ {
+  "date": "2036-06-21",
+  "title": "2036 06",
+  "cycleStart": "2036-06-21",
+  "beginningPrincipal": 187921891.26,
+  "monthlyPnl": 13999488.65,
+  "transferredToLongTerm": 12879529.56,
+  "retainedPrincipal": 189041850.35
+ },
+ {
+  "date": "2036-07-21",
+  "title": "2036 07",
+  "cycleStart": "2036-07-21",
+  "beginningPrincipal": 189041850.35,
+  "monthlyPnl": 15001355.55,
+  "transferredToLongTerm": 13801247.11,
+  "retainedPrincipal": 190241958.8
+ },
+ {
+  "date": "2036-08-21",
+  "title": "2036 08",
+  "cycleStart": "2036-08-21",
+  "beginningPrincipal": 190241958.8,
+  "monthlyPnl": 15971533.94,
+  "transferredToLongTerm": 14693811.23,
+  "retainedPrincipal": 191519681.51
+ },
+ {
+  "date": "2036-09-21",
+  "title": "2036 09",
+  "cycleStart": "2036-09-21",
+  "beginningPrincipal": 191519681.51,
+  "monthlyPnl": 16885561.8,
+  "transferredToLongTerm": 15534716.85,
+  "retainedPrincipal": 192870526.46
+ },
+ {
+  "date": "2036-10-21",
+  "title": "2036 10",
+  "cycleStart": "2036-10-21",
+  "beginningPrincipal": 192870526.46,
+  "monthlyPnl": 17720008.57,
+  "transferredToLongTerm": 16302407.88,
+  "retainedPrincipal": 194288127.14
+ },
+ {
+  "date": "2036-11-21",
+  "title": "2036 11",
+  "cycleStart": "2036-11-21",
+  "beginningPrincipal": 194288127.14,
+  "monthlyPnl": 18453071.77,
+  "transferredToLongTerm": 16976826.03,
+  "retainedPrincipal": 195764372.88
+ },
+ {
+  "date": "2036-12-21",
+  "title": "2036 12",
+  "cycleStart": "2036-12-21",
+  "beginningPrincipal": 195764372.88,
+  "monthlyPnl": 19065170.74,
+  "transferredToLongTerm": 17539957.08,
+  "retainedPrincipal": 197289586.54
+ },
+ {
+  "date": "2037-01-21",
+  "title": "2037 01",
+  "cycleStart": "2037-01-21",
+  "beginningPrincipal": 197289586.54,
+  "monthlyPnl": 19539525.23,
+  "transferredToLongTerm": 17976363.21,
+  "retainedPrincipal": 198852748.56
+ },
+ {
+  "date": "2037-02-21",
+  "title": "2037 02",
+  "cycleStart": "2037-02-21",
+  "beginningPrincipal": 198852748.56,
+  "monthlyPnl": 19862702.54,
+  "transferredToLongTerm": 18273686.34,
+  "retainedPrincipal": 200441764.76
+ },
+ {
+  "date": "2037-03-21",
+  "title": "2037 03",
+  "cycleStart": "2037-03-21",
+  "beginningPrincipal": 200441764.76,
+  "monthlyPnl": 20025113.23,
+  "transferredToLongTerm": 18423104.17,
+  "retainedPrincipal": 202043773.82
+ },
+ {
+  "date": "2037-04-21",
+  "title": "2037 04",
+  "cycleStart": "2037-04-21",
+  "beginningPrincipal": 202043773.82,
+  "monthlyPnl": 20021432.81,
+  "transferredToLongTerm": 18419718.18,
+  "retainedPrincipal": 203645488.45
+ },
+ {
+  "date": "2037-05-21",
+  "title": "2037 05",
+  "cycleStart": "2037-05-21",
+  "beginningPrincipal": 203645488.45,
+  "monthlyPnl": 19850925.16,
+  "transferredToLongTerm": 18262851.14,
+  "retainedPrincipal": 205233562.46
+ },
+ {
+  "date": "2037-06-21",
+  "title": "2037 06",
+  "cycleStart": "2037-06-21",
+  "beginningPrincipal": 205233562.46,
+  "monthlyPnl": 19517643.89,
+  "transferredToLongTerm": 17956232.38,
+  "retainedPrincipal": 206794973.97
+ },
+ {
+  "date": "2037-07-21",
+  "title": "2037 07",
+  "cycleStart": "2037-07-21",
+  "beginningPrincipal": 206794973.97,
+  "monthlyPnl": 19030490.26,
+  "transferredToLongTerm": 17508051.04,
+  "retainedPrincipal": 208317413.19
+ },
+ {
+  "date": "2037-08-21",
+  "title": "2037 08",
+  "cycleStart": "2037-08-21",
+  "beginningPrincipal": 208317413.19,
+  "monthlyPnl": 18403110.97,
+  "transferredToLongTerm": 16930862.09,
+  "retainedPrincipal": 209789662.07
+ },
+ {
+  "date": "2037-09-21",
+  "title": "2037 09",
+  "cycleStart": "2037-09-21",
+  "beginningPrincipal": 209789662.07,
+  "monthlyPnl": 17653625.96,
+  "transferredToLongTerm": 16241335.88,
+  "retainedPrincipal": 211201952.15
+ },
+ {
+  "date": "2037-10-21",
+  "title": "2037 10",
+  "cycleStart": "2037-10-21",
+  "beginningPrincipal": 211201952.15,
+  "monthlyPnl": 16804184.73,
+  "transferredToLongTerm": 15459849.95,
+  "retainedPrincipal": 212546286.92
+ },
+ {
+  "date": "2037-11-21",
+  "title": "2037 11",
+  "cycleStart": "2037-11-21",
+  "beginningPrincipal": 212546286.92,
+  "monthlyPnl": 15880359.54,
+  "transferredToLongTerm": 14609930.77,
+  "retainedPrincipal": 213816715.69
+ },
+ {
+  "date": "2037-12-21",
+  "title": "2037 12",
+  "cycleStart": "2037-12-21",
+  "beginningPrincipal": 213816715.69,
+  "monthlyPnl": 14910393.36,
+  "transferredToLongTerm": 13717561.89,
+  "retainedPrincipal": 215009547.16
+ },
+ {
+  "date": "2038-01-21",
+  "title": "2038 01",
+  "cycleStart": "2038-01-21",
+  "beginningPrincipal": 215009547.16,
+  "monthlyPnl": 13924330.3,
+  "transferredToLongTerm": 12810383.88,
+  "retainedPrincipal": 216123493.58
+ },
+ {
+  "date": "2038-02-21",
+  "title": "2038 02",
+  "cycleStart": "2038-02-21",
+  "beginningPrincipal": 216123493.58,
+  "monthlyPnl": 12953063.43,
+  "transferredToLongTerm": 11916818.36,
+  "retainedPrincipal": 217159738.66
+ },
+ {
+  "date": "2038-03-21",
+  "title": "2038 03",
+  "cycleStart": "2038-03-21",
+  "beginningPrincipal": 217159738.66,
+  "monthlyPnl": 12027341.01,
+  "transferredToLongTerm": 11065153.73,
+  "retainedPrincipal": 218121925.94
+ },
+ {
+  "date": "2038-04-21",
+  "title": "2038 04",
+  "cycleStart": "2038-04-21",
+  "beginningPrincipal": 218121925.94,
+  "monthlyPnl": 11176774.41,
+  "transferredToLongTerm": 10282632.46,
+  "retainedPrincipal": 219016067.89
+ },
+ {
+  "date": "2038-05-21",
+  "title": "2038 05",
+  "cycleStart": "2038-05-21",
+  "beginningPrincipal": 219016067.89,
+  "monthlyPnl": 10428890.82,
+  "transferredToLongTerm": 9594579.56,
+  "retainedPrincipal": 219850379.15
+ },
+ {
+  "date": "2038-06-21",
+  "title": "2038 06",
+  "cycleStart": "2038-06-21",
+  "beginningPrincipal": 219850379.15,
+  "monthlyPnl": 9808270.24,
+  "transferredToLongTerm": 9023608.62,
+  "retainedPrincipal": 220635040.77
+ },
+ {
+  "date": "2038-07-21",
+  "title": "2038 07",
+  "cycleStart": "2038-07-21",
+  "beginningPrincipal": 220635040.77,
+  "monthlyPnl": 9335800.24,
+  "transferredToLongTerm": 8588936.22,
+  "retainedPrincipal": 221381904.79
+ },
+ {
+  "date": "2038-08-21",
+  "title": "2038 08",
+  "cycleStart": "2038-08-21",
+  "beginningPrincipal": 221381904.79,
+  "monthlyPnl": 9028073.71,
+  "transferredToLongTerm": 8305827.81,
+  "retainedPrincipal": 222104150.69
+ },
+ {
+  "date": "2038-09-21",
+  "title": "2038 09",
+  "cycleStart": "2038-09-21",
+  "beginningPrincipal": 222104150.69,
+  "monthlyPnl": 8896945.71,
+  "transferredToLongTerm": 8185190.06,
+  "retainedPrincipal": 222815906.35
+ },
+ {
+  "date": "2038-10-21",
+  "title": "2038 10",
+  "cycleStart": "2038-10-21",
+  "beginningPrincipal": 222815906.35,
+  "monthlyPnl": 8949255.92,
+  "transferredToLongTerm": 8233315.45,
+  "retainedPrincipal": 223531846.82
+ },
+ {
+  "date": "2038-11-21",
+  "title": "2038 11",
+  "cycleStart": "2038-11-21",
+  "beginningPrincipal": 223531846.82,
+  "monthlyPnl": 9186714.33,
+  "transferredToLongTerm": 8451777.18,
+  "retainedPrincipal": 224266783.97
+ },
+ {
+  "date": "2038-12-21",
+  "title": "2038 12",
+  "cycleStart": "2038-12-21",
+  "beginningPrincipal": 224266783.97,
+  "monthlyPnl": 9605940.47,
+  "transferredToLongTerm": 8837465.23,
+  "retainedPrincipal": 225035259.2
+ },
+ {
+  "date": "2039-01-21",
+  "title": "2039 01",
+  "cycleStart": "2039-01-21",
+  "beginningPrincipal": 225035259.2,
+  "monthlyPnl": 10198640.82,
+  "transferredToLongTerm": 9382749.56,
+  "retainedPrincipal": 225851150.47
+ },
+ {
+  "date": "2039-02-21",
+  "title": "2039 02",
+  "cycleStart": "2039-02-21",
+  "beginningPrincipal": 225851150.47,
+  "monthlyPnl": 10951905.5,
+  "transferredToLongTerm": 10075753.06,
+  "retainedPrincipal": 226727302.91
+ },
+ {
+  "date": "2039-03-21",
+  "title": "2039 03",
+  "cycleStart": "2039-03-21",
+  "beginningPrincipal": 226727302.91,
+  "monthlyPnl": 11848604.27,
+  "transferredToLongTerm": 10900715.93,
+  "retainedPrincipal": 227675191.25
+ },
+ {
+  "date": "2039-04-21",
+  "title": "2039 04",
+  "cycleStart": "2039-04-21",
+  "beginningPrincipal": 227675191.25,
+  "monthlyPnl": 12867862.51,
+  "transferredToLongTerm": 11838433.51,
+  "retainedPrincipal": 228704620.25
+ },
+ {
+  "date": "2039-05-21",
+  "title": "2039 05",
+  "cycleStart": "2039-05-21",
+  "beginningPrincipal": 228704620.25,
+  "monthlyPnl": 13985599.74,
+  "transferredToLongTerm": 12866751.76,
+  "retainedPrincipal": 229823468.23
+ },
+ {
+  "date": "2039-06-21",
+  "title": "2039 06",
+  "cycleStart": "2039-06-21",
+  "beginningPrincipal": 229823468.23,
+  "monthlyPnl": 15175116.63,
+  "transferredToLongTerm": 13961107.3,
+  "retainedPrincipal": 231037477.56
+ },
+ {
+  "date": "2039-07-21",
+  "title": "2039 07",
+  "cycleStart": "2039-07-21",
+  "beginningPrincipal": 231037477.56,
+  "monthlyPnl": 16407719.75,
+  "transferredToLongTerm": 15095102.17,
+  "retainedPrincipal": 232350095.14
+ },
+ {
+  "date": "2039-08-21",
+  "title": "2039 08",
+  "cycleStart": "2039-08-21",
+  "beginningPrincipal": 232350095.14,
+  "monthlyPnl": 17653376.55,
+  "transferredToLongTerm": 16241106.43,
+  "retainedPrincipal": 233762365.27
+ },
+ {
+  "date": "2039-09-21",
+  "title": "2039 09",
+  "cycleStart": "2039-09-21",
+  "beginningPrincipal": 233762365.27,
+  "monthlyPnl": 18881395.47,
+  "transferredToLongTerm": 17370883.83,
+  "retainedPrincipal": 235272876.9
+ },
+ {
+  "date": "2039-10-21",
+  "title": "2039 10",
+  "cycleStart": "2039-10-21",
+  "beginningPrincipal": 235272876.9,
+  "monthlyPnl": 20061127.68,
+  "transferredToLongTerm": 18456237.46,
+  "retainedPrincipal": 236877767.12
+ },
+ {
+  "date": "2039-11-21",
+  "title": "2039 11",
+  "cycleStart": "2039-11-21",
+  "beginningPrincipal": 236877767.12,
+  "monthlyPnl": 21162686.54,
+  "transferredToLongTerm": 19469671.61,
+  "retainedPrincipal": 238570782.04
+ },
+ {
+  "date": "2039-12-21",
+  "title": "2039 12",
+  "cycleStart": "2039-12-21",
+  "beginningPrincipal": 238570782.04,
+  "monthlyPnl": 22157679.72,
+  "transferredToLongTerm": 20385065.34,
+  "retainedPrincipal": 240343396.42
+ },
+ {
+  "date": "2040-01-21",
+  "title": "2040 01",
+  "cycleStart": "2040-01-21",
+  "beginningPrincipal": 240343396.42,
+  "monthlyPnl": 23019945.83,
+  "transferredToLongTerm": 21178350.17,
+  "retainedPrincipal": 242184992.09
+ },
+ {
+  "date": "2040-02-21",
+  "title": "2040 02",
+  "cycleStart": "2040-02-21",
+  "beginningPrincipal": 242184992.09,
+  "monthlyPnl": 23726283.47,
+  "transferredToLongTerm": 21828180.79,
+  "retainedPrincipal": 244083094.76
+ },
+ {
+  "date": "2040-03-21",
+  "title": "2040 03",
+  "cycleStart": "2040-03-21",
+  "beginningPrincipal": 244083094.76,
+  "monthlyPnl": 24257155.97,
+  "transferredToLongTerm": 22316583.49,
+  "retainedPrincipal": 246023667.24
+ },
+ {
+  "date": "2040-04-21",
+  "title": "2040 04",
+  "cycleStart": "2040-04-21",
+  "beginningPrincipal": 246023667.24,
+  "monthlyPnl": 24597350.39,
+  "transferredToLongTerm": 22629562.36,
+  "retainedPrincipal": 247991455.27
+ },
+ {
+  "date": "2040-05-21",
+  "title": "2040 05",
+  "cycleStart": "2040-05-21",
+  "beginningPrincipal": 247991455.27,
+  "monthlyPnl": 24736564.99,
+  "transferredToLongTerm": 22757639.79,
+  "retainedPrincipal": 249970380.47
+ },
+ {
+  "date": "2040-06-21",
+  "title": "2040 06",
+  "cycleStart": "2040-06-21",
+  "beginningPrincipal": 249970380.47,
+  "monthlyPnl": 24669896.27,
+  "transferredToLongTerm": 22696304.57,
+  "retainedPrincipal": 251943972.17
+ },
+ {
+  "date": "2040-07-21",
+  "title": "2040 07",
+  "cycleStart": "2040-07-21",
+  "beginningPrincipal": 251943972.17,
+  "monthlyPnl": 24398195.94,
+  "transferredToLongTerm": 22446340.27,
+  "retainedPrincipal": 253895827.85
+ },
+ {
+  "date": "2040-08-21",
+  "title": "2040 08",
+  "cycleStart": "2040-08-21",
+  "beginningPrincipal": 253895827.85,
+  "monthlyPnl": 23928268.65,
+  "transferredToLongTerm": 22014007.16,
+  "retainedPrincipal": 255810089.34
+ },
+ {
+  "date": "2040-09-21",
+  "title": "2040 09",
+  "cycleStart": "2040-09-21",
+  "beginningPrincipal": 255810089.34,
+  "monthlyPnl": 23272885.9,
+  "transferredToLongTerm": 21411055.03,
+  "retainedPrincipal": 257671920.21
+ },
+ {
+  "date": "2040-10-21",
+  "title": "2040 10",
+  "cycleStart": "2040-10-21",
+  "beginningPrincipal": 257671920.21,
+  "monthlyPnl": 22450597.59,
+  "transferredToLongTerm": 20654549.78,
+  "retainedPrincipal": 259467968.02
+ },
+ {
+  "date": "2040-11-21",
+  "title": "2040 11",
+  "cycleStart": "2040-11-21",
+  "beginningPrincipal": 259467968.02,
+  "monthlyPnl": 21485332.01,
+  "transferredToLongTerm": 19766505.45,
+  "retainedPrincipal": 261186794.58
+ },
+ {
+  "date": "2040-12-21",
+  "title": "2040 12",
+  "cycleStart": "2040-12-21",
+  "beginningPrincipal": 261186794.58,
+  "monthlyPnl": 20405786.06,
+  "transferredToLongTerm": 18773323.17,
+  "retainedPrincipal": 262819257.47
+ },
+ {
+  "date": "2041-01-21",
+  "title": "2041 01",
+  "cycleStart": "2041-01-21",
+  "beginningPrincipal": 262819257.47,
+  "monthlyPnl": 19244619.38,
+  "transferredToLongTerm": 17705049.83,
+  "retainedPrincipal": 264358827.02
+ },
+ {
+  "date": "2041-02-21",
+  "title": "2041 02",
+  "cycleStart": "2041-02-21",
+  "beginningPrincipal": 264358827.02,
+  "monthlyPnl": 18037478.53,
+  "transferredToLongTerm": 16594480.25,
+  "retainedPrincipal": 265801825.3
+ },
+ {
+  "date": "2041-03-21",
+  "title": "2041 03",
+  "cycleStart": "2041-03-21",
+  "beginningPrincipal": 265801825.3,
+  "monthlyPnl": 16821888.04,
+  "transferredToLongTerm": 15476137.0,
+  "retainedPrincipal": 267147576.34
+ },
+ {
+  "date": "2041-04-21",
+  "title": "2041 04",
+  "cycleStart": "2041-04-21",
+  "beginningPrincipal": 267147576.34,
+  "monthlyPnl": 15636054.21,
+  "transferredToLongTerm": 14385169.87,
+  "retainedPrincipal": 268398460.68
+ },
+ {
+  "date": "2041-05-21",
+  "title": "2041 05",
+  "cycleStart": "2041-05-21",
+  "beginningPrincipal": 268398460.68,
+  "monthlyPnl": 14517633.46,
+  "transferredToLongTerm": 13356222.78,
+  "retainedPrincipal": 269559871.35
+ },
+ {
+  "date": "2041-06-21",
+  "title": "2041 06",
+  "cycleStart": "2041-06-21",
+  "beginningPrincipal": 269559871.35,
+  "monthlyPnl": 13502519.06,
+  "transferredToLongTerm": 12422317.54,
+  "retainedPrincipal": 270640072.88
+ },
+ {
+  "date": "2041-07-21",
+  "title": "2041 07",
+  "cycleStart": "2041-07-21",
+  "beginningPrincipal": 270640072.88,
+  "monthlyPnl": 12623698.37,
+  "transferredToLongTerm": 11613802.5,
+  "retainedPrincipal": 271649968.75
+ },
+ {
+  "date": "2041-08-21",
+  "title": "2041 08",
+  "cycleStart": "2041-08-21",
+  "beginningPrincipal": 271649968.75,
+  "monthlyPnl": 11910227.43,
+  "transferredToLongTerm": 10957409.24,
+  "retainedPrincipal": 272602786.94
+ },
+ {
+  "date": "2041-09-21",
+  "title": "2041 09",
+  "cycleStart": "2041-09-21",
+  "beginningPrincipal": 272602786.94,
+  "monthlyPnl": 11386361.55,
+  "transferredToLongTerm": 10475452.63,
+  "retainedPrincipal": 273513695.87
+ },
+ {
+  "date": "2041-10-21",
+  "title": "2041 10",
+  "cycleStart": "2041-10-21",
+  "beginningPrincipal": 273513695.87,
+  "monthlyPnl": 11070869.43,
+  "transferredToLongTerm": 10185199.88,
+  "retainedPrincipal": 274399365.42
+ },
+ {
+  "date": "2041-11-21",
+  "title": "2041 11",
+  "cycleStart": "2041-11-21",
+  "beginningPrincipal": 274399365.42,
+  "monthlyPnl": 10976547.42,
+  "transferredToLongTerm": 10098423.62,
+  "retainedPrincipal": 275277489.21
+ },
+ {
+  "date": "2041-12-21",
+  "title": "2041 12",
+  "cycleStart": "2041-12-21",
+  "beginningPrincipal": 275277489.21,
+  "monthlyPnl": 11109938.3,
+  "transferredToLongTerm": 10221143.24,
+  "retainedPrincipal": 276166284.28
+ },
+ {
+  "date": "2042-01-21",
+  "title": "2042 01",
+  "cycleStart": "2042-01-21",
+  "beginningPrincipal": 276166284.28,
+  "monthlyPnl": 11471248.92,
+  "transferredToLongTerm": 10553549.0,
+  "retainedPrincipal": 277083984.19
+ },
+ {
+  "date": "2042-02-21",
+  "title": "2042 02",
+  "cycleStart": "2042-02-21",
+  "beginningPrincipal": 277083984.19,
+  "monthlyPnl": 12054452.09,
+  "transferredToLongTerm": 11090095.92,
+  "retainedPrincipal": 278048340.36
+ },
+ {
+  "date": "2042-03-21",
+  "title": "2042 03",
+  "cycleStart": "2042-03-21",
+  "beginningPrincipal": 278048340.36,
+  "monthlyPnl": 12847552.45,
+  "transferredToLongTerm": 11819748.25,
+  "retainedPrincipal": 279076144.56
+ },
+ {
+  "date": "2042-04-21",
+  "title": "2042 04",
+  "cycleStart": "2042-04-21",
+  "beginningPrincipal": 279076144.56,
+  "monthlyPnl": 13832992.14,
+  "transferredToLongTerm": 12726352.77,
+  "retainedPrincipal": 280182783.93
+ },
+ {
+  "date": "2042-05-21",
+  "title": "2042 05",
+  "cycleStart": "2042-05-21",
+  "beginningPrincipal": 280182783.93,
+  "monthlyPnl": 14988171.74,
+  "transferredToLongTerm": 13789118.0,
+  "retainedPrincipal": 281381837.67
+ },
+ {
+  "date": "2042-06-21",
+  "title": "2042 06",
+  "cycleStart": "2042-06-21",
+  "beginningPrincipal": 281381837.67,
+  "monthlyPnl": 16286062.98,
+  "transferredToLongTerm": 14983177.94,
+  "retainedPrincipal": 282684722.7
+ },
+ {
+  "date": "2042-07-21",
+  "title": "2042 07",
+  "cycleStart": "2042-07-21",
+  "beginningPrincipal": 282684722.7,
+  "monthlyPnl": 17695893.16,
+  "transferredToLongTerm": 16280221.7,
+  "retainedPrincipal": 284100394.16
+ },
+ {
+  "date": "2042-08-21",
+  "title": "2042 08",
+  "cycleStart": "2042-08-21",
+  "beginningPrincipal": 284100394.16,
+  "monthlyPnl": 19183884.82,
+  "transferredToLongTerm": 17649174.03,
+  "retainedPrincipal": 285635104.94
+ },
+ {
+  "date": "2042-09-21",
+  "title": "2042 09",
+  "cycleStart": "2042-09-21",
+  "beginningPrincipal": 285635104.94,
+  "monthlyPnl": 20714038.92,
+  "transferredToLongTerm": 19056915.81,
+  "retainedPrincipal": 287292228.06
+ },
+ {
+  "date": "2042-10-21",
+  "title": "2042 10",
+  "cycleStart": "2042-10-21",
+  "beginningPrincipal": 287292228.06,
+  "monthlyPnl": 22248953.13,
+  "transferredToLongTerm": 20469036.88,
+  "retainedPrincipal": 289072144.31
+ },
+ {
+  "date": "2042-11-21",
+  "title": "2042 11",
+  "cycleStart": "2042-11-21",
+  "beginningPrincipal": 289072144.31,
+  "monthlyPnl": 23750669.73,
+  "transferredToLongTerm": 21850616.15,
+  "retainedPrincipal": 290972197.88
+ },
+ {
+  "date": "2042-12-21",
+  "title": "2042 12",
+  "cycleStart": "2042-12-21",
+  "beginningPrincipal": 290972197.88,
+  "monthlyPnl": 25181548.85,
+  "transferredToLongTerm": 23167024.95,
+  "retainedPrincipal": 292986721.79
+ },
+ {
+  "date": "2043-01-21",
+  "title": "2043 01",
+  "cycleStart": "2043-01-21",
+  "beginningPrincipal": 292986721.79,
+  "monthlyPnl": 26505162.03,
+  "transferredToLongTerm": 24384749.06,
+  "retainedPrincipal": 295107134.75
+ },
+ {
+  "date": "2043-02-21",
+  "title": "2043 02",
+  "cycleStart": "2043-02-21",
+  "beginningPrincipal": 295107134.75,
+  "monthlyPnl": 27687198.67,
+  "transferredToLongTerm": 25472222.78,
+  "retainedPrincipal": 297322110.65
+ },
+ {
+  "date": "2043-03-21",
+  "title": "2043 03",
+  "cycleStart": "2043-03-21",
+  "beginningPrincipal": 297322110.65,
+  "monthlyPnl": 28696374.34,
+  "transferredToLongTerm": 26400664.39,
+  "retainedPrincipal": 299617820.6
+ },
+ {
+  "date": "2043-04-21",
+  "title": "2043 04",
+  "cycleStart": "2043-04-21",
+  "beginningPrincipal": 299617820.6,
+  "monthlyPnl": 29505323.95,
+  "transferredToLongTerm": 27144898.03,
+  "retainedPrincipal": 301978246.51
+ },
+ {
+  "date": "2043-05-21",
+  "title": "2043 05",
+  "cycleStart": "2043-05-21",
+  "beginningPrincipal": 301978246.51,
+  "monthlyPnl": 30091457.71,
+  "transferredToLongTerm": 27684141.1,
+  "retainedPrincipal": 304385563.13
+ },
+ {
+  "date": "2043-06-21",
+  "title": "2043 06",
+  "cycleStart": "2043-06-21",
+  "beginningPrincipal": 304385563.13,
+  "monthlyPnl": 30437751.46,
+  "transferredToLongTerm": 28002731.34,
+  "retainedPrincipal": 306820583.24
+ },
+ {
+  "date": "2043-07-21",
+  "title": "2043 07",
+  "cycleStart": "2043-07-21",
+  "beginningPrincipal": 306820583.24,
+  "monthlyPnl": 30533438.29,
+  "transferredToLongTerm": 28090763.22,
+  "retainedPrincipal": 309263258.31
+ },
+ {
+  "date": "2043-08-21",
+  "title": "2043 08",
+  "cycleStart": "2043-08-21",
+  "beginningPrincipal": 309263258.31,
+  "monthlyPnl": 30374565.32,
+  "transferredToLongTerm": 27944600.1,
+  "retainedPrincipal": 311693223.53
+ },
+ {
+  "date": "2043-09-21",
+  "title": "2043 09",
+  "cycleStart": "2043-09-21",
+  "beginningPrincipal": 311693223.53,
+  "monthlyPnl": 29964378.69,
+  "transferredToLongTerm": 27567228.4,
+  "retainedPrincipal": 314090373.83
+ },
+ {
+  "date": "2043-10-21",
+  "title": "2043 10",
+  "cycleStart": "2043-10-21",
+  "beginningPrincipal": 314090373.83,
+  "monthlyPnl": 29313502.29,
+  "transferredToLongTerm": 26968422.11,
+  "retainedPrincipal": 316435454.01
+ },
+ {
+  "date": "2043-11-21",
+  "title": "2043 11",
+  "cycleStart": "2043-11-21",
+  "beginningPrincipal": 316435454.01,
+  "monthlyPnl": 28439881.7,
+  "transferredToLongTerm": 26164691.16,
+  "retainedPrincipal": 318710644.55
+ },
+ {
+  "date": "2043-12-21",
+  "title": "2043 12",
+  "cycleStart": "2043-12-21",
+  "beginningPrincipal": 318710644.55,
+  "monthlyPnl": 27368473.64,
+  "transferredToLongTerm": 25178995.74,
+  "retainedPrincipal": 320900122.44
+ },
+ {
+  "date": "2044-01-21",
+  "title": "2044 01",
+  "cycleStart": "2044-01-21",
+  "beginningPrincipal": 320900122.44,
+  "monthlyPnl": 26130673.46,
+  "transferredToLongTerm": 24040219.58,
+  "retainedPrincipal": 322990576.32
+ },
+ {
+  "date": "2044-02-21",
+  "title": "2044 02",
+  "cycleStart": "2044-02-21",
+  "beginningPrincipal": 322990576.32,
+  "monthlyPnl": 24763487.22,
+  "transferredToLongTerm": 22782408.24,
+  "retainedPrincipal": 324971655.29
+ },
+ {
+  "date": "2044-03-21",
+  "title": "2044 03",
+  "cycleStart": "2044-03-21",
+  "beginningPrincipal": 324971655.29,
+  "monthlyPnl": 23308469.9,
+  "transferredToLongTerm": 21443792.31,
+  "retainedPrincipal": 326836332.89
+ },
+ {
+  "date": "2044-04-21",
+  "title": "2044 04",
+  "cycleStart": "2044-04-21",
+  "beginningPrincipal": 326836332.89,
+  "monthlyPnl": 21810466.12,
+  "transferredToLongTerm": 20065628.83,
+  "retainedPrincipal": 328581170.17
+ },
+ {
+  "date": "2044-05-21",
+  "title": "2044 05",
+  "cycleStart": "2044-05-21",
+  "beginningPrincipal": 328581170.17,
+  "monthlyPnl": 20316202.67,
+  "transferredToLongTerm": 18690906.46,
+  "retainedPrincipal": 330206466.39
+ },
+ {
+  "date": "2044-06-21",
+  "title": "2044 06",
+  "cycleStart": "2044-06-21",
+  "beginningPrincipal": 330206466.39,
+  "monthlyPnl": 18872792.06,
+  "transferredToLongTerm": 17362968.69,
+  "retainedPrincipal": 331716289.75
+ },
+ {
+  "date": "2044-07-21",
+  "title": "2044 07",
+  "cycleStart": "2044-07-21",
+  "beginningPrincipal": 331716289.75,
+  "monthlyPnl": 17526212.09,
+  "transferredToLongTerm": 16124115.12,
+  "retainedPrincipal": 333118386.72
+ },
+ {
+  "date": "2044-08-21",
+  "title": "2044 08",
+  "cycleStart": "2044-08-21",
+  "beginningPrincipal": 333118386.72,
+  "monthlyPnl": 16319828.02,
+  "transferredToLongTerm": 15014241.78,
+  "retainedPrincipal": 334423972.96
+ },
+ {
+  "date": "2044-09-21",
+  "title": "2044 09",
+  "cycleStart": "2044-09-21",
+  "beginningPrincipal": 334423972.96,
+  "monthlyPnl": 15293020.01,
+  "transferredToLongTerm": 14069578.41,
+  "retainedPrincipal": 335647414.56
+ },
+ {
+  "date": "2044-10-21",
+  "title": "2044 10",
+  "cycleStart": "2044-10-21",
+  "beginningPrincipal": 335647414.56,
+  "monthlyPnl": 14479971.01,
+  "transferredToLongTerm": 13321573.33,
+  "retainedPrincipal": 336805812.24
+ },
+ {
+  "date": "2044-11-21",
+  "title": "2044 11",
+  "cycleStart": "2044-11-21",
+  "beginningPrincipal": 336805812.24,
+  "monthlyPnl": 13908658.84,
+  "transferredToLongTerm": 12795966.13,
+  "retainedPrincipal": 337918504.95
+ },
+ {
+  "date": "2044-12-21",
+  "title": "2044 12",
+  "cycleStart": "2044-12-21",
+  "beginningPrincipal": 337918504.95,
+  "monthlyPnl": 13600082.52,
+  "transferredToLongTerm": 12512075.92,
+  "retainedPrincipal": 339006511.55
+ },
+ {
+  "date": "2045-01-21",
+  "title": "2045 01",
+  "cycleStart": "2045-01-21",
+  "beginningPrincipal": 339006511.55,
+  "monthlyPnl": 13567738.76,
+  "transferredToLongTerm": 12482319.66,
+  "retainedPrincipal": 340091930.65
+ },
+ {
+  "date": "2045-02-21",
+  "title": "2045 02",
+  "cycleStart": "2045-02-21",
+  "beginningPrincipal": 340091930.65,
+  "monthlyPnl": 13817349.94,
+  "transferredToLongTerm": 12711961.94,
+  "retainedPrincipal": 341197318.65
+ },
+ {
+  "date": "2045-03-21",
+  "title": "2045 03",
+  "cycleStart": "2045-03-21",
+  "beginningPrincipal": 341197318.65,
+  "monthlyPnl": 14346833.19,
+  "transferredToLongTerm": 13199086.53,
+  "retainedPrincipal": 342345065.3
+ },
+ {
+  "date": "2045-04-21",
+  "title": "2045 04",
+  "cycleStart": "2045-04-21",
+  "beginningPrincipal": 342345065.3,
+  "monthlyPnl": 15146490.0,
+  "transferredToLongTerm": 13934770.8,
+  "retainedPrincipal": 343556784.5
+ },
+ {
+  "date": "2045-05-21",
+  "title": "2045 05",
+  "cycleStart": "2045-05-21",
+  "beginningPrincipal": 343556784.5,
+  "monthlyPnl": 16199389.45,
+  "transferredToLongTerm": 14903438.29,
+  "retainedPrincipal": 344852735.66
+ },
+ {
+  "date": "2045-06-21",
+  "title": "2045 06",
+  "cycleStart": "2045-06-21",
+  "beginningPrincipal": 344852735.66,
+  "monthlyPnl": 17481914.92,
+  "transferredToLongTerm": 16083361.73,
+  "retainedPrincipal": 346251288.85
+ },
+ {
+  "date": "2045-07-21",
+  "title": "2045 07",
+  "cycleStart": "2045-07-21",
+  "beginningPrincipal": 346251288.85,
+  "monthlyPnl": 18964444.06,
+  "transferredToLongTerm": 17447288.54,
+  "retainedPrincipal": 347768444.38
+ },
+ {
+  "date": "2045-08-21",
+  "title": "2045 08",
+  "cycleStart": "2045-08-21",
+  "beginningPrincipal": 347768444.38,
+  "monthlyPnl": 20612134.04,
+  "transferredToLongTerm": 18963163.32,
+  "retainedPrincipal": 349417415.1
+ },
+ {
+  "date": "2045-09-21",
+  "title": "2045 09",
+  "cycleStart": "2045-09-21",
+  "beginningPrincipal": 349417415.1,
+  "monthlyPnl": 22385788.7,
+  "transferredToLongTerm": 20594925.6,
+  "retainedPrincipal": 351208278.2
+ },
+ {
+  "date": "2045-10-21",
+  "title": "2045 10",
+  "cycleStart": "2045-10-21",
+  "beginningPrincipal": 351208278.2,
+  "monthlyPnl": 24242789.01,
+  "transferredToLongTerm": 22303365.89,
+  "retainedPrincipal": 353147701.32
+ },
+ {
+  "date": "2045-11-21",
+  "title": "2045 11",
+  "cycleStart": "2045-11-21",
+  "beginningPrincipal": 353147701.32,
+  "monthlyPnl": 26138073.61,
+  "transferredToLongTerm": 24047027.72,
+  "retainedPrincipal": 355238747.21
+ },
+ {
+  "date": "2045-12-21",
+  "title": "2045 12",
+  "cycleStart": "2045-12-21",
+  "beginningPrincipal": 355238747.21,
+  "monthlyPnl": 28025160.38,
+  "transferredToLongTerm": 25783147.55,
+  "retainedPrincipal": 357480760.04
+ },
+ {
+  "date": "2046-01-21",
+  "title": "2046 01",
+  "cycleStart": "2046-01-21",
+  "beginningPrincipal": 357480760.04,
+  "monthlyPnl": 29857203.02,
+  "transferredToLongTerm": 27468626.78,
+  "retainedPrincipal": 359869336.28
+ },
+ {
+  "date": "2046-02-21",
+  "title": "2046 02",
+  "cycleStart": "2046-02-21",
+  "beginningPrincipal": 359869336.28,
+  "monthlyPnl": 31588077.04,
+  "transferredToLongTerm": 29061030.88,
+  "retainedPrincipal": 362396382.44
+ },
+ {
+  "date": "2046-03-21",
+  "title": "2046 03",
+  "cycleStart": "2046-03-21",
+  "beginningPrincipal": 362396382.44,
+  "monthlyPnl": 33173488.62,
+  "transferredToLongTerm": 30519609.53,
+  "retainedPrincipal": 365050261.53
+ },
+ {
+  "date": "2046-04-21",
+  "title": "2046 04",
+  "cycleStart": "2046-04-21",
+  "beginningPrincipal": 365050261.53,
+  "monthlyPnl": 34572095.88,
+  "transferredToLongTerm": 31806328.21,
+  "retainedPrincipal": 367816029.2
+ },
+ {
+  "date": "2046-05-21",
+  "title": "2046 05",
+  "cycleStart": "2046-05-21",
+  "beginningPrincipal": 367816029.2,
+  "monthlyPnl": 35746626.72,
+  "transferredToLongTerm": 32886896.58,
+  "retainedPrincipal": 370675759.34
+ },
+ {
+  "date": "2046-06-21",
+  "title": "2046 06",
+  "cycleStart": "2046-06-21",
+  "beginningPrincipal": 370675759.34,
+  "monthlyPnl": 36664970.75,
+  "transferredToLongTerm": 33731773.09,
+  "retainedPrincipal": 373608957.0
+ },
+ {
+  "date": "2046-07-21",
+  "title": "2046 07",
+  "cycleStart": "2046-07-21",
+  "beginningPrincipal": 373608957.0,
+  "monthlyPnl": 37301215.35,
+  "transferredToLongTerm": 34317118.12,
+  "retainedPrincipal": 376593054.23
+ },
+ {
+  "date": "2046-08-21",
+  "title": "2046 08",
+  "cycleStart": "2046-08-21",
+  "beginningPrincipal": 376593054.23,
+  "monthlyPnl": 37636588.94,
+  "transferredToLongTerm": 34625661.82,
+  "retainedPrincipal": 379603981.34
+ },
+ {
+  "date": "2046-09-21",
+  "title": "2046 09",
+  "cycleStart": "2046-09-21",
+  "beginningPrincipal": 379603981.34,
+  "monthlyPnl": 37660269.44,
+  "transferredToLongTerm": 34647447.88,
+  "retainedPrincipal": 382616802.9
+ },
+ {
+  "date": "2046-10-21",
+  "title": "2046 10",
+  "cycleStart": "2046-10-21",
+  "beginningPrincipal": 382616802.9,
+  "monthlyPnl": 37370012.34,
+  "transferredToLongTerm": 34380411.36,
+  "retainedPrincipal": 385606403.88
+ },
+ {
+  "date": "2046-11-21",
+  "title": "2046 11",
+  "cycleStart": "2046-11-21",
+  "beginningPrincipal": 385606403.88,
+  "monthlyPnl": 36772553.55,
+  "transferredToLongTerm": 33830749.27,
+  "retainedPrincipal": 388548208.17
+ },
+ {
+  "date": "2046-12-21",
+  "title": "2046 12",
+  "cycleStart": "2046-12-21",
+  "beginningPrincipal": 388548208.17,
+  "monthlyPnl": 35883746.07,
+  "transferredToLongTerm": 33013046.39,
+  "retainedPrincipal": 391418907.85
+ },
+ {
+  "date": "2047-01-21",
+  "title": "2047 01",
+  "cycleStart": "2047-01-21",
+  "beginningPrincipal": 391418907.85,
+  "monthlyPnl": 34728398.21,
+  "transferredToLongTerm": 31950126.36,
+  "retainedPrincipal": 394197179.71
+ },
+ {
+  "date": "2047-02-21",
+  "title": "2047 02",
+  "cycleStart": "2047-02-21",
+  "beginningPrincipal": 394197179.71,
+  "monthlyPnl": 33339793.25,
+  "transferredToLongTerm": 30672609.79,
+  "retainedPrincipal": 396864363.17
+ },
+ {
+  "date": "2047-03-21",
+  "title": "2047 03",
+  "cycleStart": "2047-03-21",
+  "beginningPrincipal": 396864363.17,
+  "monthlyPnl": 31758886.24,
+  "transferredToLongTerm": 29218175.34,
+  "retainedPrincipal": 399405074.07
+ },
+ {
+  "date": "2047-04-21",
+  "title": "2047 04",
+  "cycleStart": "2047-04-21",
+  "beginningPrincipal": 399405074.07,
+  "monthlyPnl": 30033191.65,
+  "transferredToLongTerm": 27630536.32,
+  "retainedPrincipal": 401807729.4
+ },
+ {
+  "date": "2047-05-21",
+  "title": "2047 05",
+  "cycleStart": "2047-05-21",
+  "beginningPrincipal": 401807729.4,
+  "monthlyPnl": 28215393.97,
+  "transferredToLongTerm": 25958162.45,
+  "retainedPrincipal": 404064960.92
+ },
+ {
+  "date": "2047-06-21",
+  "title": "2047 06",
+  "cycleStart": "2047-06-21",
+  "beginningPrincipal": 404064960.92,
+  "monthlyPnl": 26361731.39,
+  "transferredToLongTerm": 24252792.88,
+  "retainedPrincipal": 406173899.43
+ },
+ {
+  "date": "2047-07-21",
+  "title": "2047 07",
+  "cycleStart": "2047-07-21",
+  "beginningPrincipal": 406173899.43,
+  "monthlyPnl": 24530217.43,
+  "transferredToLongTerm": 22567800.03,
+  "retainedPrincipal": 408136316.83
+ },
+ {
+  "date": "2047-08-21",
+  "title": "2047 08",
+  "cycleStart": "2047-08-21",
+  "beginningPrincipal": 408136316.83,
+  "monthlyPnl": 22778776.35,
+  "transferredToLongTerm": 20956474.24,
+  "retainedPrincipal": 409958618.93
+ },
+ {
+  "date": "2047-09-21",
+  "title": "2047 09",
+  "cycleStart": "2047-09-21",
+  "beginningPrincipal": 409958618.93,
+  "monthlyPnl": 21163373.9,
+  "transferredToLongTerm": 19470303.98,
+  "retainedPrincipal": 411651688.85
+ },
+ {
+  "date": "2047-10-21",
+  "title": "2047 10",
+  "cycleStart": "2047-10-21",
+  "beginningPrincipal": 411651688.85,
+  "monthlyPnl": 19736224.5,
+  "transferredToLongTerm": 18157326.54,
+  "retainedPrincipal": 413230586.81
+ },
+ {
+  "date": "2047-11-21",
+  "title": "2047 11",
+  "cycleStart": "2047-11-21",
+  "beginningPrincipal": 413230586.81,
+  "monthlyPnl": 18544150.22,
+  "transferredToLongTerm": 17060618.21,
+  "retainedPrincipal": 414714118.82
+ },
+ {
+  "date": "2047-12-21",
+  "title": "2047 12",
+  "cycleStart": "2047-12-21",
+  "beginningPrincipal": 414714118.82,
+  "monthlyPnl": 17627155.53,
+  "transferredToLongTerm": 16216983.09,
+  "retainedPrincipal": 416124291.27
+ },
+ {
+  "date": "2048-01-21",
+  "title": "2048 01",
+  "cycleStart": "2048-01-21",
+  "beginningPrincipal": 416124291.27,
+  "monthlyPnl": 17017267.18,
+  "transferredToLongTerm": 15655885.8,
+  "retainedPrincipal": 417485672.64
+ },
+ {
+  "date": "2048-02-21",
+  "title": "2048 02",
+  "cycleStart": "2048-02-21",
+  "beginningPrincipal": 417485672.64,
+  "monthlyPnl": 16737670.97,
+  "transferredToLongTerm": 15398657.29,
+  "retainedPrincipal": 418824686.32
+ },
+ {
+  "date": "2048-03-21",
+  "title": "2048 03",
+  "cycleStart": "2048-03-21",
+  "beginningPrincipal": 418824686.32,
+  "monthlyPnl": 16802159.53,
+  "transferredToLongTerm": 15457986.76,
+  "retainedPrincipal": 420168859.08
+ },
+ {
+  "date": "2048-04-21",
+  "title": "2048 04",
+  "cycleStart": "2048-04-21",
+  "beginningPrincipal": 420168859.08,
+  "monthlyPnl": 17214888.13,
+  "transferredToLongTerm": 15837697.08,
+  "retainedPrincipal": 421546050.13
+ },
+ {
+  "date": "2048-05-21",
+  "title": "2048 05",
+  "cycleStart": "2048-05-21",
+  "beginningPrincipal": 421546050.13,
+  "monthlyPnl": 17970421.5,
+  "transferredToLongTerm": 16532787.78,
+  "retainedPrincipal": 422983683.85
+ },
+ {
+  "date": "2048-06-21",
+  "title": "2048 06",
+  "cycleStart": "2048-06-21",
+  "beginningPrincipal": 422983683.85,
+  "monthlyPnl": 19054043.53,
+  "transferredToLongTerm": 17529720.04,
+  "retainedPrincipal": 424508007.33
+ },
+ {
+  "date": "2048-07-21",
+  "title": "2048 07",
+  "cycleStart": "2048-07-21",
+  "beginningPrincipal": 424508007.33,
+  "monthlyPnl": 20442294.96,
+  "transferredToLongTerm": 18806911.36,
+  "retainedPrincipal": 426143390.93
+ },
+ {
+  "date": "2048-08-21",
+  "title": "2048 08",
+  "cycleStart": "2048-08-21",
+  "beginningPrincipal": 426143390.93,
+  "monthlyPnl": 22103701.53,
+  "transferredToLongTerm": 20335405.41,
+  "retainedPrincipal": 427911687.05
+ },
+ {
+  "date": "2048-09-21",
+  "title": "2048 09",
+  "cycleStart": "2048-09-21",
+  "beginningPrincipal": 427911687.05,
+  "monthlyPnl": 23999655.7,
+  "transferredToLongTerm": 22079683.24,
+  "retainedPrincipal": 429831659.51
+ },
+ {
+  "date": "2048-10-21",
+  "title": "2048 10",
+  "cycleStart": "2048-10-21",
+  "beginningPrincipal": 429831659.51,
+  "monthlyPnl": 26085419.09,
+  "transferredToLongTerm": 23998585.57,
+  "retainedPrincipal": 431918493.03
+ },
+ {
+  "date": "2048-11-21",
+  "title": "2048 11",
+  "cycleStart": "2048-11-21",
+  "beginningPrincipal": 431918493.03,
+  "monthlyPnl": 28311218.4,
+  "transferredToLongTerm": 26046320.92,
+  "retainedPrincipal": 434183390.51
+ },
+ {
+  "date": "2048-12-21",
+  "title": "2048 12",
+  "cycleStart": "2048-12-21",
+  "beginningPrincipal": 434183390.51,
+  "monthlyPnl": 30623413.79,
+  "transferredToLongTerm": 28173540.69,
+  "retainedPrincipal": 436633263.61
+ },
+ {
+  "date": "2049-01-21",
+  "title": "2049 01",
+  "cycleStart": "2049-01-21",
+  "beginningPrincipal": 436633263.61,
+  "monthlyPnl": 32965725.45,
+  "transferredToLongTerm": 30328467.42,
+  "retainedPrincipal": 439270521.65
+ },
+ {
+  "date": "2049-02-21",
+  "title": "2049 02",
+  "cycleStart": "2049-02-21",
+  "beginningPrincipal": 439270521.65,
+  "monthlyPnl": 35280508.13,
+  "transferredToLongTerm": 32458067.48,
+  "retainedPrincipal": 442092962.3
+ },
+ {
+  "date": "2049-03-21",
+  "title": "2049 03",
+  "cycleStart": "2049-03-21",
+  "beginningPrincipal": 442092962.3,
+  "monthlyPnl": 37510066.84,
+  "transferredToLongTerm": 34509261.49,
+  "retainedPrincipal": 445093767.64
+ },
+ {
+  "date": "2049-04-21",
+  "title": "2049 04",
+  "cycleStart": "2049-04-21",
+  "beginningPrincipal": 445093767.64,
+  "monthlyPnl": 39598006.86,
+  "transferredToLongTerm": 36430166.31,
+  "retainedPrincipal": 448261608.19
+ },
+ {
+  "date": "2049-05-21",
+  "title": "2049 05",
+  "cycleStart": "2049-05-21",
+  "beginningPrincipal": 448261608.19,
+  "monthlyPnl": 41490608.52,
+  "transferredToLongTerm": 38171359.84,
+  "retainedPrincipal": 451580856.87
+ },
+ {
+  "date": "2049-06-21",
+  "title": "2049 06",
+  "cycleStart": "2049-06-21",
+  "beginningPrincipal": 451580856.87,
+  "monthlyPnl": 43138212.26,
+  "transferredToLongTerm": 39687155.28,
+  "retainedPrincipal": 455031913.85
+ },
+ {
+  "date": "2049-07-21",
+  "title": "2049 07",
+  "cycleStart": "2049-07-21",
+  "beginningPrincipal": 455031913.85,
+  "monthlyPnl": 44496592.14,
+  "transferredToLongTerm": 40936864.77,
+  "retainedPrincipal": 458591641.23
+ },
+ {
+  "date": "2049-08-21",
+  "title": "2049 08",
+  "cycleStart": "2049-08-21",
+  "beginningPrincipal": 458591641.23,
+  "monthlyPnl": 45528287.02,
+  "transferredToLongTerm": 41886024.06,
+  "retainedPrincipal": 462233904.19
+ },
+ {
+  "date": "2049-09-21",
+  "title": "2049 09",
+  "cycleStart": "2049-09-21",
+  "beginningPrincipal": 462233904.19,
+  "monthlyPnl": 46203850.02,
+  "transferredToLongTerm": 42507542.02,
+  "retainedPrincipal": 465930212.19
+ },
+ {
+  "date": "2049-10-21",
+  "title": "2049 10",
+  "cycleStart": "2049-10-21",
+  "beginningPrincipal": 465930212.19,
+  "monthlyPnl": 46502968.49,
+  "transferredToLongTerm": 42782731.01,
+  "retainedPrincipal": 469650449.67
+ },
+ {
+  "date": "2049-11-21",
+  "title": "2049 11",
+  "cycleStart": "2049-11-21",
+  "beginningPrincipal": 469650449.67,
+  "monthlyPnl": 46415400.72,
+  "transferredToLongTerm": 42702168.66,
+  "retainedPrincipal": 473363681.73
+ },
+ {
+  "date": "2049-12-21",
+  "title": "2049 12",
+  "cycleStart": "2049-12-21",
+  "beginningPrincipal": 473363681.73,
+  "monthlyPnl": 45941673.29,
+  "transferredToLongTerm": 42266339.43,
+  "retainedPrincipal": 477039015.59
+ },
+ {
+  "date": "2050-01-21",
+  "title": "2050 01",
+  "cycleStart": "2050-01-21",
+  "beginningPrincipal": 477039015.59,
+  "monthlyPnl": 45093484.33,
+  "transferredToLongTerm": 41486005.58,
+  "retainedPrincipal": 480646494.34
+ },
+ {
+  "date": "2050-02-21",
+  "title": "2050 02",
+  "cycleStart": "2050-02-21",
+  "beginningPrincipal": 480646494.34,
+  "monthlyPnl": 43893764.95,
+  "transferredToLongTerm": 40382263.76,
+  "retainedPrincipal": 484157995.53
+ },
+ {
+  "date": "2050-03-21",
+  "title": "2050 03",
+  "cycleStart": "2050-03-21",
+  "beginningPrincipal": 484157995.53,
+  "monthlyPnl": 42376363.11,
+  "transferredToLongTerm": 38986254.06,
+  "retainedPrincipal": 487548104.58
+ },
+ {
+  "date": "2050-04-21",
+  "title": "2050 04",
+  "cycleStart": "2050-04-21",
+  "beginningPrincipal": 487548104.58,
+  "monthlyPnl": 40585330.34,
+  "transferredToLongTerm": 37338503.91,
+  "retainedPrincipal": 490794931.01
+ },
+ {
+  "date": "2050-05-21",
+  "title": "2050 05",
+  "cycleStart": "2050-05-21",
+  "beginningPrincipal": 490794931.01,
+  "monthlyPnl": 38573812.86,
+  "transferredToLongTerm": 35487907.83,
+  "retainedPrincipal": 493880836.04
+ },
+ {
+  "date": "2050-06-21",
+  "title": "2050 06",
+  "cycleStart": "2050-06-21",
+  "beginningPrincipal": 493880836.04,
+  "monthlyPnl": 36402570.44,
+  "transferredToLongTerm": 33490364.8,
+  "retainedPrincipal": 496793041.67
+ },
+ {
+  "date": "2050-07-21",
+  "title": "2050 07",
+  "cycleStart": "2050-07-21",
+  "beginningPrincipal": 496793041.67,
+  "monthlyPnl": 34138169.9,
+  "transferredToLongTerm": 31407116.31,
+  "retainedPrincipal": 499524095.26
+ },
+ {
+  "date": "2050-08-21",
+  "title": "2050 08",
+  "cycleStart": "2050-08-21",
+  "beginningPrincipal": 499524095.26,
+  "monthlyPnl": 31850920.78,
+  "transferredToLongTerm": 29302847.11,
+  "retainedPrincipal": 502072168.92
+ },
+ {
+  "date": "2050-09-21",
+  "title": "2050 09",
+  "cycleStart": "2050-09-21",
+  "beginningPrincipal": 502072168.92,
+  "monthlyPnl": 29612638.03,
+  "transferredToLongTerm": 27243626.98,
+  "retainedPrincipal": 504441179.97
+ },
+ {
+  "date": "2050-10-21",
+  "title": "2050 10",
+  "cycleStart": "2050-10-21",
+  "beginningPrincipal": 504441179.97,
+  "monthlyPnl": 27494328.23,
+  "transferredToLongTerm": 25294781.97,
+  "retainedPrincipal": 506640726.23
+ },
+ {
+  "date": "2050-11-21",
+  "title": "2050 11",
+  "cycleStart": "2050-11-21",
+  "beginningPrincipal": 506640726.23,
+  "monthlyPnl": 25563900.48,
+  "transferredToLongTerm": 23518788.44,
+  "retainedPrincipal": 508685838.26
+ },
+ {
+  "date": "2050-12-21",
+  "title": "2050 12",
+  "cycleStart": "2050-12-21",
+  "beginningPrincipal": 508685838.26,
+  "monthlyPnl": 23884000.69,
+  "transferredToLongTerm": 21973280.63,
+  "retainedPrincipal": 510596558.32
+ },
+ {
+  "date": "2051-01-21",
+  "title": "2051 01",
+  "cycleStart": "2051-01-21",
+  "beginningPrincipal": 510596558.32,
+  "monthlyPnl": 22510058.7,
+  "transferredToLongTerm": 20709254.0,
+  "retainedPrincipal": 512397363.01
+ },
+ {
+  "date": "2051-02-21",
+  "title": "2051 02",
+  "cycleStart": "2051-02-21",
+  "beginningPrincipal": 512397363.01,
+  "monthlyPnl": 21488622.21,
+  "transferredToLongTerm": 19769532.44,
+  "retainedPrincipal": 514116452.79
+ },
+ {
+  "date": "2051-03-21",
+  "title": "2051 03",
+  "cycleStart": "2051-03-21",
+  "beginningPrincipal": 514116452.79,
+  "monthlyPnl": 20856031.99,
+  "transferredToLongTerm": 19187549.43,
+  "retainedPrincipal": 515784935.35
+ },
+ {
+  "date": "2051-04-21",
+  "title": "2051 04",
+  "cycleStart": "2051-04-21",
+  "beginningPrincipal": 515784935.35,
+  "monthlyPnl": 20637471.08,
+  "transferredToLongTerm": 18986473.4,
+  "retainedPrincipal": 517435933.04
+ },
+ {
+  "date": "2051-05-21",
+  "title": "2051 05",
+  "cycleStart": "2051-05-21",
+  "beginningPrincipal": 517435933.04,
+  "monthlyPnl": 20846398.89,
+  "transferredToLongTerm": 19178686.98,
+  "retainedPrincipal": 519103644.95
+ },
+ {
+  "date": "2051-06-21",
+  "title": "2051 06",
+  "cycleStart": "2051-06-21",
+  "beginningPrincipal": 519103644.95,
+  "monthlyPnl": 21484360.79,
+  "transferredToLongTerm": 19765611.93,
+  "retainedPrincipal": 520822393.81
+ },
+ {
+  "date": "2051-07-21",
+  "title": "2051 07",
+  "cycleStart": "2051-07-21",
+  "beginningPrincipal": 520822393.81,
+  "monthlyPnl": 22541147.64,
+  "transferredToLongTerm": 20737855.83,
+  "retainedPrincipal": 522625685.62
+ },
+ {
+  "date": "2051-08-21",
+  "title": "2051 08",
+  "cycleStart": "2051-08-21",
+  "beginningPrincipal": 522625685.62,
+  "monthlyPnl": 23995267.51,
+  "transferredToLongTerm": 22075646.11,
+  "retainedPrincipal": 524545307.02
+ },
+ {
+  "date": "2051-09-21",
+  "title": "2051 09",
+  "cycleStart": "2051-09-21",
+  "beginningPrincipal": 524545307.02,
+  "monthlyPnl": 25814684.96,
+  "transferredToLongTerm": 23749510.16,
+  "retainedPrincipal": 526610481.82
+ },
+ {
+  "date": "2051-10-21",
+  "title": "2051 10",
+  "cycleStart": "2051-10-21",
+  "beginningPrincipal": 526610481.82,
+  "monthlyPnl": 27957781.43,
+  "transferredToLongTerm": 25721158.91,
+  "retainedPrincipal": 528847104.34
+ },
+ {
+  "date": "2051-11-21",
+  "title": "2051 11",
+  "cycleStart": "2051-11-21",
+  "beginningPrincipal": 528847104.34,
+  "monthlyPnl": 30374492.33,
+  "transferredToLongTerm": 27944532.94,
+  "retainedPrincipal": 531277063.72
+ },
+ {
+  "date": "2051-12-21",
+  "title": "2051 12",
+  "cycleStart": "2051-12-21",
+  "beginningPrincipal": 531277063.72,
+  "monthlyPnl": 33007582.2,
+  "transferredToLongTerm": 30366975.63,
+  "retainedPrincipal": 533917670.3
+ },
+ {
+  "date": "2052-01-21",
+  "title": "2052 01",
+  "cycleStart": "2052-01-21",
+  "beginningPrincipal": 533917670.3,
+  "monthlyPnl": 35794026.63,
+  "transferredToLongTerm": 32930504.5,
+  "retainedPrincipal": 536781192.43
+ },
+ {
+  "date": "2052-02-21",
+  "title": "2052 02",
+  "cycleStart": "2052-02-21",
+  "beginningPrincipal": 536781192.43,
+  "monthlyPnl": 38666477.52,
+  "transferredToLongTerm": 35573159.32,
+  "retainedPrincipal": 539874510.63
+ },
+ {
+  "date": "2052-03-21",
+  "title": "2052 03",
+  "cycleStart": "2052-03-21",
+  "beginningPrincipal": 539874510.63,
+  "monthlyPnl": 41554795.87,
+  "transferredToLongTerm": 38230412.2,
+  "retainedPrincipal": 543198894.3
+ },
+ {
+  "date": "2052-04-21",
+  "title": "2052 04",
+  "cycleStart": "2052-04-21",
+  "beginningPrincipal": 543198894.3,
+  "monthlyPnl": 44387641.02,
+  "transferredToLongTerm": 40836629.74,
+  "retainedPrincipal": 546749905.58
+ },
+ {
+  "date": "2052-05-21",
+  "title": "2052 05",
+  "cycleStart": "2052-05-21",
+  "beginningPrincipal": 546749905.58,
+  "monthlyPnl": 47094108.27,
+  "transferredToLongTerm": 43326579.61,
+  "retainedPrincipal": 550517434.24
+ },
+ {
+  "date": "2052-06-21",
+  "title": "2052 06",
+  "cycleStart": "2052-06-21",
+  "beginningPrincipal": 550517434.24,
+  "monthlyPnl": 49605405.78,
+  "transferredToLongTerm": 45636973.32,
+  "retainedPrincipal": 554485866.71
+ },
+ {
+  "date": "2052-07-21",
+  "title": "2052 07",
+  "cycleStart": "2052-07-21",
+  "beginningPrincipal": 554485866.71,
+  "monthlyPnl": 51856557.52,
+  "transferredToLongTerm": 47708032.92,
+  "retainedPrincipal": 558634391.31
+ },
+ {
+  "date": "2052-08-21",
+  "title": "2052 08",
+  "cycleStart": "2052-08-21",
+  "beginningPrincipal": 558634391.31,
+  "monthlyPnl": 53788111.8,
+  "transferredToLongTerm": 49485062.85,
+  "retainedPrincipal": 562937440.25
+ },
+ {
+  "date": "2052-09-21",
+  "title": "2052 09",
+  "cycleStart": "2052-09-21",
+  "beginningPrincipal": 562937440.25,
+  "monthlyPnl": 55347825.26,
+  "transferredToLongTerm": 50919999.24,
+  "retainedPrincipal": 567365266.27
+ },
+ {
+  "date": "2052-10-21",
+  "title": "2052 10",
+  "cycleStart": "2052-10-21",
+  "beginningPrincipal": 567365266.27,
+  "monthlyPnl": 56492281.25,
+  "transferredToLongTerm": 51972898.75,
+  "retainedPrincipal": 571884648.77
+ },
+ {
+  "date": "2052-11-21",
+  "title": "2052 11",
+  "cycleStart": "2052-11-21",
+  "beginningPrincipal": 571884648.77,
+  "monthlyPnl": 57188390.45,
+  "transferredToLongTerm": 52613319.22,
+  "retainedPrincipal": 576459720.01
+ },
+ {
+  "date": "2052-12-21",
+  "title": "2052 12",
+  "cycleStart": "2052-12-21",
+  "beginningPrincipal": 576459720.01,
+  "monthlyPnl": 57414712.36,
+  "transferredToLongTerm": 52821535.38,
+  "retainedPrincipal": 581052897.0
+ },
+ {
+  "date": "2053-01-21",
+  "title": "2053 01",
+  "cycleStart": "2053-01-21",
+  "beginningPrincipal": 581052897.0,
+  "monthlyPnl": 57162529.89,
+  "transferredToLongTerm": 52589527.5,
+  "retainedPrincipal": 585625899.39
+ },
+ {
+  "date": "2053-02-21",
+  "title": "2053 02",
+  "cycleStart": "2053-02-21",
+  "beginningPrincipal": 585625899.39,
+  "monthlyPnl": 56436607.65,
+  "transferredToLongTerm": 51921679.04,
+  "retainedPrincipal": 590140828.0
+ },
+ {
+  "date": "2053-03-21",
+  "title": "2053 03",
+  "cycleStart": "2053-03-21",
+  "beginningPrincipal": 590140828.0,
+  "monthlyPnl": 55255568.41,
+  "transferredToLongTerm": 50835122.93,
+  "retainedPrincipal": 594561273.47
+ },
+ {
+  "date": "2053-04-21",
+  "title": "2053 04",
+  "cycleStart": "2053-04-21",
+  "beginningPrincipal": 594561273.47,
+  "monthlyPnl": 53651832.53,
+  "transferredToLongTerm": 49359685.93,
+  "retainedPrincipal": 598853420.08
+ },
+ {
+  "date": "2053-05-21",
+  "title": "2053 05",
+  "cycleStart": "2053-05-21",
+  "beginningPrincipal": 598853420.08,
+  "monthlyPnl": 51671081.7,
+  "transferredToLongTerm": 47537395.16,
+  "retainedPrincipal": 602987106.61
+ },
+ {
+  "date": "2053-06-21",
+  "title": "2053 06",
+  "cycleStart": "2053-06-21",
+  "beginningPrincipal": 602987106.61,
+  "monthlyPnl": 49371230.29,
+  "transferredToLongTerm": 45421531.86,
+  "retainedPrincipal": 606936805.04
+ },
+ {
+  "date": "2053-07-21",
+  "title": "2053 07",
+  "cycleStart": "2053-07-21",
+  "beginningPrincipal": 606936805.04,
+  "monthlyPnl": 46820914.01,
+  "transferredToLongTerm": 43075240.89,
+  "retainedPrincipal": 610682478.16
+ },
+ {
+  "date": "2053-08-21",
+  "title": "2053 08",
+  "cycleStart": "2053-08-21",
+  "beginningPrincipal": 610682478.16,
+  "monthlyPnl": 44097533.74,
+  "transferredToLongTerm": 40569731.04,
+  "retainedPrincipal": 614210280.86
+ },
+ {
+  "date": "2053-09-21",
+  "title": "2053 09",
+  "cycleStart": "2053-09-21",
+  "beginningPrincipal": 614210280.86,
+  "monthlyPnl": 41284920.17,
+  "transferredToLongTerm": 37982126.56,
+  "retainedPrincipal": 617513074.47
+ },
+ {
+  "date": "2053-10-21",
+  "title": "2053 10",
+  "cycleStart": "2053-10-21",
+  "beginningPrincipal": 617513074.47,
+  "monthlyPnl": 38470709.83,
+  "transferredToLongTerm": 35393053.04,
+  "retainedPrincipal": 620590731.26
+ },
+ {
+  "date": "2053-11-21",
+  "title": "2053 11",
+  "cycleStart": "2053-11-21",
+  "beginningPrincipal": 620590731.26,
+  "monthlyPnl": 35743542.31,
+  "transferredToLongTerm": 32884058.93,
+  "retainedPrincipal": 623450214.64
+ },
+ {
+  "date": "2053-12-21",
+  "title": "2053 12",
+  "cycleStart": "2053-12-21",
+  "beginningPrincipal": 623450214.64,
+  "monthlyPnl": 33190200.45,
+  "transferredToLongTerm": 30534984.42,
+  "retainedPrincipal": 626105430.68
+ },
+ {
+  "date": "2054-01-21",
+  "title": "2054 01",
+  "cycleStart": "2054-01-21",
+  "beginningPrincipal": 626105430.68,
+  "monthlyPnl": 30892818.34,
+  "transferredToLongTerm": 28421392.87,
+  "retainedPrincipal": 628576856.14
+ },
+ {
+  "date": "2054-02-21",
+  "title": "2054 02",
+  "cycleStart": "2054-02-21",
+  "beginningPrincipal": 628576856.14,
+  "monthlyPnl": 28926276.46,
+  "transferredToLongTerm": 26612174.34,
+  "retainedPrincipal": 630890958.26
+ },
+ {
+  "date": "2054-03-21",
+  "title": "2054 03",
+  "cycleStart": "2054-03-21",
+  "beginningPrincipal": 630890958.26,
+  "monthlyPnl": 27355889.25,
+  "transferredToLongTerm": 25167418.11,
+  "retainedPrincipal": 633079429.4
+ },
+ {
+  "date": "2054-04-21",
+  "title": "2054 04",
+  "cycleStart": "2054-04-21",
+  "beginningPrincipal": 633079429.4,
+  "monthlyPnl": 26235469.58,
+  "transferredToLongTerm": 24136632.02,
+  "retainedPrincipal": 635178266.97
+ },
+ {
+  "date": "2054-05-21",
+  "title": "2054 05",
+  "cycleStart": "2054-05-21",
+  "beginningPrincipal": 635178266.97,
+  "monthlyPnl": 25605829.54,
+  "transferredToLongTerm": 23557363.18,
+  "retainedPrincipal": 637226733.33
+ },
+ {
+  "date": "2054-06-21",
+  "title": "2054 06",
+  "cycleStart": "2054-06-21",
+  "beginningPrincipal": 637226733.33,
+  "monthlyPnl": 25493749.64,
+  "transferredToLongTerm": 23454249.66,
+  "retainedPrincipal": 639266233.3
+ },
+ {
+  "date": "2054-07-21",
+  "title": "2054 07",
+  "cycleStart": "2054-07-21",
+  "beginningPrincipal": 639266233.3,
+  "monthlyPnl": 25911421.94,
+  "transferredToLongTerm": 23838508.19,
+  "retainedPrincipal": 641339147.06
+ },
+ {
+  "date": "2054-08-21",
+  "title": "2054 08",
+  "cycleStart": "2054-08-21",
+  "beginningPrincipal": 641339147.06,
+  "monthlyPnl": 26856349.26,
+  "transferredToLongTerm": 24707841.31,
+  "retainedPrincipal": 643487655.0
+ },
+ {
+  "date": "2054-09-21",
+  "title": "2054 09",
+  "cycleStart": "2054-09-21",
+  "beginningPrincipal": 643487655.0,
+  "monthlyPnl": 28311663.27,
+  "transferredToLongTerm": 26046730.21,
+  "retainedPrincipal": 645752588.06
+ },
+ {
+  "date": "2054-10-21",
+  "title": "2054 10",
+  "cycleStart": "2054-10-21",
+  "beginningPrincipal": 645752588.06,
+  "monthlyPnl": 30246812.23,
+  "transferredToLongTerm": 27827067.25,
+  "retainedPrincipal": 648172333.04
+ },
+ {
+  "date": "2054-11-21",
+  "title": "2054 11",
+  "cycleStart": "2054-11-21",
+  "beginningPrincipal": 648172333.04,
+  "monthlyPnl": 32618561.48,
+  "transferredToLongTerm": 30009076.56,
+  "retainedPrincipal": 650781817.96
+ },
+ {
+  "date": "2054-12-21",
+  "title": "2054 12",
+  "cycleStart": "2054-12-21",
+  "beginningPrincipal": 650781817.96,
+  "monthlyPnl": 35372249.98,
+  "transferredToLongTerm": 32542469.98,
+  "retainedPrincipal": 653611597.95
+ },
+ {
+  "date": "2055-01-21",
+  "title": "2055 01",
+  "cycleStart": "2055-01-21",
+  "beginningPrincipal": 653611597.95,
+  "monthlyPnl": 38443249.67,
+  "transferredToLongTerm": 35367789.7,
+  "retainedPrincipal": 656687057.93
+ },
+ {
+  "date": "2055-02-21",
+  "title": "2055 02",
+  "cycleStart": "2055-02-21",
+  "beginningPrincipal": 656687057.93,
+  "monthlyPnl": 41758582.63,
+  "transferredToLongTerm": 38417896.02,
+  "retainedPrincipal": 660027744.54
+ },
+ {
+  "date": "2055-03-21",
+  "title": "2055 03",
+  "cycleStart": "2055-03-21",
+  "beginningPrincipal": 660027744.54,
+  "monthlyPnl": 45238660.24,
+  "transferredToLongTerm": 41619567.42,
+  "retainedPrincipal": 663646837.36
+ },
+ {
+  "date": "2055-04-21",
+  "title": "2055 04",
+  "cycleStart": "2055-04-21",
+  "beginningPrincipal": 663646837.36,
+  "monthlyPnl": 48799118.54,
+  "transferredToLongTerm": 44895189.06,
+  "retainedPrincipal": 667550766.84
+ },
+ {
+  "date": "2055-05-21",
+  "title": "2055 05",
+  "cycleStart": "2055-05-21",
+  "beginningPrincipal": 667550766.84,
+  "monthlyPnl": 52352732.2,
+  "transferredToLongTerm": 48164513.62,
+  "retainedPrincipal": 671738985.42
+ },
+ {
+  "date": "2055-06-21",
+  "title": "2055 06",
+  "cycleStart": "2055-06-21",
+  "beginningPrincipal": 671738985.42,
+  "monthlyPnl": 55811395.08,
+  "transferredToLongTerm": 51346483.48,
+  "retainedPrincipal": 676203897.02
+ },
+ {
+  "date": "2055-07-21",
+  "title": "2055 07",
+  "cycleStart": "2055-07-21",
+  "beginningPrincipal": 676203897.02,
+  "monthlyPnl": 59088157.42,
+  "transferredToLongTerm": 54361104.82,
+  "retainedPrincipal": 680930949.62
+ },
+ {
+  "date": "2055-08-21",
+  "title": "2055 08",
+  "cycleStart": "2055-08-21",
+  "beginningPrincipal": 680930949.62,
+  "monthlyPnl": 62099307.23,
+  "transferredToLongTerm": 57131362.65,
+  "retainedPrincipal": 685898894.19
+ },
+ {
+  "date": "2055-09-21",
+  "title": "2055 09",
+  "cycleStart": "2055-09-21",
+  "beginningPrincipal": 685898894.19,
+  "monthlyPnl": 64766477.48,
+  "transferredToLongTerm": 59585159.28,
+  "retainedPrincipal": 691080212.39
+ },
+ {
+  "date": "2055-10-21",
+  "title": "2055 10",
+  "cycleStart": "2055-10-21",
+  "beginningPrincipal": 691080212.39,
+  "monthlyPnl": 67018750.25,
+  "transferredToLongTerm": 61657250.23,
+  "retainedPrincipal": 696441712.41
+ },
+ {
+  "date": "2055-11-21",
+  "title": "2055 11",
+  "cycleStart": "2055-11-21",
+  "beginningPrincipal": 696441712.41,
+  "monthlyPnl": 68794716.79,
+  "transferredToLongTerm": 63291139.45,
+  "retainedPrincipal": 701945289.76
+ },
+ {
+  "date": "2055-12-21",
+  "title": "2055 12",
+  "cycleStart": "2055-12-21",
+  "beginningPrincipal": 701945289.76,
+  "monthlyPnl": 70044438.64,
+  "transferredToLongTerm": 64440883.55,
+  "retainedPrincipal": 707548844.85
+ },
+ {
+  "date": "2056-01-21",
+  "title": "2056 01",
+  "cycleStart": "2056-01-21",
+  "beginningPrincipal": 707548844.85,
+  "monthlyPnl": 70731241.71,
+  "transferredToLongTerm": 65072742.37,
+  "retainedPrincipal": 713207344.18
+ },
+ {
+  "date": "2056-02-21",
+  "title": "2056 02",
+  "cycleStart": "2056-02-21",
+  "beginningPrincipal": 713207344.18,
+  "monthlyPnl": 70833264.63,
+  "transferredToLongTerm": 65166603.46,
+  "retainedPrincipal": 718874005.36
+ },
+ {
+  "date": "2056-03-21",
+  "title": "2056 03",
+  "cycleStart": "2056-03-21",
+  "beginningPrincipal": 718874005.36,
+  "monthlyPnl": 70344676.56,
+  "transferredToLongTerm": 64717102.44,
+  "retainedPrincipal": 724501579.48
+ },
+ {
+  "date": "2056-04-21",
+  "title": "2056 04",
+  "cycleStart": "2056-04-21",
+  "beginningPrincipal": 724501579.48,
+  "monthlyPnl": 69276479.42,
+  "transferredToLongTerm": 63734361.06,
+  "retainedPrincipal": 730043697.83
+ },
+ {
+  "date": "2056-05-21",
+  "title": "2056 05",
+  "cycleStart": "2056-05-21",
+  "beginningPrincipal": 730043697.83,
+  "monthlyPnl": 67656816.55,
+  "transferredToLongTerm": 62244271.23,
+  "retainedPrincipal": 735456243.16
+ },
+ {
+  "date": "2056-06-21",
+  "title": "2056 06",
+  "cycleStart": "2056-06-21",
+  "beginningPrincipal": 735456243.16,
+  "monthlyPnl": 65530725.3,
+  "transferredToLongTerm": 60288267.28,
+  "retainedPrincipal": 740698701.18
+ },
+ {
+  "date": "2056-07-21",
+  "title": "2056 07",
+  "cycleStart": "2056-07-21",
+  "beginningPrincipal": 740698701.18,
+  "monthlyPnl": 62959292.92,
+  "transferredToLongTerm": 57922549.48,
+  "retainedPrincipal": 745735444.62
+ },
+ {
+  "date": "2056-08-21",
+  "title": "2056 08",
+  "cycleStart": "2056-08-21",
+  "beginningPrincipal": 745735444.62,
+  "monthlyPnl": 60018204.95,
+  "transferredToLongTerm": 55216748.56,
+  "retainedPrincipal": 750536901.01
+ },
+ {
+  "date": "2056-09-21",
+  "title": "2056 09",
+  "cycleStart": "2056-09-21",
+  "beginningPrincipal": 750536901.01,
+  "monthlyPnl": 56795708.1,
+  "transferredToLongTerm": 52252051.46,
+  "retainedPrincipal": 755080557.66
+ },
+ {
+  "date": "2056-10-21",
+  "title": "2056 10",
+  "cycleStart": "2056-10-21",
+  "beginningPrincipal": 755080557.66,
+  "monthlyPnl": 53390044.94,
+  "transferredToLongTerm": 49118841.35,
+  "retainedPrincipal": 759351761.26
+ },
+ {
+  "date": "2056-11-21",
+  "title": "2056 11",
+  "cycleStart": "2056-11-21",
+  "beginningPrincipal": 759351761.26,
+  "monthlyPnl": 49906451.31,
+  "transferredToLongTerm": 45913935.21,
+  "retainedPrincipal": 763344277.36
+ },
+ {
+  "date": "2056-12-21",
+  "title": "2056 12",
+  "cycleStart": "2056-12-21",
+  "beginningPrincipal": 763344277.36,
+  "monthlyPnl": 46453836.12,
+  "transferredToLongTerm": 42737529.23,
+  "retainedPrincipal": 767060584.25
+ },
+ {
+  "date": "2057-01-21",
+  "title": "2057 01",
+  "cycleStart": "2057-01-21",
+  "beginningPrincipal": 767060584.25,
+  "monthlyPnl": 43141284.61,
+  "transferredToLongTerm": 39689981.84,
+  "retainedPrincipal": 770511887.02
+ },
+ {
+  "date": "2057-02-21",
+  "title": "2057 02",
+  "cycleStart": "2057-02-21",
+  "beginningPrincipal": 770511887.02,
+  "monthlyPnl": 40074537.68,
+  "transferredToLongTerm": 36868574.66,
+  "retainedPrincipal": 773717850.03
+ },
+ {
+  "date": "2057-03-21",
+  "title": "2057 03",
+  "cycleStart": "2057-03-21",
+  "beginningPrincipal": 773717850.03,
+  "monthlyPnl": 37352600.43,
+  "transferredToLongTerm": 34364392.39,
+  "retainedPrincipal": 776706058.07
+ },
+ {
+  "date": "2057-04-21",
+  "title": "2057 04",
+  "cycleStart": "2057-04-21",
+  "beginningPrincipal": 776706058.07,
+  "monthlyPnl": 35064623.08,
+  "transferredToLongTerm": 32259453.24,
+  "retainedPrincipal": 779511227.91
+ },
+ {
+  "date": "2057-05-21",
+  "title": "2057 05",
+  "cycleStart": "2057-05-21",
+  "beginningPrincipal": 779511227.91,
+  "monthlyPnl": 33287177.13,
+  "transferredToLongTerm": 30624202.96,
+  "retainedPrincipal": 782174202.08
+ },
+ {
+  "date": "2057-06-21",
+  "title": "2057 06",
+  "cycleStart": "2057-06-21",
+  "beginningPrincipal": 782174202.08,
+  "monthlyPnl": 32082022.27,
+  "transferredToLongTerm": 29515460.49,
+  "retainedPrincipal": 784740763.86
+ },
+ {
+  "date": "2057-07-21",
+  "title": "2057 07",
+  "cycleStart": "2057-07-21",
+  "beginningPrincipal": 784740763.86,
+  "monthlyPnl": 31494427.28,
+  "transferredToLongTerm": 28974873.09,
+  "retainedPrincipal": 787260318.05
+ },
+ {
+  "date": "2057-08-21",
+  "title": "2057 08",
+  "cycleStart": "2057-08-21",
+  "beginningPrincipal": 787260318.05,
+  "monthlyPnl": 31552074.47,
+  "transferredToLongTerm": 29027908.51,
+  "retainedPrincipal": 789784484.0
+ },
+ {
+  "date": "2057-09-21",
+  "title": "2057 09",
+  "cycleStart": "2057-09-21",
+  "beginningPrincipal": 789784484.0,
+  "monthlyPnl": 32264545.29,
+  "transferredToLongTerm": 29683381.67,
+  "retainedPrincipal": 792365647.63
+ },
+ {
+  "date": "2057-10-21",
+  "title": "2057 10",
+  "cycleStart": "2057-10-21",
+  "beginningPrincipal": 792365647.63,
+  "monthlyPnl": 33623357.07,
+  "transferredToLongTerm": 30933488.5,
+  "retainedPrincipal": 795055516.19
+ },
+ {
+  "date": "2057-11-21",
+  "title": "2057 11",
+  "cycleStart": "2057-11-21",
+  "beginningPrincipal": 795055516.19,
+  "monthlyPnl": 35602499.96,
+  "transferredToLongTerm": 32754299.97,
+  "retainedPrincipal": 797903716.19
+ },
+ {
+  "date": "2057-12-21",
+  "title": "2057 12",
+  "cycleStart": "2057-12-21",
+  "beginningPrincipal": 797903716.19,
+  "monthlyPnl": 38159409.39,
+  "transferredToLongTerm": 35106656.64,
+  "retainedPrincipal": 800956468.94
+ },
+ {
+  "date": "2058-01-21",
+  "title": "2058 01",
+  "cycleStart": "2058-01-21",
+  "beginningPrincipal": 800956468.94,
+  "monthlyPnl": 41236303.3,
+  "transferredToLongTerm": 37937399.04,
+  "retainedPrincipal": 804255373.21
+ },
+ {
+  "date": "2058-02-21",
+  "title": "2058 02",
+  "cycleStart": "2058-02-21",
+  "beginningPrincipal": 804255373.21,
+  "monthlyPnl": 44761814.9,
+  "transferredToLongTerm": 41180869.71,
+  "retainedPrincipal": 807836318.4
+ },
+ {
+  "date": "2058-03-21",
+  "title": "2058 03",
+  "cycleStart": "2058-03-21",
+  "beginningPrincipal": 807836318.4,
+  "monthlyPnl": 48652857.83,
+  "transferredToLongTerm": 44760629.2,
+  "retainedPrincipal": 811728547.02
+ },
+ {
+  "date": "2058-04-21",
+  "title": "2058 04",
+  "cycleStart": "2058-04-21",
+  "beginningPrincipal": 811728547.02,
+  "monthlyPnl": 52816671.52,
+  "transferredToLongTerm": 48591337.8,
+  "retainedPrincipal": 815953880.75
+ },
+ {
+  "date": "2058-05-21",
+  "title": "2058 05",
+  "cycleStart": "2058-05-21",
+  "beginningPrincipal": 815953880.75,
+  "monthlyPnl": 57153006.39,
+  "transferredToLongTerm": 52580765.88,
+  "retainedPrincipal": 820526121.26
+ },
+ {
+  "date": "2058-06-21",
+  "title": "2058 06",
+  "cycleStart": "2058-06-21",
+  "beginningPrincipal": 820526121.26,
+  "monthlyPnl": 61556420.2,
+  "transferredToLongTerm": 56631906.58,
+  "retainedPrincipal": 825450634.87
+ },
+ {
+  "date": "2058-07-21",
+  "title": "2058 07",
+  "cycleStart": "2058-07-21",
+  "beginningPrincipal": 825450634.87,
+  "monthlyPnl": 65918666.46,
+  "transferredToLongTerm": 60645173.14,
+  "retainedPrincipal": 830724128.19
+ },
+ {
+  "date": "2058-08-21",
+  "title": "2058 08",
+  "cycleStart": "2058-08-21",
+  "beginningPrincipal": 830724128.19,
+  "monthlyPnl": 70131161.36,
+  "transferredToLongTerm": 64520668.45,
+  "retainedPrincipal": 836334621.1
+ },
+ {
+  "date": "2058-09-21",
+  "title": "2058 09",
+  "cycleStart": "2058-09-21",
+  "beginningPrincipal": 836334621.1,
+  "monthlyPnl": 74087516.43,
+  "transferredToLongTerm": 68160515.11,
+  "retainedPrincipal": 842261622.41
+ },
+ {
+  "date": "2058-10-21",
+  "title": "2058 10",
+  "cycleStart": "2058-10-21",
+  "beginningPrincipal": 842261622.41,
+  "monthlyPnl": 77686120.04,
+  "transferredToLongTerm": 71471230.44,
+  "retainedPrincipal": 848476512.02
+ },
+ {
+  "date": "2058-11-21",
+  "title": "2058 11",
+  "cycleStart": "2058-11-21",
+  "beginningPrincipal": 848476512.02,
+  "monthlyPnl": 80832741.41,
+  "transferredToLongTerm": 74366122.1,
+  "retainedPrincipal": 854943131.33
+ },
+ {
+  "date": "2058-12-21",
+  "title": "2058 12",
+  "cycleStart": "2058-12-21",
+  "beginningPrincipal": 854943131.33,
+  "monthlyPnl": 83443117.45,
+  "transferredToLongTerm": 76767668.06,
+  "retainedPrincipal": 861618580.72
+ },
+ {
+  "date": "2059-01-21",
+  "title": "2059 01",
+  "cycleStart": "2059-01-21",
+  "beginningPrincipal": 861618580.72,
+  "monthlyPnl": 85445466.58,
+  "transferredToLongTerm": 78609829.26,
+  "retainedPrincipal": 868454218.05
+ },
+ {
+  "date": "2059-02-21",
+  "title": "2059 02",
+  "cycleStart": "2059-02-21",
+  "beginningPrincipal": 868454218.05,
+  "monthlyPnl": 86782856.71,
+  "transferredToLongTerm": 79840228.17,
+  "retainedPrincipal": 875396846.59
+ },
+ {
+  "date": "2059-03-21",
+  "title": "2059 03",
+  "cycleStart": "2059-03-21",
+  "beginningPrincipal": 875396846.59,
+  "monthlyPnl": 87415339.04,
+  "transferredToLongTerm": 80422111.91,
+  "retainedPrincipal": 882390073.71
+ },
+ {
+  "date": "2059-04-21",
+  "title": "2059 04",
+  "cycleStart": "2059-04-21",
+  "beginningPrincipal": 882390073.71,
+  "monthlyPnl": 87321747.57,
+  "transferredToLongTerm": 80336007.77,
+  "retainedPrincipal": 889375813.52
+ },
+ {
+  "date": "2059-05-21",
+  "title": "2059 05",
+  "cycleStart": "2059-05-21",
+  "beginningPrincipal": 889375813.52,
+  "monthlyPnl": 86501058.7,
+  "transferredToLongTerm": 79580974.01,
+  "retainedPrincipal": 896295898.21
+ },
+ {
+  "date": "2059-06-21",
+  "title": "2059 06",
+  "cycleStart": "2059-06-21",
+  "beginningPrincipal": 896295898.21,
+  "monthlyPnl": 84973207.49,
+  "transferredToLongTerm": 78175350.89,
+  "retainedPrincipal": 903093754.81
+ },
+ {
+  "date": "2059-07-21",
+  "title": "2059 07",
+  "cycleStart": "2059-07-21",
+  "beginningPrincipal": 903093754.81,
+  "monthlyPnl": 82779269.23,
+  "transferredToLongTerm": 76156927.69,
+  "retainedPrincipal": 909716096.35
+ },
+ {
+  "date": "2059-08-21",
+  "title": "2059 08",
+  "cycleStart": "2059-08-21",
+  "beginningPrincipal": 909716096.35,
+  "monthlyPnl": 79980936.12,
+  "transferredToLongTerm": 73582461.23,
+  "retainedPrincipal": 916114571.24
+ },
+ {
+  "date": "2059-09-21",
+  "title": "2059 09",
+  "cycleStart": "2059-09-21",
+  "beginningPrincipal": 916114571.24,
+  "monthlyPnl": 76659249.54,
+  "transferredToLongTerm": 70526509.57,
+  "retainedPrincipal": 922247311.2
+ },
+ {
+  "date": "2059-10-21",
+  "title": "2059 10",
+  "cycleStart": "2059-10-21",
+  "beginningPrincipal": 922247311.2,
+  "monthlyPnl": 72912586.03,
+  "transferredToLongTerm": 67079579.15,
+  "retainedPrincipal": 928080318.09
+ },
+ {
+  "date": "2059-11-21",
+  "title": "2059 11",
+  "cycleStart": "2059-11-21",
+  "beginningPrincipal": 928080318.09,
+  "monthlyPnl": 68853937.44,
+  "transferredToLongTerm": 63345622.44,
+  "retainedPrincipal": 933588633.08
+ },
+ {
+  "date": "2059-12-21",
+  "title": "2059 12",
+  "cycleStart": "2059-12-21",
+  "beginningPrincipal": 933588633.08,
+  "monthlyPnl": 64607568.65,
+  "transferredToLongTerm": 59438963.16,
+  "retainedPrincipal": 938757238.57
+ },
+ {
+  "date": "2060-01-21",
+  "title": "2060 01",
+  "cycleStart": "2060-01-21",
+  "beginningPrincipal": 938757238.57,
+  "monthlyPnl": 60305176.75,
+  "transferredToLongTerm": 55480762.61,
+  "retainedPrincipal": 943581652.71
+ },
+ {
+  "date": "2060-02-21",
+  "title": "2060 02",
+  "cycleStart": "2060-02-21",
+  "beginningPrincipal": 943581652.71,
+  "monthlyPnl": 56081708.24,
+  "transferredToLongTerm": 51595171.58,
+  "retainedPrincipal": 948068189.37
+ },
+ {
+  "date": "2060-03-21",
+  "title": "2060 03",
+  "cycleStart": "2060-03-21",
+  "beginningPrincipal": 948068189.37,
+  "monthlyPnl": 52071014.16,
+  "transferredToLongTerm": 47905333.02,
+  "retainedPrincipal": 952233870.5
+ },
+ {
+  "date": "2060-04-21",
+  "title": "2060 04",
+  "cycleStart": "2060-04-21",
+  "beginningPrincipal": 952233870.5,
+  "monthlyPnl": 48401533.03,
+  "transferredToLongTerm": 44529410.38,
+  "retainedPrincipal": 956105993.15
+ },
+ {
+  "date": "2060-05-21",
+  "title": "2060 05",
+  "cycleStart": "2060-05-21",
+  "beginningPrincipal": 956105993.15,
+  "monthlyPnl": 45192188.47,
+  "transferredToLongTerm": 41576813.4,
+  "retainedPrincipal": 959721368.22
+ },
+ {
+  "date": "2060-06-21",
+  "title": "2060 06",
+  "cycleStart": "2060-06-21",
+  "beginningPrincipal": 959721368.22,
+  "monthlyPnl": 42548671.63,
+  "transferredToLongTerm": 39144777.9,
+  "retainedPrincipal": 963125261.95
+ },
+ {
+  "date": "2060-07-21",
+  "title": "2060 07",
+  "cycleStart": "2060-07-21",
+  "beginningPrincipal": 963125261.95,
+  "monthlyPnl": 40560250.83,
+  "transferredToLongTerm": 37315430.77,
+  "retainedPrincipal": 966370082.02
+ },
+ {
+  "date": "2060-08-21",
+  "title": "2060 08",
+  "cycleStart": "2060-08-21",
+  "beginningPrincipal": 966370082.02,
+  "monthlyPnl": 39297214.82,
+  "transferredToLongTerm": 36153437.63,
+  "retainedPrincipal": 969513859.21
+ },
+ {
+  "date": "2060-09-21",
+  "title": "2060 09",
+  "cycleStart": "2060-09-21",
+  "beginningPrincipal": 969513859.21,
+  "monthlyPnl": 38809015.03,
+  "transferredToLongTerm": 35704293.83,
+  "retainedPrincipal": 972618580.41
+ },
+ {
+  "date": "2060-10-21",
+  "title": "2060 10",
+  "cycleStart": "2060-10-21",
+  "beginningPrincipal": 972618580.41,
+  "monthlyPnl": 39123131.24,
+  "transferredToLongTerm": 35993280.74,
+  "retainedPrincipal": 975748430.91
+ },
+ {
+  "date": "2060-11-21",
+  "title": "2060 11",
+  "cycleStart": "2060-11-21",
+  "beginningPrincipal": 975748430.91,
+  "monthlyPnl": 40244646.56,
+  "transferredToLongTerm": 37025074.83,
+  "retainedPrincipal": 978968002.63
+ },
+ {
+  "date": "2060-12-21",
+  "title": "2060 12",
+  "cycleStart": "2060-12-21",
+  "beginningPrincipal": 978968002.63,
+  "monthlyPnl": 42156486.14,
+  "transferredToLongTerm": 38783967.25,
+  "retainedPrincipal": 982340521.52
+ },
+ {
+  "date": "2061-01-21",
+  "title": "2061 01",
+  "cycleStart": "2061-01-21",
+  "beginningPrincipal": 982340521.52,
+  "monthlyPnl": 44820250.58,
+  "transferredToLongTerm": 41234630.53,
+  "retainedPrincipal": 985926141.57
+ },
+ {
+  "date": "2061-02-21",
+  "title": "2061 02",
+  "cycleStart": "2061-02-21",
+  "beginningPrincipal": 985926141.57,
+  "monthlyPnl": 48177560.82,
+  "transferredToLongTerm": 44323355.96,
+  "retainedPrincipal": 989780346.44
+ },
+ {
+  "date": "2061-03-21",
+  "title": "2061 03",
+  "cycleStart": "2061-03-21",
+  "beginningPrincipal": 989780346.44,
+  "monthlyPnl": 52151827.28,
+  "transferredToLongTerm": 47979681.1,
+  "retainedPrincipal": 993952492.62
+ },
+ {
+  "date": "2061-04-21",
+  "title": "2061 04",
+  "cycleStart": "2061-04-21",
+  "beginningPrincipal": 993952492.62,
+  "monthlyPnl": 56650358.96,
+  "transferredToLongTerm": 52118330.24,
+  "retainedPrincipal": 998484521.34
+ },
+ {
+  "date": "2061-05-21",
+  "title": "2061 05",
+  "cycleStart": "2061-05-21",
+  "beginningPrincipal": 998484521.34,
+  "monthlyPnl": 61566738.62,
+  "transferredToLongTerm": 56641399.53,
+  "retainedPrincipal": 1003409860.43
+ },
+ {
+  "date": "2061-06-21",
+  "title": "2061 06",
+  "cycleStart": "2061-06-21",
+  "beginningPrincipal": 1003409860.43,
+  "monthlyPnl": 66783403.81,
+  "transferredToLongTerm": 61440731.51,
+  "retainedPrincipal": 1008752532.73
+ },
+ {
+  "date": "2061-07-21",
+  "title": "2061 07",
+  "cycleStart": "2061-07-21",
+  "beginningPrincipal": 1008752532.73,
+  "monthlyPnl": 72174388.27,
+  "transferredToLongTerm": 66400437.21,
+  "retainedPrincipal": 1014526483.79
+ },
+ {
+  "date": "2061-08-21",
+  "title": "2061 08",
+  "cycleStart": "2061-08-21",
+  "beginningPrincipal": 1014526483.79,
+  "monthlyPnl": 77608192.57,
+  "transferredToLongTerm": 71399537.16,
+  "retainedPrincipal": 1020735139.2
+ },
+ {
+  "date": "2061-09-21",
+  "title": "2061 09",
+  "cycleStart": "2061-09-21",
+  "beginningPrincipal": 1020735139.2,
+  "monthlyPnl": 82950762.75,
+  "transferredToLongTerm": 76314701.73,
+  "retainedPrincipal": 1027371200.22
+ },
+ {
+  "date": "2061-10-21",
+  "title": "2061 10",
+  "cycleStart": "2061-10-21",
+  "beginningPrincipal": 1027371200.22,
+  "monthlyPnl": 88068561.33,
+  "transferredToLongTerm": 81023076.43,
+  "retainedPrincipal": 1034416685.12
+ },
+ {
+  "date": "2061-11-21",
+  "title": "2061 11",
+  "cycleStart": "2061-11-21",
+  "beginningPrincipal": 1034416685.12,
+  "monthlyPnl": 92831714.02,
+  "transferredToLongTerm": 85405176.89,
+  "retainedPrincipal": 1041843222.25
+ },
+ {
+  "date": "2061-12-21",
+  "title": "2061 12",
+  "cycleStart": "2061-12-21",
+  "beginningPrincipal": 1041843222.25,
+  "monthlyPnl": 97117208.4,
+  "transferredToLongTerm": 89347831.73,
+  "retainedPrincipal": 1049612598.92
+ },
+ {
+  "date": "2062-01-21",
+  "title": "2062 01",
+  "cycleStart": "2062-01-21",
+  "beginningPrincipal": 1049612598.92,
+  "monthlyPnl": 100812107.62,
+  "transferredToLongTerm": 92747139.01,
+  "retainedPrincipal": 1057677567.53
+ },
+ {
+  "date": "2062-02-21",
+  "title": "2062 02",
+  "cycleStart": "2062-02-21",
+  "beginningPrincipal": 1057677567.53,
+  "monthlyPnl": 103816724.3,
+  "transferredToLongTerm": 95511386.36,
+  "retainedPrincipal": 1065982905.47
+ },
+ {
+  "date": "2062-03-21",
+  "title": "2062 03",
+  "cycleStart": "2062-03-21",
+  "beginningPrincipal": 1065982905.47,
+  "monthlyPnl": 106047679.47,
+  "transferredToLongTerm": 97563865.12,
+  "retainedPrincipal": 1074466719.83
+ },
+ {
+  "date": "2062-04-21",
+  "title": "2062 04",
+  "cycleStart": "2062-04-21",
+  "beginningPrincipal": 1074466719.83,
+  "monthlyPnl": 107440750.56,
+  "transferredToLongTerm": 98845490.51,
+  "retainedPrincipal": 1083061979.87
+ },
+ {
+  "date": "2062-05-21",
+  "title": "2062 05",
+  "cycleStart": "2062-05-21",
+  "beginningPrincipal": 1083061979.87,
+  "monthlyPnl": 107953394.38,
+  "transferredToLongTerm": 99317122.83,
+  "retainedPrincipal": 1091698251.42
+ },
+ {
+  "date": "2062-06-21",
+  "title": "2062 06",
+  "cycleStart": "2062-06-21",
+  "beginningPrincipal": 1091698251.42,
+  "monthlyPnl": 107566818.66,
+  "transferredToLongTerm": 98961473.17,
+  "retainedPrincipal": 1100303596.92
+ },
+ {
+  "date": "2062-07-21",
+  "title": "2062 07",
+  "cycleStart": "2062-07-21",
+  "beginningPrincipal": 1100303596.92,
+  "monthlyPnl": 106287471.26,
+  "transferredToLongTerm": 97784473.56,
+  "retainedPrincipal": 1108806594.62
+ },
+ {
+  "date": "2062-08-21",
+  "title": "2062 08",
+  "cycleStart": "2062-08-21",
+  "beginningPrincipal": 1108806594.62,
+  "monthlyPnl": 104147822.93,
+  "transferredToLongTerm": 95815997.09,
+  "retainedPrincipal": 1117138420.45
+ },
+ {
+  "date": "2062-09-21",
+  "title": "2062 09",
+  "cycleStart": "2062-09-21",
+  "beginningPrincipal": 1117138420.45,
+  "monthlyPnl": 101206337.16,
+  "transferredToLongTerm": 93109830.19,
+  "retainedPrincipal": 1125234927.42
+ },
+ {
+  "date": "2062-10-21",
+  "title": "2062 10",
+  "cycleStart": "2062-10-21",
+  "beginningPrincipal": 1125234927.42,
+  "monthlyPnl": 97546551.02,
+  "transferredToLongTerm": 89742826.94,
+  "retainedPrincipal": 1133038651.51
+ },
+ {
+  "date": "2062-11-21",
+  "title": "2062 11",
+  "cycleStart": "2062-11-21",
+  "beginningPrincipal": 1133038651.51,
+  "monthlyPnl": 93275231.2,
+  "transferredToLongTerm": 85813212.71,
+  "retainedPrincipal": 1140500670.0
+ },
+ {
+  "date": "2062-12-21",
+  "title": "2062 12",
+  "cycleStart": "2062-12-21",
+  "beginningPrincipal": 1140500670.0,
+  "monthlyPnl": 88519618.36,
+  "transferredToLongTerm": 81438048.89,
+  "retainedPrincipal": 1147582239.47
+ },
+ {
+  "date": "2063-01-21",
+  "title": "2063 01",
+  "cycleStart": "2063-01-21",
+  "beginningPrincipal": 1147582239.47,
+  "monthlyPnl": 83423825.74,
+  "transferredToLongTerm": 76749919.68,
+  "retainedPrincipal": 1154256145.53
+ },
+ {
+  "date": "2063-02-21",
+  "title": "2063 02",
+  "cycleStart": "2063-02-21",
+  "beginningPrincipal": 1154256145.53,
+  "monthlyPnl": 78144510.7,
+  "transferredToLongTerm": 71892949.84,
+  "retainedPrincipal": 1160507706.39
+ },
+ {
+  "date": "2063-03-21",
+  "title": "2063 03",
+  "cycleStart": "2063-03-21",
+  "beginningPrincipal": 1160507706.39,
+  "monthlyPnl": 72845985.16,
+  "transferredToLongTerm": 67018306.35,
+  "retainedPrincipal": 1166335385.2
+ },
+ {
+  "date": "2063-04-21",
+  "title": "2063 04",
+  "cycleStart": "2063-04-21",
+  "beginningPrincipal": 1166335385.2,
+  "monthlyPnl": 67694968.55,
+  "transferredToLongTerm": 62279371.06,
+  "retainedPrincipal": 1171750982.68
+ },
+ {
+  "date": "2063-05-21",
+  "title": "2063 05",
+  "cycleStart": "2063-05-21",
+  "beginningPrincipal": 1171750982.68,
+  "monthlyPnl": 62855210.58,
+  "transferredToLongTerm": 57826793.74,
+  "retainedPrincipal": 1176779399.53
+ },
+ {
+  "date": "2063-06-21",
+  "title": "2063 06",
+  "cycleStart": "2063-06-21",
+  "beginningPrincipal": 1176779399.53,
+  "monthlyPnl": 58482219.06,
+  "transferredToLongTerm": 53803641.53,
+  "retainedPrincipal": 1181457977.05
+ },
+ {
+  "date": "2063-07-21",
+  "title": "2063 07",
+  "cycleStart": "2063-07-21",
+  "beginningPrincipal": 1181457977.05,
+  "monthlyPnl": 54718318.51,
+  "transferredToLongTerm": 50340853.03,
+  "retainedPrincipal": 1185835442.53
+ },
+ {
+  "date": "2063-08-21",
+  "title": "2063 08",
+  "cycleStart": "2063-08-21",
+  "beginningPrincipal": 1185835442.53,
+  "monthlyPnl": 51688240.98,
+  "transferredToLongTerm": 47553181.71,
+  "retainedPrincipal": 1189970501.81
+ },
+ {
+  "date": "2063-09-21",
+  "title": "2063 09",
+  "cycleStart": "2063-09-21",
+  "beginningPrincipal": 1189970501.81,
+  "monthlyPnl": 49495412.02,
+  "transferredToLongTerm": 45535779.06,
+  "retainedPrincipal": 1193930134.78
+ },
+ {
+  "date": "2063-10-21",
+  "title": "2063 10",
+  "cycleStart": "2063-10-21",
+  "beginningPrincipal": 1193930134.78,
+  "monthlyPnl": 48219048.41,
+  "transferredToLongTerm": 44361524.54,
+  "retainedPrincipal": 1197787658.65
+ },
+ {
+  "date": "2063-11-21",
+  "title": "2063 11",
+  "cycleStart": "2063-11-21",
+  "beginningPrincipal": 1197787658.65,
+  "monthlyPnl": 47912133.04,
+  "transferredToLongTerm": 44079162.39,
+  "retainedPrincipal": 1201620629.29
+ },
+ {
+  "date": "2063-12-21",
+  "title": "2063 12",
+  "cycleStart": "2063-12-21",
+  "beginningPrincipal": 1201620629.29,
+  "monthlyPnl": 48600281.97,
+  "transferredToLongTerm": 44712259.41,
+  "retainedPrincipal": 1205508651.85
+ },
+ {
+  "date": "2064-01-21",
+  "title": "2064 01",
+  "cycleStart": "2064-01-21",
+  "beginningPrincipal": 1205508651.85,
+  "monthlyPnl": 50281473.87,
+  "transferredToLongTerm": 46258955.96,
+  "retainedPrincipal": 1209531169.76
+ },
+ {
+  "date": "2064-02-21",
+  "title": "2064 02",
+  "cycleStart": "2064-02-21",
+  "beginningPrincipal": 1209531169.76,
+  "monthlyPnl": 52926575.48,
+  "transferredToLongTerm": 48692449.44,
+  "retainedPrincipal": 1213765295.8
+ },
+ {
+  "date": "2064-03-21",
+  "title": "2064 03",
+  "cycleStart": "2064-03-21",
+  "beginningPrincipal": 1213765295.8,
+  "monthlyPnl": 56480571.4,
+  "transferredToLongTerm": 51962125.68,
+  "retainedPrincipal": 1218283741.51
+ },
+ {
+  "date": "2064-04-21",
+  "title": "2064 04",
+  "cycleStart": "2064-04-21",
+  "beginningPrincipal": 1218283741.51,
+  "monthlyPnl": 60864393.0,
+  "transferredToLongTerm": 55995241.56,
+  "retainedPrincipal": 1223152892.95
+ },
+ {
+  "date": "2064-05-21",
+  "title": "2064 05",
+  "cycleStart": "2064-05-21",
+  "beginningPrincipal": 1223152892.95,
+  "monthlyPnl": 65977238.66,
+  "transferredToLongTerm": 60699059.57,
+  "retainedPrincipal": 1228431072.04
+ },
+ {
+  "date": "2064-06-21",
+  "title": "2064 06",
+  "cycleStart": "2064-06-21",
+  "beginningPrincipal": 1228431072.04,
+  "monthlyPnl": 71699284.74,
+  "transferredToLongTerm": 65963341.96,
+  "retainedPrincipal": 1234167014.82
+ },
+ {
+  "date": "2064-07-21",
+  "title": "2064 07",
+  "cycleStart": "2064-07-21",
+  "beginningPrincipal": 1234167014.82,
+  "monthlyPnl": 77894700.54,
+  "transferredToLongTerm": 71663124.49,
+  "retainedPrincipal": 1240398590.86
+ },
+ {
+  "date": "2064-08-21",
+  "title": "2064 08",
+  "cycleStart": "2064-08-21",
+  "beginningPrincipal": 1240398590.86,
+  "monthlyPnl": 84414898.56,
+  "transferredToLongTerm": 77661706.67,
+  "retainedPrincipal": 1247151782.75
+ },
+ {
+  "date": "2064-09-21",
+  "title": "2064 09",
+  "cycleStart": "2064-09-21",
+  "beginningPrincipal": 1247151782.75,
+  "monthlyPnl": 91101969.54,
+  "transferredToLongTerm": 83813811.97,
+  "retainedPrincipal": 1254439940.31
+ },
+ {
+  "date": "2064-10-21",
+  "title": "2064 10",
+  "cycleStart": "2064-10-21",
+  "beginningPrincipal": 1254439940.31,
+  "monthlyPnl": 97792267.95,
+  "transferredToLongTerm": 89968886.51,
+  "retainedPrincipal": 1262263321.75
+ },
+ {
+  "date": "2064-11-21",
+  "title": "2064 11",
+  "cycleStart": "2064-11-21",
+  "beginningPrincipal": 1262263321.75,
+  "monthlyPnl": 104320124.64,
+  "transferredToLongTerm": 95974514.67,
+  "retainedPrincipal": 1270608931.72
+ },
+ {
+  "date": "2064-12-21",
+  "title": "2064 12",
+  "cycleStart": "2064-12-21",
+  "beginningPrincipal": 1270608931.72,
+  "monthlyPnl": 110521667.81,
+  "transferredToLongTerm": 101679934.39,
+  "retainedPrincipal": 1279450665.14
+ },
+ {
+  "date": "2065-01-21",
+  "title": "2065 01",
+  "cycleStart": "2065-01-21",
+  "beginningPrincipal": 1279450665.14,
+  "monthlyPnl": 116238729.88,
+  "transferredToLongTerm": 106939631.49,
+  "retainedPrincipal": 1288749763.53
+ },
+ {
+  "date": "2065-02-21",
+  "title": "2065 02",
+  "cycleStart": "2065-02-21",
+  "beginningPrincipal": 1288749763.53,
+  "monthlyPnl": 121322806.74,
+  "transferredToLongTerm": 111616982.21,
+  "retainedPrincipal": 1298455588.07
+ },
+ {
+  "date": "2065-03-21",
+  "title": "2065 03",
+  "cycleStart": "2065-03-21",
+  "beginningPrincipal": 1298455588.07,
+  "monthlyPnl": 125639017.79,
+  "transferredToLongTerm": 115587896.36,
+  "retainedPrincipal": 1308506709.49
+ },
+ {
+  "date": "2065-04-21",
+  "title": "2065 04",
+  "cycleStart": "2065-04-21",
+  "beginningPrincipal": 1308506709.49,
+  "monthlyPnl": 129069991.54,
+  "transferredToLongTerm": 118744392.22,
+  "retainedPrincipal": 1318832308.82
+ },
+ {
+  "date": "2065-05-21",
+  "title": "2065 05",
+  "cycleStart": "2065-05-21",
+  "beginningPrincipal": 1318832308.82,
+  "monthlyPnl": 131519576.48,
+  "transferredToLongTerm": 120998010.36,
+  "retainedPrincipal": 1329353874.94
+ },
+ {
+  "date": "2065-06-21",
+  "title": "2065 06",
+  "cycleStart": "2065-06-21",
+  "beginningPrincipal": 1329353874.94,
+  "monthlyPnl": 132916251.12,
+  "transferredToLongTerm": 122282951.03,
+  "retainedPrincipal": 1339987175.03
+ },
+ {
+  "date": "2065-07-21",
+  "title": "2065 07",
+  "cycleStart": "2065-07-21",
+  "beginningPrincipal": 1339987175.03,
+  "monthlyPnl": 133216087.32,
+  "transferredToLongTerm": 122558800.34,
+  "retainedPrincipal": 1350644462.01
+ },
+ {
+  "date": "2065-08-21",
+  "title": "2065 08",
+  "cycleStart": "2065-08-21",
+  "beginningPrincipal": 1350644462.01,
+  "monthlyPnl": 132405107.65,
+  "transferredToLongTerm": 121812699.04,
+  "retainedPrincipal": 1361236870.62
+ },
+ {
+  "date": "2065-09-21",
+  "title": "2065 09",
+  "cycleStart": "2065-09-21",
+  "beginningPrincipal": 1361236870.62,
+  "monthlyPnl": 130500876.57,
+  "transferredToLongTerm": 120060806.44,
+  "retainedPrincipal": 1371676940.75
+ },
+ {
+  "date": "2065-10-21",
+  "title": "2065 10",
+  "cycleStart": "2065-10-21",
+  "beginningPrincipal": 1371676940.75,
+  "monthlyPnl": 127553177.03,
+  "transferredToLongTerm": 117348922.86,
+  "retainedPrincipal": 1381881194.91
+ },
+ {
+  "date": "2065-11-21",
+  "title": "2065 11",
+  "cycleStart": "2065-11-21",
+  "beginningPrincipal": 1381881194.91,
+  "monthlyPnl": 123643650.97,
+  "transferredToLongTerm": 113752158.89,
+  "retainedPrincipal": 1391772686.99
+ },
+ {
+  "date": "2065-12-21",
+  "title": "2065 12",
+  "cycleStart": "2065-12-21",
+  "beginningPrincipal": 1391772686.99,
+  "monthlyPnl": 118884323.39,
+  "transferredToLongTerm": 109373577.52,
+  "retainedPrincipal": 1401283432.86
+ },
+ {
+  "date": "2066-01-21",
+  "title": "2066 01",
+  "cycleStart": "2066-01-21",
+  "beginningPrincipal": 1401283432.86,
+  "monthlyPnl": 113414983.28,
+  "transferredToLongTerm": 104341784.62,
+  "retainedPrincipal": 1410356631.52
+ },
+ {
+  "date": "2066-02-21",
+  "title": "2066 02",
+  "cycleStart": "2066-02-21",
+  "beginningPrincipal": 1410356631.52,
+  "monthlyPnl": 107399456.71,
+  "transferredToLongTerm": 98807500.17,
+  "retainedPrincipal": 1418948588.06
+ },
+ {
+  "date": "2066-03-21",
+  "title": "2066 03",
+  "cycleStart": "2066-03-21",
+  "beginningPrincipal": 1418948588.06,
+  "monthlyPnl": 101020873.53,
+  "transferredToLongTerm": 92939203.65,
+  "retainedPrincipal": 1427030257.94
+ },
+ {
+  "date": "2066-04-21",
+  "title": "2066 04",
+  "cycleStart": "2066-04-21",
+  "beginningPrincipal": 1427030257.94,
+  "monthlyPnl": 94476092.61,
+  "transferredToLongTerm": 86918005.2,
+  "retainedPrincipal": 1434588345.35
+ },
+ {
+  "date": "2066-05-21",
+  "title": "2066 05",
+  "cycleStart": "2066-05-21",
+  "beginningPrincipal": 1434588345.35,
+  "monthlyPnl": 87969505.9,
+  "transferredToLongTerm": 80931945.43,
+  "retainedPrincipal": 1441625905.82
+ },
+ {
+  "date": "2066-06-21",
+  "title": "2066 06",
+  "cycleStart": "2066-06-21",
+  "beginningPrincipal": 1441625905.82,
+  "monthlyPnl": 81706483.56,
+  "transferredToLongTerm": 75169964.87,
+  "retainedPrincipal": 1448162424.51
+ },
+ {
+  "date": "2066-07-21",
+  "title": "2066 07",
+  "cycleStart": "2066-07-21",
+  "beginningPrincipal": 1448162424.51,
+  "monthlyPnl": 75886745.64,
+  "transferredToLongTerm": 69815805.99,
+  "retainedPrincipal": 1454233364.16
+ },
+ {
+  "date": "2066-08-21",
+  "title": "2066 08",
+  "cycleStart": "2066-08-21",
+  "beginningPrincipal": 1454233364.16,
+  "monthlyPnl": 70697949.38,
+  "transferredToLongTerm": 65042113.43,
+  "retainedPrincipal": 1459889200.11
+ },
+ {
+  "date": "2066-09-21",
+  "title": "2066 09",
+  "cycleStart": "2066-09-21",
+  "beginningPrincipal": 1459889200.11,
+  "monthlyPnl": 66309763.68,
+  "transferredToLongTerm": 61004982.59,
+  "retainedPrincipal": 1465193981.2
+ },
+ {
+  "date": "2066-10-21",
+  "title": "2066 10",
+  "cycleStart": "2066-10-21",
+  "beginningPrincipal": 1465193981.2,
+  "monthlyPnl": 62868666.42,
+  "transferredToLongTerm": 57839173.11,
+  "retainedPrincipal": 1470223474.52
+ },
+ {
+  "date": "2066-11-21",
+  "title": "2066 11",
+  "cycleStart": "2066-11-21",
+  "beginningPrincipal": 1470223474.52,
+  "monthlyPnl": 60493649.59,
+  "transferredToLongTerm": 55654157.62,
+  "retainedPrincipal": 1475062966.48
+ },
+ {
+  "date": "2066-12-21",
+  "title": "2066 12",
+  "cycleStart": "2066-12-21",
+  "beginningPrincipal": 1475062966.48,
+  "monthlyPnl": 59272957.27,
+  "transferredToLongTerm": 54531120.69,
+  "retainedPrincipal": 1479804803.07
+ },
+ {
+  "date": "2067-01-21",
+  "title": "2067 01",
+  "cycleStart": "2067-01-21",
+  "beginningPrincipal": 1479804803.07,
+  "monthlyPnl": 59261918.19,
+  "transferredToLongTerm": 54520964.74,
+  "retainedPrincipal": 1484545756.52
+ },
+ {
+  "date": "2067-02-21",
+  "title": "2067 02",
+  "cycleStart": "2067-02-21",
+  "beginningPrincipal": 1484545756.52,
+  "monthlyPnl": 60481873.85,
+  "transferredToLongTerm": 55643323.94,
+  "retainedPrincipal": 1489384306.43
+ },
+ {
+  "date": "2067-03-21",
+  "title": "2067 03",
+  "cycleStart": "2067-03-21",
+  "beginningPrincipal": 1489384306.43,
+  "monthlyPnl": 62920150.44,
+  "transferredToLongTerm": 57886538.4,
+  "retainedPrincipal": 1494417918.46
+ },
+ {
+  "date": "2067-04-21",
+  "title": "2067 04",
+  "cycleStart": "2067-04-21",
+  "beginningPrincipal": 1494417918.46,
+  "monthlyPnl": 66530981.96,
+  "transferredToLongTerm": 61208503.41,
+  "retainedPrincipal": 1499740397.02
+ },
+ {
+  "date": "2067-05-21",
+  "title": "2067 05",
+  "cycleStart": "2067-05-21",
+  "beginningPrincipal": 1499740397.02,
+  "monthlyPnl": 71237264.7,
+  "transferredToLongTerm": 65538283.52,
+  "retainedPrincipal": 1505439378.2
+ },
+ {
+  "date": "2067-06-21",
+  "title": "2067 06",
+  "cycleStart": "2067-06-21",
+  "beginningPrincipal": 1505439378.2,
+  "monthlyPnl": 76933010.76,
+  "transferredToLongTerm": 70778369.9,
+  "retainedPrincipal": 1511594019.06
+ },
+ {
+  "date": "2067-07-21",
+  "title": "2067 07",
+  "cycleStart": "2067-07-21",
+  "beginningPrincipal": 1511594019.06,
+  "monthlyPnl": 83486369.42,
+  "transferredToLongTerm": 76807459.87,
+  "retainedPrincipal": 1518272928.61
+ },
+ {
+  "date": "2067-08-21",
+  "title": "2067 08",
+  "cycleStart": "2067-08-21",
+  "beginningPrincipal": 1518272928.61,
+  "monthlyPnl": 90743096.33,
+  "transferredToLongTerm": 83483648.62,
+  "retainedPrincipal": 1525532376.32
+ },
+ {
+  "date": "2067-09-21",
+  "title": "2067 09",
+  "cycleStart": "2067-09-21",
+  "beginningPrincipal": 1525532376.32,
+  "monthlyPnl": 98530370.05,
+  "transferredToLongTerm": 90647940.45,
+  "retainedPrincipal": 1533414805.92
+ },
+ {
+  "date": "2067-10-21",
+  "title": "2067 10",
+  "cycleStart": "2067-10-21",
+  "beginningPrincipal": 1533414805.92,
+  "monthlyPnl": 106660877.92,
+  "transferredToLongTerm": 98128007.69,
+  "retainedPrincipal": 1541947676.15
+ },
+ {
+  "date": "2067-11-21",
+  "title": "2067 11",
+  "cycleStart": "2067-11-21",
+  "beginningPrincipal": 1541947676.15,
+  "monthlyPnl": 114937115.29,
+  "transferredToLongTerm": 105742146.07,
+  "retainedPrincipal": 1551142645.38
+ },
+ {
+  "date": "2067-12-21",
+  "title": "2067 12",
+  "cycleStart": "2067-12-21",
+  "beginningPrincipal": 1551142645.38,
+  "monthlyPnl": 123155860.84,
+  "transferredToLongTerm": 113303391.97,
+  "retainedPrincipal": 1560995114.25
+ },
+ {
+  "date": "2068-01-21",
+  "title": "2068 01",
+  "cycleStart": "2068-01-21",
+  "beginningPrincipal": 1560995114.25,
+  "monthlyPnl": 131112801.61,
+  "transferredToLongTerm": 120623777.48,
+  "retainedPrincipal": 1571484138.37
+ },
+ {
+  "date": "2068-02-21",
+  "title": "2068 02",
+  "cycleStart": "2068-02-21",
+  "beginningPrincipal": 1571484138.37,
+  "monthlyPnl": 138607284.32,
+  "transferredToLongTerm": 127518701.58,
+  "retainedPrincipal": 1582572721.12
+ },
+ {
+  "date": "2068-03-21",
+  "title": "2068 03",
+  "cycleStart": "2068-03-21",
+  "beginningPrincipal": 1582572721.12,
+  "monthlyPnl": 145447162.19,
+  "transferredToLongTerm": 133811389.21,
+  "retainedPrincipal": 1594208494.1
+ },
+ {
+  "date": "2068-04-21",
+  "title": "2068 04",
+  "cycleStart": "2068-04-21",
+  "beginningPrincipal": 1594208494.1,
+  "monthlyPnl": 151453689.83,
+  "transferredToLongTerm": 139337394.65,
+  "retainedPrincipal": 1606324789.28
+ },
+ {
+  "date": "2068-05-21",
+  "title": "2068 05",
+  "cycleStart": "2068-05-21",
+  "beginningPrincipal": 1606324789.28,
+  "monthlyPnl": 156466394.55,
+  "transferredToLongTerm": 143949082.99,
+  "retainedPrincipal": 1618842100.85
+ },
+ {
+  "date": "2068-06-21",
+  "title": "2068 06",
+  "cycleStart": "2068-06-21",
+  "beginningPrincipal": 1618842100.85,
+  "monthlyPnl": 160347821.82,
+  "transferredToLongTerm": 147519996.07,
+  "retainedPrincipal": 1631669926.59
+ },
+ {
+  "date": "2068-07-21",
+  "title": "2068 07",
+  "cycleStart": "2068-07-21",
+  "beginningPrincipal": 1631669926.59,
+  "monthlyPnl": 162988021.29,
+  "transferredToLongTerm": 149948979.59,
+  "retainedPrincipal": 1644708968.29
+ },
+ {
+  "date": "2068-08-21",
+  "title": "2068 08",
+  "cycleStart": "2068-08-21",
+  "beginningPrincipal": 1644708968.29,
+  "monthlyPnl": 164308609.81,
+  "transferredToLongTerm": 151163921.02,
+  "retainedPrincipal": 1657853657.08
+ },
+ {
+  "date": "2068-09-21",
+  "title": "2068 09",
+  "cycleStart": "2068-09-21",
+  "beginningPrincipal": 1657853657.08,
+  "monthlyPnl": 164266224.84,
+  "transferredToLongTerm": 151124926.85,
+  "retainedPrincipal": 1670994955.07
+ },
+ {
+  "date": "2068-10-21",
+  "title": "2068 10",
+  "cycleStart": "2068-10-21",
+  "beginningPrincipal": 1670994955.07,
+  "monthlyPnl": 162855170.03,
+  "transferredToLongTerm": 149826756.43,
+  "retainedPrincipal": 1684023368.67
+ },
+ {
+  "date": "2068-11-21",
+  "title": "2068 11",
+  "cycleStart": "2068-11-21",
+  "beginningPrincipal": 1684023368.67,
+  "monthlyPnl": 160109057.61,
+  "transferredToLongTerm": 147300333.01,
+  "retainedPrincipal": 1696832093.28
+ },
+ {
+  "date": "2068-12-21",
+  "title": "2068 12",
+  "cycleStart": "2068-12-21",
+  "beginningPrincipal": 1696832093.28,
+  "monthlyPnl": 156101272.5,
+  "transferredToLongTerm": 143613170.7,
+  "retainedPrincipal": 1709320195.08
+ },
+ {
+  "date": "2069-01-21",
+  "title": "2069 01",
+  "cycleStart": "2069-01-21",
+  "beginningPrincipal": 1709320195.08,
+  "monthlyPnl": 150944121.59,
+  "transferredToLongTerm": 138868591.87,
+  "retainedPrincipal": 1721395724.8
+ },
+ {
+  "date": "2069-02-21",
+  "title": "2069 02",
+  "cycleStart": "2069-02-21",
+  "beginningPrincipal": 1721395724.8,
+  "monthlyPnl": 144786587.76,
+  "transferredToLongTerm": 133203660.74,
+  "retainedPrincipal": 1732978651.83
+ },
+ {
+  "date": "2069-03-21",
+  "title": "2069 03",
+  "cycleStart": "2069-03-21",
+  "beginningPrincipal": 1732978651.83,
+  "monthlyPnl": 137810677.46,
+  "transferredToLongTerm": 126785823.26,
+  "retainedPrincipal": 1744003506.02
+ },
+ {
+  "date": "2069-04-21",
+  "title": "2069 04",
+  "cycleStart": "2069-04-21",
+  "beginningPrincipal": 1744003506.02,
+  "monthlyPnl": 130226430.19,
+  "transferredToLongTerm": 119808315.78,
+  "retainedPrincipal": 1754421620.44
+ },
+ {
+  "date": "2069-05-21",
+  "title": "2069 05",
+  "cycleStart": "2069-05-21",
+  "beginningPrincipal": 1754421620.44,
+  "monthlyPnl": 122265739.08,
+  "transferredToLongTerm": 112484479.96,
+  "retainedPrincipal": 1764202879.56
+ },
+ {
+  "date": "2069-06-21",
+  "title": "2069 06",
+  "cycleStart": "2069-06-21",
+  "beginningPrincipal": 1764202879.56,
+  "monthlyPnl": 114175208.1,
+  "transferredToLongTerm": 105041191.45,
+  "retainedPrincipal": 1773336896.21
+ },
+ {
+  "date": "2069-07-21",
+  "title": "2069 07",
+  "cycleStart": "2069-07-21",
+  "beginningPrincipal": 1773336896.21,
+  "monthlyPnl": 106208335.58,
+  "transferredToLongTerm": 97711668.73,
+  "retainedPrincipal": 1781833563.06
+ },
+ {
+  "date": "2069-08-21",
+  "title": "2069 08",
+  "cycleStart": "2069-08-21",
+  "beginningPrincipal": 1781833563.06,
+  "monthlyPnl": 98617358.73,
+  "transferredToLongTerm": 90727970.03,
+  "retainedPrincipal": 1789722951.76
+ },
+ {
+  "date": "2069-09-21",
+  "title": "2069 09",
+  "cycleStart": "2069-09-21",
+  "beginningPrincipal": 1789722951.76,
+  "monthlyPnl": 91645115.65,
+  "transferredToLongTerm": 84313506.4,
+  "retainedPrincipal": 1797054561.01
+ },
+ {
+  "date": "2069-10-21",
+  "title": "2069 10",
+  "cycleStart": "2069-10-21",
+  "beginningPrincipal": 1797054561.01,
+  "monthlyPnl": 85517277.61,
+  "transferredToLongTerm": 78675895.41,
+  "retainedPrincipal": 1803895943.22
+ },
+ {
+  "date": "2069-11-21",
+  "title": "2069 11",
+  "cycleStart": "2069-11-21",
+  "beginningPrincipal": 1803895943.22,
+  "monthlyPnl": 80435275.86,
+  "transferredToLongTerm": 74000453.79,
+  "retainedPrincipal": 1810330765.29
+ },
+ {
+  "date": "2069-12-21",
+  "title": "2069 12",
+  "cycleStart": "2069-12-21",
+  "beginningPrincipal": 1810330765.29,
+  "monthlyPnl": 76570196.46,
+  "transferredToLongTerm": 70444580.74,
+  "retainedPrincipal": 1816456381.0
+ },
+ {
+  "date": "2070-01-21",
+  "title": "2070 01",
+  "cycleStart": "2070-01-21",
+  "beginningPrincipal": 1816456381.0,
+  "monthlyPnl": 74057850.22,
+  "transferredToLongTerm": 68133222.2,
+  "retainedPrincipal": 1822381009.02
+ },
+ {
+  "date": "2070-02-21",
+  "title": "2070 02",
+  "cycleStart": "2070-02-21",
+  "beginningPrincipal": 1822381009.02,
+  "monthlyPnl": 72995148.55,
+  "transferredToLongTerm": 67155536.66,
+  "retainedPrincipal": 1828220620.9
+ },
+ {
+  "date": "2070-03-21",
+  "title": "2070 03",
+  "cycleStart": "2070-03-21",
+  "beginningPrincipal": 1828220620.9,
+  "monthlyPnl": 73437838.18,
+  "transferredToLongTerm": 67562811.13,
+  "retainedPrincipal": 1834095647.96
+ },
+ {
+  "date": "2070-04-21",
+  "title": "2070 04",
+  "cycleStart": "2070-04-21",
+  "beginningPrincipal": 1834095647.96,
+  "monthlyPnl": 75399575.18,
+  "transferredToLongTerm": 69367609.17,
+  "retainedPrincipal": 1840127613.97
+ },
+ {
+  "date": "2070-05-21",
+  "title": "2070 05",
+  "cycleStart": "2070-05-21",
+  "beginningPrincipal": 1840127613.97,
+  "monthlyPnl": 78852257.47,
+  "transferredToLongTerm": 72544076.88,
+  "retainedPrincipal": 1846435794.57
+ },
+ {
+  "date": "2070-06-21",
+  "title": "2070 06",
+  "cycleStart": "2070-06-21",
+  "beginningPrincipal": 1846435794.57,
+  "monthlyPnl": 83727489.51,
+  "transferredToLongTerm": 77029290.35,
+  "retainedPrincipal": 1853133993.73
+ },
+ {
+  "date": "2070-07-21",
+  "title": "2070 07",
+  "cycleStart": "2070-07-21",
+  "beginningPrincipal": 1853133993.73,
+  "monthlyPnl": 89919024.8,
+  "transferredToLongTerm": 82725502.82,
+  "retainedPrincipal": 1860327515.72
+ },
+ {
+  "date": "2070-08-21",
+  "title": "2070 08",
+  "cycleStart": "2070-08-21",
+  "beginningPrincipal": 1860327515.72,
+  "monthlyPnl": 97286021.72,
+  "transferredToLongTerm": 89503139.98,
+  "retainedPrincipal": 1868110397.45
+ },
+ {
+  "date": "2070-09-21",
+  "title": "2070 09",
+  "cycleStart": "2070-09-21",
+  "beginningPrincipal": 1868110397.45,
+  "monthlyPnl": 105656953.55,
+  "transferredToLongTerm": 97204397.26,
+  "retainedPrincipal": 1876562953.74
+ },
+ {
+  "date": "2070-10-21",
+  "title": "2070 10",
+  "cycleStart": "2070-10-21",
+  "beginningPrincipal": 1876562953.74,
+  "monthlyPnl": 114834031.22,
+  "transferredToLongTerm": 105647308.73,
+  "retainedPrincipal": 1885749676.24
+ },
+ {
+  "date": "2070-11-21",
+  "title": "2070 11",
+  "cycleStart": "2070-11-21",
+  "beginningPrincipal": 1885749676.24,
+  "monthlyPnl": 124598022.8,
+  "transferredToLongTerm": 114630180.98,
+  "retainedPrincipal": 1895717518.06
+ },
+ {
+  "date": "2070-12-21",
+  "title": "2070 12",
+  "cycleStart": "2070-12-21",
+  "beginningPrincipal": 1895717518.06,
+  "monthlyPnl": 134713381.74,
+  "transferredToLongTerm": 123936311.2,
+  "retainedPrincipal": 1906494588.6
+ },
+ {
+  "date": "2071-01-21",
+  "title": "2071 01",
+  "cycleStart": "2071-01-21",
+  "beginningPrincipal": 1906494588.6,
+  "monthlyPnl": 144933622.81,
+  "transferredToLongTerm": 133338932.98,
+  "retainedPrincipal": 1918089278.42
+ },
+ {
+  "date": "2071-02-21",
+  "title": "2071 02",
+  "cycleStart": "2071-02-21",
+  "beginningPrincipal": 1918089278.42,
+  "monthlyPnl": 155006904.31,
+  "transferredToLongTerm": 142606351.97,
+  "retainedPrincipal": 1930489830.77
+ },
+ {
+  "date": "2071-03-21",
+  "title": "2071 03",
+  "cycleStart": "2071-03-21",
+  "beginningPrincipal": 1930489830.77,
+  "monthlyPnl": 164681786.82,
+  "transferredToLongTerm": 151507243.87,
+  "retainedPrincipal": 1943664373.71
+ },
+ {
+  "date": "2071-04-21",
+  "title": "2071 04",
+  "cycleStart": "2071-04-21",
+  "beginningPrincipal": 1943664373.71,
+  "monthlyPnl": 173713137.63,
+  "transferredToLongTerm": 159816086.62,
+  "retainedPrincipal": 1957561424.72
+ },
+ {
+  "date": "2071-05-21",
+  "title": "2071 05",
+  "cycleStart": "2071-05-21",
+  "beginningPrincipal": 1957561424.72,
+  "monthlyPnl": 181868138.25,
+  "transferredToLongTerm": 167318687.19,
+  "retainedPrincipal": 1972110875.78
+ },
+ {
+  "date": "2071-06-21",
+  "title": "2071 06",
+  "cycleStart": "2071-06-21",
+  "beginningPrincipal": 1972110875.78,
+  "monthlyPnl": 188932328.18,
+  "transferredToLongTerm": 173817741.92,
+  "retainedPrincipal": 1987225462.04
+ },
+ {
+  "date": "2071-07-21",
+  "title": "2071 07",
+  "cycleStart": "2071-07-21",
+  "beginningPrincipal": 1987225462.04,
+  "monthlyPnl": 194715585.58,
+  "transferredToLongTerm": 179138338.73,
+  "retainedPrincipal": 2002802708.89
+ },
+ {
+  "date": "2071-08-21",
+  "title": "2071 08",
+  "cycleStart": "2071-08-21",
+  "beginningPrincipal": 2002802708.89,
+  "monthlyPnl": 199057907.29,
+  "transferredToLongTerm": 183133274.71,
+  "retainedPrincipal": 2018727341.47
+ },
+ {
+  "date": "2071-09-21",
+  "title": "2071 09",
+  "cycleStart": "2071-09-21",
+  "beginningPrincipal": 2018727341.47,
+  "monthlyPnl": 201834811.37,
+  "transferredToLongTerm": 185688026.46,
+  "retainedPrincipal": 2034874126.38
+ },
+ {
+  "date": "2071-10-21",
+  "title": "2071 10",
+  "cycleStart": "2071-10-21",
+  "beginningPrincipal": 2034874126.38,
+  "monthlyPnl": 202962150.67,
+  "transferredToLongTerm": 186725178.62,
+  "retainedPrincipal": 2051111098.43
+ },
+ {
+  "date": "2071-11-21",
+  "title": "2071 11",
+  "cycleStart": "2071-11-21",
+  "beginningPrincipal": 2051111098.43,
+  "monthlyPnl": 202400101.27,
+  "transferredToLongTerm": 186208093.17,
+  "retainedPrincipal": 2067303106.53
+ },
+ {
+  "date": "2071-12-21",
+  "title": "2071 12",
+  "cycleStart": "2071-12-21",
+  "beginningPrincipal": 2067303106.53,
+  "monthlyPnl": 200156079.85,
+  "transferredToLongTerm": 184143593.47,
+  "retainedPrincipal": 2083315592.92
+ },
+ {
+  "date": "2072-01-21",
+  "title": "2072 01",
+  "cycleStart": "2072-01-21",
+  "beginningPrincipal": 2083315592.92,
+  "monthlyPnl": 196286354.29,
+  "transferredToLongTerm": 180583445.94,
+  "retainedPrincipal": 2099018501.26
+ },
+ {
+  "date": "2072-02-21",
+  "title": "2072 02",
+  "cycleStart": "2072-02-21",
+  "beginningPrincipal": 2099018501.26,
+  "monthlyPnl": 190896143.09,
+  "transferredToLongTerm": 175624451.64,
+  "retainedPrincipal": 2114290192.71
+ },
+ {
+  "date": "2072-03-21",
+  "title": "2072 03",
+  "cycleStart": "2072-03-21",
+  "beginningPrincipal": 2114290192.71,
+  "monthlyPnl": 184138054.14,
+  "transferredToLongTerm": 169407009.81,
+  "retainedPrincipal": 2129021237.04
+ },
+ {
+  "date": "2072-04-21",
+  "title": "2072 04",
+  "cycleStart": "2072-04-21",
+  "beginningPrincipal": 2129021237.04,
+  "monthlyPnl": 176208787.29,
+  "transferredToLongTerm": 162112084.3,
+  "retainedPrincipal": 2143117940.03
+ },
+ {
+  "date": "2072-05-21",
+  "title": "2072 05",
+  "cycleStart": "2072-05-21",
+  "beginningPrincipal": 2143117940.03,
+  "monthlyPnl": 167344116.0,
+  "transferredToLongTerm": 153956586.72,
+  "retainedPrincipal": 2156505469.31
+ },
+ {
+  "date": "2072-06-21",
+  "title": "2072 06",
+  "cycleStart": "2072-06-21",
+  "beginningPrincipal": 2156505469.31,
+  "monthlyPnl": 157812262.31,
+  "transferredToLongTerm": 145187281.33,
+  "retainedPrincipal": 2169130450.29
+ },
+ {
+  "date": "2072-07-21",
+  "title": "2072 07",
+  "cycleStart": "2072-07-21",
+  "beginningPrincipal": 2169130450.29,
+  "monthlyPnl": 147905878.8,
+  "transferredToLongTerm": 136073408.49,
+  "retainedPrincipal": 2180962920.6
+ },
+ {
+  "date": "2072-08-21",
+  "title": "2072 08",
+  "cycleStart": "2072-08-21",
+  "beginningPrincipal": 2180962920.6,
+  "monthlyPnl": 137932941.67,
+  "transferredToLongTerm": 126898306.33,
+  "retainedPrincipal": 2191997555.93
+ },
+ {
+  "date": "2072-09-21",
+  "title": "2072 09",
+  "cycleStart": "2072-09-21",
+  "beginningPrincipal": 2191997555.93,
+  "monthlyPnl": 128206932.03,
+  "transferredToLongTerm": 117950377.47,
+  "retainedPrincipal": 2202254110.49
+ },
+ {
+  "date": "2072-10-21",
+  "title": "2072 10",
+  "cycleStart": "2072-10-21",
+  "beginningPrincipal": 2202254110.49,
+  "monthlyPnl": 119036729.69,
+  "transferredToLongTerm": 109513791.31,
+  "retainedPrincipal": 2211777048.87
+ },
+ {
+  "date": "2072-11-21",
+  "title": "2072 11",
+  "cycleStart": "2072-11-21",
+  "beginningPrincipal": 2211777048.87,
+  "monthlyPnl": 110716661.47,
+  "transferredToLongTerm": 101859328.55,
+  "retainedPrincipal": 2220634381.78
+ },
+ {
+  "date": "2072-12-21",
+  "title": "2072 12",
+  "cycleStart": "2072-12-21",
+  "beginningPrincipal": 2220634381.78,
+  "monthlyPnl": 103517132.12,
+  "transferredToLongTerm": 95235761.55,
+  "retainedPrincipal": 2228915752.35
+ },
+ {
+  "date": "2073-01-21",
+  "title": "2073 01",
+  "cycleStart": "2073-01-21",
+  "beginningPrincipal": 2228915752.35,
+  "monthlyPnl": 97676221.46,
+  "transferredToLongTerm": 89862123.74,
+  "retainedPrincipal": 2236729850.07
+ },
+ {
+  "date": "2073-02-21",
+  "title": "2073 02",
+  "cycleStart": "2073-02-21",
+  "beginningPrincipal": 2236729850.07,
+  "monthlyPnl": 93392562.78,
+  "transferredToLongTerm": 85921157.76,
+  "retainedPrincipal": 2244201255.09
+ },
+ {
+  "date": "2073-03-21",
+  "title": "2073 03",
+  "cycleStart": "2073-03-21",
+  "beginningPrincipal": 2244201255.09,
+  "monthlyPnl": 90819730.23,
+  "transferredToLongTerm": 83554151.81,
+  "retainedPrincipal": 2251466833.51
+ },
+ {
+  "date": "2073-04-21",
+  "title": "2073 04",
+  "cycleStart": "2073-04-21",
+  "beginningPrincipal": 2251466833.51,
+  "monthlyPnl": 90062267.75,
+  "transferredToLongTerm": 82857286.33,
+  "retainedPrincipal": 2258671814.93
+ },
+ {
+  "date": "2073-05-21",
+  "title": "2073 05",
+  "cycleStart": "2073-05-21",
+  "beginningPrincipal": 2258671814.93,
+  "monthlyPnl": 91173396.78,
+  "transferredToLongTerm": 83879525.04,
+  "retainedPrincipal": 2265965686.67
+ },
+ {
+  "date": "2073-06-21",
+  "title": "2073 06",
+  "cycleStart": "2073-06-21",
+  "beginningPrincipal": 2265965686.67,
+  "monthlyPnl": 94154354.27,
+  "transferredToLongTerm": 86622005.92,
+  "retainedPrincipal": 2273498035.01
+ },
+ {
+  "date": "2073-07-21",
+  "title": "2073 07",
+  "cycleStart": "2073-07-21",
+  "beginningPrincipal": 2273498035.01,
+  "monthlyPnl": 98955241.86,
+  "transferredToLongTerm": 91038822.51,
+  "retainedPrincipal": 2281414454.36
+ },
+ {
+  "date": "2073-08-21",
+  "title": "2073 08",
+  "cycleStart": "2073-08-21",
+  "beginningPrincipal": 2281414454.36,
+  "monthlyPnl": 105477217.91,
+  "transferredToLongTerm": 97039040.48,
+  "retainedPrincipal": 2289852631.8
+ },
+ {
+  "date": "2073-09-21",
+  "title": "2073 09",
+  "cycleStart": "2073-09-21",
+  "beginningPrincipal": 2289852631.8,
+  "monthlyPnl": 113575835.64,
+  "transferredToLongTerm": 104489768.79,
+  "retainedPrincipal": 2298938698.65
+ },
+ {
+  "date": "2073-10-21",
+  "title": "2073 10",
+  "cycleStart": "2073-10-21",
+  "beginningPrincipal": 2298938698.65,
+  "monthlyPnl": 123065324.47,
+  "transferredToLongTerm": 113220098.51,
+  "retainedPrincipal": 2308783924.6
+ },
+ {
+  "date": "2073-11-21",
+  "title": "2073 11",
+  "cycleStart": "2073-11-21",
+  "beginningPrincipal": 2308783924.6,
+  "monthlyPnl": 133723623.55,
+  "transferredToLongTerm": 123025733.67,
+  "retainedPrincipal": 2319481814.49
+ },
+ {
+  "date": "2073-12-21",
+  "title": "2073 12",
+  "cycleStart": "2073-12-21",
+  "beginningPrincipal": 2319481814.49,
+  "monthlyPnl": 145298001.41,
+  "transferredToLongTerm": 133674161.29,
+  "retainedPrincipal": 2331105654.6
+ },
+ {
+  "date": "2074-01-21",
+  "title": "2074 01",
+  "cycleStart": "2074-01-21",
+  "beginningPrincipal": 2331105654.6,
+  "monthlyPnl": 157511128.88,
+  "transferredToLongTerm": 144910238.57,
+  "retainedPrincipal": 2343706544.91
+ },
+ {
+  "date": "2074-02-21",
+  "title": "2074 02",
+  "cycleStart": "2074-02-21",
+  "beginningPrincipal": 2343706544.91,
+  "monthlyPnl": 170067507.42,
+  "transferredToLongTerm": 156462106.83,
+  "retainedPrincipal": 2357311945.51
+ },
+ {
+  "date": "2074-03-21",
+  "title": "2074 03",
+  "cycleStart": "2074-03-21",
+  "beginningPrincipal": 2357311945.51,
+  "monthlyPnl": 182660185.39,
+  "transferredToLongTerm": 168047370.56,
+  "retainedPrincipal": 2371924760.34
+ },
+ {
+  "date": "2074-04-21",
+  "title": "2074 04",
+  "cycleStart": "2074-04-21",
+  "beginningPrincipal": 2371924760.34,
+  "monthlyPnl": 194977717.21,
+  "transferredToLongTerm": 179379499.83,
+  "retainedPrincipal": 2387522977.71
+ },
+ {
+  "date": "2074-05-21",
+  "title": "2074 05",
+  "cycleStart": "2074-05-21",
+  "beginningPrincipal": 2387522977.71,
+  "monthlyPnl": 206711329.62,
+  "transferredToLongTerm": 190174423.25,
+  "retainedPrincipal": 2404059884.08
+ },
+ {
+  "date": "2074-06-21",
+  "title": "2074 06",
+  "cycleStart": "2074-06-21",
+  "beginningPrincipal": 2404059884.08,
+  "monthlyPnl": 217562254.25,
+  "transferredToLongTerm": 200157273.91,
+  "retainedPrincipal": 2421464864.42
+ },
+ {
+  "date": "2074-07-21",
+  "title": "2074 07",
+  "cycleStart": "2074-07-21",
+  "beginningPrincipal": 2421464864.42,
+  "monthlyPnl": 227249166.19,
+  "transferredToLongTerm": 209069232.89,
+  "retainedPrincipal": 2439644797.72
+ },
+ {
+  "date": "2074-08-21",
+  "title": "2074 08",
+  "cycleStart": "2074-08-21",
+  "beginningPrincipal": 2439644797.72,
+  "monthlyPnl": 235515635.14,
+  "transferredToLongTerm": 216674384.33,
+  "retainedPrincipal": 2458486048.53
+ },
+ {
+  "date": "2074-09-21",
+  "title": "2074 09",
+  "cycleStart": "2074-09-21",
+  "beginningPrincipal": 2458486048.53,
+  "monthlyPnl": 242137452.71,
+  "transferredToLongTerm": 222766456.5,
+  "retainedPrincipal": 2477857044.75
+ },
+ {
+  "date": "2074-10-21",
+  "title": "2074 10",
+  "cycleStart": "2074-10-21",
+  "beginningPrincipal": 2477857044.75,
+  "monthlyPnl": 246929651.34,
+  "transferredToLongTerm": 227175279.23,
+  "retainedPrincipal": 2497611416.85
+ },
+ {
+  "date": "2074-11-21",
+  "title": "2074 11",
+  "cycleStart": "2074-11-21",
+  "beginningPrincipal": 2497611416.85,
+  "monthlyPnl": 249752982.86,
+  "transferredToLongTerm": 229772744.23,
+  "retainedPrincipal": 2517591655.48
+ },
+ {
+  "date": "2074-12-21",
+  "title": "2074 12",
+  "cycleStart": "2074-12-21",
+  "beginningPrincipal": 2517591655.48,
+  "monthlyPnl": 250519584.89,
+  "transferredToLongTerm": 230478018.1,
+  "retainedPrincipal": 2537633222.27
+ },
+ {
+  "date": "2075-01-21",
+  "title": "2075 01",
+  "cycleStart": "2075-01-21",
+  "beginningPrincipal": 2537633222.27,
+  "monthlyPnl": 249197537.73,
+  "transferredToLongTerm": 229261734.71,
+  "retainedPrincipal": 2557569025.29
+ },
+ {
+  "date": "2075-02-21",
+  "title": "2075 02",
+  "cycleStart": "2075-02-21",
+  "beginningPrincipal": 2557569025.29,
+  "monthlyPnl": 245814009.17,
+  "transferredToLongTerm": 226148888.44,
+  "retainedPrincipal": 2577234146.03
+ },
+ {
+  "date": "2075-03-21",
+  "title": "2075 03",
+  "cycleStart": "2075-03-21",
+  "beginningPrincipal": 2577234146.03,
+  "monthlyPnl": 240456705.19,
+  "transferredToLongTerm": 221220168.78,
+  "retainedPrincipal": 2596470682.44
+ },
+ {
+  "date": "2075-04-21",
+  "title": "2075 04",
+  "cycleStart": "2075-04-21",
+  "beginningPrincipal": 2596470682.44,
+  "monthlyPnl": 233273391.65,
+  "transferredToLongTerm": 214611520.32,
+  "retainedPrincipal": 2615132553.77
+ },
+ {
+  "date": "2075-05-21",
+  "title": "2075 05",
+  "cycleStart": "2075-05-21",
+  "beginningPrincipal": 2615132553.77,
+  "monthlyPnl": 224469327.5,
+  "transferredToLongTerm": 206511781.3,
+  "retainedPrincipal": 2633090099.97
+ },
+ {
+  "date": "2075-06-21",
+  "title": "2075 06",
+  "cycleStart": "2075-06-21",
+  "beginningPrincipal": 2633090099.97,
+  "monthlyPnl": 214302548.38,
+  "transferredToLongTerm": 197158344.51,
+  "retainedPrincipal": 2650234303.84
+ },
+ {
+  "date": "2075-07-21",
+  "title": "2075 07",
+  "cycleStart": "2075-07-21",
+  "beginningPrincipal": 2650234303.84,
+  "monthlyPnl": 203077055.5,
+  "transferredToLongTerm": 186830891.06,
+  "retainedPrincipal": 2666480468.28
+ },
+ {
+  "date": "2075-08-21",
+  "title": "2075 08",
+  "cycleStart": "2075-08-21",
+  "beginningPrincipal": 2666480468.28,
+  "monthlyPnl": 191134088.08,
+  "transferredToLongTerm": 175843361.04,
+  "retainedPrincipal": 2681771195.33
+ },
+ {
+  "date": "2075-09-21",
+  "title": "2075 09",
+  "cycleStart": "2075-09-21",
+  "beginningPrincipal": 2681771195.33,
+  "monthlyPnl": 178841778.56,
+  "transferredToLongTerm": 164534436.27,
+  "retainedPrincipal": 2696078537.61
+ },
+ {
+  "date": "2075-10-21",
+  "title": "2075 10",
+  "cycleStart": "2075-10-21",
+  "beginningPrincipal": 2696078537.61,
+  "monthlyPnl": 166583595.64,
+  "transferredToLongTerm": 153256907.99,
+  "retainedPrincipal": 2709405225.27
+ },
+ {
+  "date": "2075-11-21",
+  "title": "2075 11",
+  "cycleStart": "2075-11-21",
+  "beginningPrincipal": 2709405225.27,
+  "monthlyPnl": 154746061.87,
+  "transferredToLongTerm": 142366376.92,
+  "retainedPrincipal": 2721784910.22
+ },
+ {
+  "date": "2075-12-21",
+  "title": "2075 12",
+  "cycleStart": "2075-12-21",
+  "beginningPrincipal": 2721784910.22,
+  "monthlyPnl": 143706279.91,
+  "transferredToLongTerm": 132209777.51,
+  "retainedPrincipal": 2733281412.61
+ },
+ {
+  "date": "2076-01-21",
+  "title": "2076 01",
+  "cycleStart": "2076-01-21",
+  "beginningPrincipal": 2733281412.61,
+  "monthlyPnl": 133819812.23,
+  "transferredToLongTerm": 123114227.25,
+  "retainedPrincipal": 2743986997.59
+ },
+ {
+  "date": "2076-02-21",
+  "title": "2076 02",
+  "cycleStart": "2076-02-21",
+  "beginningPrincipal": 2743986997.59,
+  "monthlyPnl": 125409429.55,
+  "transferredToLongTerm": 115376675.19,
+  "retainedPrincipal": 2754019751.95
+ },
+ {
+  "date": "2076-03-21",
+  "title": "2076 03",
+  "cycleStart": "2076-03-21",
+  "beginningPrincipal": 2754019751.95,
+  "monthlyPnl": 118755179.06,
+  "transferredToLongTerm": 109254764.74,
+  "retainedPrincipal": 2763520166.28
+ },
+ {
+  "date": "2076-04-21",
+  "title": "2076 04",
+  "cycleStart": "2076-04-21",
+  "beginningPrincipal": 2763520166.28,
+  "monthlyPnl": 114086130.57,
+  "transferredToLongTerm": 104959240.12,
+  "retainedPrincipal": 2772647056.72
+ },
+ {
+  "date": "2076-05-21",
+  "title": "2076 05",
+  "cycleStart": "2076-05-21",
+  "beginningPrincipal": 2772647056.72,
+  "monthlyPnl": 111574046.97,
+  "transferredToLongTerm": 102648123.21,
+  "retainedPrincipal": 2781572980.48
+ },
+ {
+  "date": "2076-06-21",
+  "title": "2076 06",
+  "cycleStart": "2076-06-21",
+  "beginningPrincipal": 2781572980.48,
+  "monthlyPnl": 111329106.68,
+  "transferredToLongTerm": 102422778.14,
+  "retainedPrincipal": 2790479309.01
+ },
+ {
+  "date": "2076-07-21",
+  "title": "2076 07",
+  "cycleStart": "2076-07-21",
+  "beginningPrincipal": 2790479309.01,
+  "monthlyPnl": 113397690.51,
+  "transferredToLongTerm": 104325875.27,
+  "retainedPrincipal": 2799551124.25
+ },
+ {
+  "date": "2076-08-21",
+  "title": "2076 08",
+  "cycleStart": "2076-08-21",
+  "beginningPrincipal": 2799551124.25,
+  "monthlyPnl": 117762144.54,
+  "transferredToLongTerm": 108341172.97,
+  "retainedPrincipal": 2808972095.82
+ },
+ {
+  "date": "2076-09-21",
+  "title": "2076 09",
+  "cycleStart": "2076-09-21",
+  "beginningPrincipal": 2808972095.82,
+  "monthlyPnl": 124342350.95,
+  "transferredToLongTerm": 114394962.87,
+  "retainedPrincipal": 2818919483.89
+ },
+ {
+  "date": "2076-10-21",
+  "title": "2076 10",
+  "cycleStart": "2076-10-21",
+  "beginningPrincipal": 2818919483.89,
+  "monthlyPnl": 132998885.53,
+  "transferredToLongTerm": 122358974.69,
+  "retainedPrincipal": 2829559394.73
+ },
+ {
+  "date": "2076-11-21",
+  "title": "2076 11",
+  "cycleStart": "2076-11-21",
+  "beginningPrincipal": 2829559394.73,
+  "monthlyPnl": 143537514.14,
+  "transferredToLongTerm": 132054513.01,
+  "retainedPrincipal": 2841042395.87
+ },
+ {
+  "date": "2076-12-21",
+  "title": "2076 12",
+  "cycleStart": "2076-12-21",
+  "beginningPrincipal": 2841042395.87,
+  "monthlyPnl": 155714780.08,
+  "transferredToLongTerm": 143257597.68,
+  "retainedPrincipal": 2853499578.27
+ }
 ]

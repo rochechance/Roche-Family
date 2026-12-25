@@ -1,23 +1,4209 @@
 [
-  {
-    "id": "v-2026-12-21",
-    "date": "2026-12-21",
-    "title": "December 2026",
-    "valuation": 100220118.16,
-    "notes": "VT 149.3 / BNDW 66.25 close"
-  },
-  {
-    "id": "v-2026-12-22",
-    "date": "2026-12-22",
-    "title": "December 2026",
-    "valuation": 99997761.98,
-    "notes": "VT 148.8 / BNDW 66.23 close"
-  },
-  {
-    "id": "v-2026-12-23",
-    "date": "2026-12-23",
-    "title": "December 2026",
-    "valuation": 100651494.06,
-    "notes": "VT 149.89 / BNDW 66.22 close"
-  }
+ {
+  "id": "v-2026-12-21",
+  "date": "2026-12-21",
+  "title": "2026 12",
+  "valuation": 100882139.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-01-21",
+  "date": "2027-01-21",
+  "title": "2027 01",
+  "valuation": 102210940.74,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-02-21",
+  "date": "2027-02-21",
+  "title": "2027 02",
+  "valuation": 103703106.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-03-21",
+  "date": "2027-03-21",
+  "title": "2027 03",
+  "valuation": 105359544.33,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-04-21",
+  "date": "2027-04-21",
+  "title": "2027 04",
+  "valuation": 107179308.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-05-21",
+  "date": "2027-05-21",
+  "title": "2027 05",
+  "valuation": 109159485.63,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-06-21",
+  "date": "2027-06-21",
+  "title": "2027 06",
+  "valuation": 111295081.84,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-07-21",
+  "date": "2027-07-21",
+  "title": "2027 07",
+  "valuation": 113578907.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-08-21",
+  "date": "2027-08-21",
+  "title": "2027 08",
+  "valuation": 116001480.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-09-21",
+  "date": "2027-09-21",
+  "title": "2027 09",
+  "valuation": 118550947.26,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-10-21",
+  "date": "2027-10-21",
+  "title": "2027 10",
+  "valuation": 121213044.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-11-21",
+  "date": "2027-11-21",
+  "title": "2027 11",
+  "valuation": 123971100.95,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2027-12-21",
+  "date": "2027-12-21",
+  "title": "2027 12",
+  "valuation": 126806099.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-01-21",
+  "date": "2028-01-21",
+  "title": "2028 01",
+  "valuation": 129696809.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-02-21",
+  "date": "2028-02-21",
+  "title": "2028 02",
+  "valuation": 132619998.08,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-03-21",
+  "date": "2028-03-21",
+  "title": "2028 03",
+  "valuation": 135550720.23,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-04-21",
+  "date": "2028-04-21",
+  "title": "2028 04",
+  "valuation": 138462704.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-05-21",
+  "date": "2028-05-21",
+  "title": "2028 05",
+  "valuation": 141328818.17,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-06-21",
+  "date": "2028-06-21",
+  "title": "2028 06",
+  "valuation": 144121612.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-07-21",
+  "date": "2028-07-21",
+  "title": "2028 07",
+  "valuation": 146813935.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-08-21",
+  "date": "2028-08-21",
+  "title": "2028 08",
+  "valuation": 149379586.26,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-09-21",
+  "date": "2028-09-21",
+  "title": "2028 09",
+  "valuation": 151794005.22,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-10-21",
+  "date": "2028-10-21",
+  "title": "2028 10",
+  "valuation": 154034951.08,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-11-21",
+  "date": "2028-11-21",
+  "title": "2028 11",
+  "valuation": 156083154.88,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2028-12-21",
+  "date": "2028-12-21",
+  "title": "2028 12",
+  "valuation": 157922911.33,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-01-21",
+  "date": "2029-01-21",
+  "title": "2029 01",
+  "valuation": 159542582.78,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-02-21",
+  "date": "2029-02-21",
+  "title": "2029 02",
+  "valuation": 160934990.61,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-03-21",
+  "date": "2029-03-21",
+  "title": "2029 03",
+  "valuation": 162097675.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-04-21",
+  "date": "2029-04-21",
+  "title": "2029 04",
+  "valuation": 163033011.19,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-05-21",
+  "date": "2029-05-21",
+  "title": "2029 05",
+  "valuation": 163748175.75,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-06-21",
+  "date": "2029-06-21",
+  "title": "2029 06",
+  "valuation": 164254969.33,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-07-21",
+  "date": "2029-07-21",
+  "title": "2029 07",
+  "valuation": 164569504.0,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-08-21",
+  "date": "2029-08-21",
+  "title": "2029 08",
+  "valuation": 164711774.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-09-21",
+  "date": "2029-09-21",
+  "title": "2029 09",
+  "valuation": 164705138.35,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-10-21",
+  "date": "2029-10-21",
+  "title": "2029 10",
+  "valuation": 164575724.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-11-21",
+  "date": "2029-11-21",
+  "title": "2029 11",
+  "valuation": 164351809.53,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2029-12-21",
+  "date": "2029-12-21",
+  "title": "2029 12",
+  "valuation": 164063179.02,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-01-21",
+  "date": "2030-01-21",
+  "title": "2030 01",
+  "valuation": 140694978.49,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-02-21",
+  "date": "2030-02-21",
+  "title": "2030 02",
+  "valuation": 153203901.02,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-03-21",
+  "date": "2030-03-21",
+  "title": "2030 03",
+  "valuation": 152958633.95,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-04-21",
+  "date": "2030-04-21",
+  "title": "2030 04",
+  "valuation": 152767351.79,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-05-21",
+  "date": "2030-05-21",
+  "title": "2030 05",
+  "valuation": 152657182.27,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-06-21",
+  "date": "2030-06-21",
+  "title": "2030 06",
+  "valuation": 152653906.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-07-21",
+  "date": "2030-07-21",
+  "title": "2030 07",
+  "valuation": 152781704.51,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-08-21",
+  "date": "2030-08-21",
+  "title": "2030 08",
+  "valuation": 153062959.29,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-09-21",
+  "date": "2030-09-21",
+  "title": "2030 09",
+  "valuation": 153518103.19,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-10-21",
+  "date": "2030-10-21",
+  "title": "2030 10",
+  "valuation": 154165503.25,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-11-21",
+  "date": "2030-11-21",
+  "title": "2030 11",
+  "valuation": 155021370.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2030-12-21",
+  "date": "2030-12-21",
+  "title": "2030 12",
+  "valuation": 156099680.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-01-21",
+  "date": "2031-01-21",
+  "title": "2031 01",
+  "valuation": 157412104.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-02-21",
+  "date": "2031-02-21",
+  "title": "2031 02",
+  "valuation": 158967923.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-03-21",
+  "date": "2031-03-21",
+  "title": "2031 03",
+  "valuation": 160773942.03,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-04-21",
+  "date": "2031-04-21",
+  "title": "2031 04",
+  "valuation": 162834379.11,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-05-21",
+  "date": "2031-05-21",
+  "title": "2031 05",
+  "valuation": 165150739.56,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-06-21",
+  "date": "2031-06-21",
+  "title": "2031 06",
+  "valuation": 167721671.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-07-21",
+  "date": "2031-07-21",
+  "title": "2031 07",
+  "valuation": 170542805.97,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-08-21",
+  "date": "2031-08-21",
+  "title": "2031 08",
+  "valuation": 173606595.34,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-09-21",
+  "date": "2031-09-21",
+  "title": "2031 09",
+  "valuation": 176902147.89,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-10-21",
+  "date": "2031-10-21",
+  "title": "2031 10",
+  "valuation": 180415083.53,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-11-21",
+  "date": "2031-11-21",
+  "title": "2031 11",
+  "valuation": 184127418.47,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2031-12-21",
+  "date": "2031-12-21",
+  "title": "2031 12",
+  "valuation": 188017498.44,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-01-21",
+  "date": "2032-01-21",
+  "title": "2032 01",
+  "valuation": 192059998.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-02-21",
+  "date": "2032-02-21",
+  "title": "2032 02",
+  "valuation": 196226004.98,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-03-21",
+  "date": "2032-03-21",
+  "title": "2032 03",
+  "valuation": 200483205.14,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-04-21",
+  "date": "2032-04-21",
+  "title": "2032 04",
+  "valuation": 204796185.05,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-05-21",
+  "date": "2032-05-21",
+  "title": "2032 05",
+  "valuation": 209126860.44,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-06-21",
+  "date": "2032-06-21",
+  "title": "2032 06",
+  "valuation": 213435037.35,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-07-21",
+  "date": "2032-07-21",
+  "title": "2032 07",
+  "valuation": 217679103.95,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-08-21",
+  "date": "2032-08-21",
+  "title": "2032 08",
+  "valuation": 221816843.74,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-09-21",
+  "date": "2032-09-21",
+  "title": "2032 09",
+  "valuation": 225806352.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-10-21",
+  "date": "2032-10-21",
+  "title": "2032 10",
+  "valuation": 229607034.53,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-11-21",
+  "date": "2032-11-21",
+  "title": "2032 11",
+  "valuation": 233180640.33,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2032-12-21",
+  "date": "2032-12-21",
+  "title": "2032 12",
+  "valuation": 236492313.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-01-21",
+  "date": "2033-01-21",
+  "title": "2033 01",
+  "valuation": 239511595.4,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-02-21",
+  "date": "2033-02-21",
+  "title": "2033 02",
+  "valuation": 242213348.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-03-21",
+  "date": "2033-03-21",
+  "title": "2033 03",
+  "valuation": 244578550.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-04-21",
+  "date": "2033-04-21",
+  "title": "2033 04",
+  "valuation": 246594923.04,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-05-21",
+  "date": "2033-05-21",
+  "title": "2033 05",
+  "valuation": 248257366.72,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-06-21",
+  "date": "2033-06-21",
+  "title": "2033 06",
+  "valuation": 249568171.49,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-07-21",
+  "date": "2033-07-21",
+  "title": "2033 07",
+  "valuation": 250537005.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-08-21",
+  "date": "2033-08-21",
+  "title": "2033 08",
+  "valuation": 251180674.85,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-09-21",
+  "date": "2033-09-21",
+  "title": "2033 09",
+  "valuation": 251522679.24,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-10-21",
+  "date": "2033-10-21",
+  "title": "2033 10",
+  "valuation": 251592576.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-11-21",
+  "date": "2033-11-21",
+  "title": "2033 11",
+  "valuation": 251425204.08,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2033-12-21",
+  "date": "2033-12-21",
+  "title": "2033 12",
+  "valuation": 251059784.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-01-21",
+  "date": "2034-01-21",
+  "title": "2034 01",
+  "valuation": 250538972.01,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-02-21",
+  "date": "2034-02-21",
+  "title": "2034 02",
+  "valuation": 249907865.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-03-21",
+  "date": "2034-03-21",
+  "title": "2034 03",
+  "valuation": 249213043.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-04-21",
+  "date": "2034-04-21",
+  "title": "2034 04",
+  "valuation": 248501650.7,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-05-21",
+  "date": "2034-05-21",
+  "title": "2034 05",
+  "valuation": 247820549.26,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-06-21",
+  "date": "2034-06-21",
+  "title": "2034 06",
+  "valuation": 247215579.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-07-21",
+  "date": "2034-07-21",
+  "title": "2034 07",
+  "valuation": 246730916.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-08-21",
+  "date": "2034-08-21",
+  "title": "2034 08",
+  "valuation": 246408543.19,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-09-21",
+  "date": "2034-09-21",
+  "title": "2034 09",
+  "valuation": 246287822.6,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-10-21",
+  "date": "2034-10-21",
+  "title": "2034 10",
+  "valuation": 246405168.79,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-11-21",
+  "date": "2034-11-21",
+  "title": "2034 11",
+  "valuation": 246793798.19,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2034-12-21",
+  "date": "2034-12-21",
+  "title": "2034 12",
+  "valuation": 247483545.08,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-01-21",
+  "date": "2035-01-21",
+  "title": "2035 01",
+  "valuation": 248500723.0,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-02-21",
+  "date": "2035-02-21",
+  "title": "2035 02",
+  "valuation": 249868014.0,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-03-21",
+  "date": "2035-03-21",
+  "title": "2035 03",
+  "valuation": 251604368.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-04-21",
+  "date": "2035-04-21",
+  "title": "2035 04",
+  "valuation": 253724900.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-05-21",
+  "date": "2035-05-21",
+  "title": "2035 05",
+  "valuation": 256240766.04,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-06-21",
+  "date": "2035-06-21",
+  "title": "2035 06",
+  "valuation": 259159019.5,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-07-21",
+  "date": "2035-07-21",
+  "title": "2035 07",
+  "valuation": 262482436.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-08-21",
+  "date": "2035-08-21",
+  "title": "2035 08",
+  "valuation": 266209310.74,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-09-21",
+  "date": "2035-09-21",
+  "title": "2035 09",
+  "valuation": 270333228.23,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-10-21",
+  "date": "2035-10-21",
+  "title": "2035 10",
+  "valuation": 274842823.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-11-21",
+  "date": "2035-11-21",
+  "title": "2035 11",
+  "valuation": 279721540.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2035-12-21",
+  "date": "2035-12-21",
+  "title": "2035 12",
+  "valuation": 284947409.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-01-21",
+  "date": "2036-01-21",
+  "title": "2036 01",
+  "valuation": 290492866.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-02-21",
+  "date": "2036-02-21",
+  "title": "2036 02",
+  "valuation": 296324645.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-03-21",
+  "date": "2036-03-21",
+  "title": "2036 03",
+  "valuation": 302403759.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-04-21",
+  "date": "2036-04-21",
+  "title": "2036 04",
+  "valuation": 308685616.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-05-21",
+  "date": "2036-05-21",
+  "title": "2036 05",
+  "valuation": 315120272.84,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-06-21",
+  "date": "2036-06-21",
+  "title": "2036 06",
+  "valuation": 321652880.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-07-21",
+  "date": "2036-07-21",
+  "title": "2036 07",
+  "valuation": 328224315.13,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-08-21",
+  "date": "2036-08-21",
+  "title": "2036 08",
+  "valuation": 334772011.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-09-21",
+  "date": "2036-09-21",
+  "title": "2036 09",
+  "valuation": 341231005.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-10-21",
+  "date": "2036-10-21",
+  "title": "2036 10",
+  "valuation": 347535168.67,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-11-21",
+  "date": "2036-11-21",
+  "title": "2036 11",
+  "valuation": 353618607.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2036-12-21",
+  "date": "2036-12-21",
+  "title": "2036 12",
+  "valuation": 359417192.6,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-01-21",
+  "date": "2037-01-21",
+  "title": "2037 01",
+  "valuation": 314457460.98,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-02-21",
+  "date": "2037-02-21",
+  "title": "2037 02",
+  "valuation": 347267495.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-03-21",
+  "date": "2037-03-21",
+  "title": "2037 03",
+  "valuation": 351628753.5,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-04-21",
+  "date": "2037-04-21",
+  "title": "2037 04",
+  "valuation": 355528961.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-05-21",
+  "date": "2037-05-21",
+  "title": "2037 05",
+  "valuation": 358938195.47,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-06-21",
+  "date": "2037-06-21",
+  "title": "2037 06",
+  "valuation": 361836272.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-07-21",
+  "date": "2037-07-21",
+  "title": "2037 07",
+  "valuation": 364213441.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-08-21",
+  "date": "2037-08-21",
+  "title": "2037 08",
+  "valuation": 366070764.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-09-21",
+  "date": "2037-09-21",
+  "title": "2037 09",
+  "valuation": 367420161.75,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-10-21",
+  "date": "2037-10-21",
+  "title": "2037 10",
+  "valuation": 368284128.32,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-11-21",
+  "date": "2037-11-21",
+  "title": "2037 11",
+  "valuation": 368695132.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2037-12-21",
+  "date": "2037-12-21",
+  "title": "2037 12",
+  "valuation": 368694738.13,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-01-21",
+  "date": "2038-01-21",
+  "title": "2038 01",
+  "valuation": 368332491.78,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-02-21",
+  "date": "2038-02-21",
+  "title": "2038 02",
+  "valuation": 367664639.86,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-03-21",
+  "date": "2038-03-21",
+  "title": "2038 03",
+  "valuation": 366752731.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-04-21",
+  "date": "2038-04-21",
+  "title": "2038 04",
+  "valuation": 365662173.67,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-05-21",
+  "date": "2038-05-21",
+  "title": "2038 05",
+  "valuation": 364460799.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-06-21",
+  "date": "2038-06-21",
+  "title": "2038 06",
+  "valuation": 363217496.14,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-07-21",
+  "date": "2038-07-21",
+  "title": "2038 07",
+  "valuation": 362000943.72,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-08-21",
+  "date": "2038-08-21",
+  "title": "2038 08",
+  "valuation": 360878485.61,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-09-21",
+  "date": "2038-09-21",
+  "title": "2038 09",
+  "valuation": 359915157.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-10-21",
+  "date": "2038-10-21",
+  "title": "2038 10",
+  "valuation": 359172875.02,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-11-21",
+  "date": "2038-11-21",
+  "title": "2038 11",
+  "valuation": 358709784.86,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2038-12-21",
+  "date": "2038-12-21",
+  "title": "2038 12",
+  "valuation": 358579754.35,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-01-21",
+  "date": "2039-01-21",
+  "title": "2039 01",
+  "valuation": 358831992.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-02-21",
+  "date": "2039-02-21",
+  "title": "2039 02",
+  "valuation": 359510768.6,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-03-21",
+  "date": "2039-03-21",
+  "title": "2039 03",
+  "valuation": 360655211.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-04-21",
+  "date": "2039-04-21",
+  "title": "2039 04",
+  "valuation": 362299150.55,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-05-21",
+  "date": "2039-05-21",
+  "title": "2039 05",
+  "valuation": 364470983.02,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-06-21",
+  "date": "2039-06-21",
+  "title": "2039 06",
+  "valuation": 367193540.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-07-21",
+  "date": "2039-07-21",
+  "title": "2039 07",
+  "valuation": 370483935.81,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-08-21",
+  "date": "2039-08-21",
+  "title": "2039 08",
+  "valuation": 374353376.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-09-21",
+  "date": "2039-09-21",
+  "title": "2039 09",
+  "valuation": 378806938.21,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-10-21",
+  "date": "2039-10-21",
+  "title": "2039 10",
+  "valuation": 383843296.79,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-11-21",
+  "date": "2039-11-21",
+  "title": "2039 11",
+  "valuation": 389454421.18,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2039-12-21",
+  "date": "2039-12-21",
+  "title": "2039 12",
+  "valuation": 395625243.65,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-01-21",
+  "date": "2040-01-21",
+  "title": "2040 01",
+  "valuation": 402333323.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-02-21",
+  "date": "2040-02-21",
+  "title": "2040 02",
+  "valuation": 409548531.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-03-21",
+  "date": "2040-03-21",
+  "title": "2040 03",
+  "valuation": 417232783.96,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-04-21",
+  "date": "2040-04-21",
+  "title": "2040 04",
+  "valuation": 425339868.79,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-05-21",
+  "date": "2040-05-21",
+  "title": "2040 05",
+  "valuation": 433815394.11,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-06-21",
+  "date": "2040-06-21",
+  "title": "2040 06",
+  "valuation": 442596908.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-07-21",
+  "date": "2040-07-21",
+  "title": "2040 07",
+  "valuation": 451614229.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-08-21",
+  "date": "2040-08-21",
+  "title": "2040 08",
+  "valuation": 460790011.46,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-09-21",
+  "date": "2040-09-21",
+  "title": "2040 09",
+  "valuation": 470040591.55,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-10-21",
+  "date": "2040-10-21",
+  "title": "2040 10",
+  "valuation": 479277118.65,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-11-21",
+  "date": "2040-11-21",
+  "title": "2040 11",
+  "valuation": 488406978.25,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2040-12-21",
+  "date": "2040-12-21",
+  "title": "2040 12",
+  "valuation": 497335496.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-01-21",
+  "date": "2041-01-21",
+  "title": "2041 01",
+  "valuation": 505967891.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-02-21",
+  "date": "2041-02-21",
+  "title": "2041 02",
+  "valuation": 514211428.38,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-03-21",
+  "date": "2041-03-21",
+  "title": "2041 03",
+  "valuation": 521977702.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-04-21",
+  "date": "2041-04-21",
+  "title": "2041 04",
+  "valuation": 529184972.22,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-05-21",
+  "date": "2041-05-21",
+  "title": "2041 05",
+  "valuation": 535760451.26,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-06-21",
+  "date": "2041-06-21",
+  "title": "2041 06",
+  "valuation": 541642451.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-07-21",
+  "date": "2041-07-21",
+  "title": "2041 07",
+  "valuation": 546782284.99,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-08-21",
+  "date": "2041-08-21",
+  "title": "2041 08",
+  "valuation": 551145829.85,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-09-21",
+  "date": "2041-09-21",
+  "title": "2041 09",
+  "valuation": 554714681.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-10-21",
+  "date": "2041-10-21",
+  "title": "2041 10",
+  "valuation": 557486835.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-11-21",
+  "date": "2041-11-21",
+  "title": "2041 11",
+  "valuation": 559476861.48,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2041-12-21",
+  "date": "2041-12-21",
+  "title": "2041 12",
+  "valuation": 560715575.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-01-21",
+  "date": "2042-01-21",
+  "title": "2042 01",
+  "valuation": 561249218.58,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-02-21",
+  "date": "2042-02-21",
+  "title": "2042 02",
+  "valuation": 561138196.5,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-03-21",
+  "date": "2042-03-21",
+  "title": "2042 03",
+  "valuation": 560455452.08,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-04-21",
+  "date": "2042-04-21",
+  "title": "2042 04",
+  "valuation": 559284548.63,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-05-21",
+  "date": "2042-05-21",
+  "title": "2042 05",
+  "valuation": 557717563.84,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-06-21",
+  "date": "2042-06-21",
+  "title": "2042 06",
+  "valuation": 555852889.4,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-07-21",
+  "date": "2042-07-21",
+  "title": "2042 07",
+  "valuation": 553793029.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-08-21",
+  "date": "2042-08-21",
+  "title": "2042 08",
+  "valuation": 551642479.99,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-09-21",
+  "date": "2042-09-21",
+  "title": "2042 09",
+  "valuation": 549505759.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-10-21",
+  "date": "2042-10-21",
+  "title": "2042 10",
+  "valuation": 547485638.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-11-21",
+  "date": "2042-11-21",
+  "title": "2042 11",
+  "valuation": 545681604.79,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2042-12-21",
+  "date": "2042-12-21",
+  "title": "2042 12",
+  "valuation": 544188575.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-01-21",
+  "date": "2043-01-21",
+  "title": "2043 01",
+  "valuation": 543095856.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-02-21",
+  "date": "2043-02-21",
+  "title": "2043 02",
+  "valuation": 542486327.51,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-03-21",
+  "date": "2043-03-21",
+  "title": "2043 03",
+  "valuation": 542435833.67,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-04-21",
+  "date": "2043-04-21",
+  "title": "2043 04",
+  "valuation": 543012740.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-05-21",
+  "date": "2043-05-21",
+  "title": "2043 05",
+  "valuation": 544277613.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-06-21",
+  "date": "2043-06-21",
+  "title": "2043 06",
+  "valuation": 546282987.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-07-21",
+  "date": "2043-07-21",
+  "title": "2043 07",
+  "valuation": 549073176.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-08-21",
+  "date": "2043-08-21",
+  "title": "2043 08",
+  "valuation": 552684091.31,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-09-21",
+  "date": "2043-09-21",
+  "title": "2043 09",
+  "valuation": 557143043.01,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-10-21",
+  "date": "2043-10-21",
+  "title": "2043 10",
+  "valuation": 562468492.97,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-11-21",
+  "date": "2043-11-21",
+  "title": "2043 11",
+  "valuation": 568669750.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2043-12-21",
+  "date": "2043-12-21",
+  "title": "2043 12",
+  "valuation": 575746603.64,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-01-21",
+  "date": "2044-01-21",
+  "title": "2044 01",
+  "valuation": 583688894.21,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-02-21",
+  "date": "2044-02-21",
+  "title": "2044 02",
+  "valuation": 592476047.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-03-21",
+  "date": "2044-03-21",
+  "title": "2044 03",
+  "valuation": 602076584.63,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-04-21",
+  "date": "2044-04-21",
+  "title": "2044 04",
+  "valuation": 612447659.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-05-21",
+  "date": "2044-05-21",
+  "title": "2044 05",
+  "valuation": 623534651.74,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-06-21",
+  "date": "2044-06-21",
+  "title": "2044 06",
+  "valuation": 635270880.94,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-07-21",
+  "date": "2044-07-21",
+  "title": "2044 07",
+  "valuation": 647577495.23,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-08-21",
+  "date": "2044-08-21",
+  "title": "2044 08",
+  "valuation": 660363593.7,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-09-21",
+  "date": "2044-09-21",
+  "title": "2044 09",
+  "valuation": 673526644.64,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-10-21",
+  "date": "2044-10-21",
+  "title": "2044 10",
+  "valuation": 686953253.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-11-21",
+  "date": "2044-11-21",
+  "title": "2044 11",
+  "valuation": 700520324.61,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2044-12-21",
+  "date": "2044-12-21",
+  "title": "2044 12",
+  "valuation": 714096649.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-01-21",
+  "date": "2045-01-21",
+  "title": "2045 01",
+  "valuation": 727544929.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-02-21",
+  "date": "2045-02-21",
+  "title": "2045 02",
+  "valuation": 740724217.07,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-03-21",
+  "date": "2045-03-21",
+  "title": "2045 03",
+  "valuation": 753492750.4,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-04-21",
+  "date": "2045-04-21",
+  "title": "2045 04",
+  "valuation": 765711092.05,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-05-21",
+  "date": "2045-05-21",
+  "title": "2045 05",
+  "valuation": 777245497.25,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-06-21",
+  "date": "2045-06-21",
+  "title": "2045 06",
+  "valuation": 787971382.99,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-07-21",
+  "date": "2045-07-21",
+  "title": "2045 07",
+  "valuation": 797776764.51,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-08-21",
+  "date": "2045-08-21",
+  "title": "2045 08",
+  "valuation": 806565511.22,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-09-21",
+  "date": "2045-09-21",
+  "title": "2045 09",
+  "valuation": 814260272.96,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-10-21",
+  "date": "2045-10-21",
+  "title": "2045 10",
+  "valuation": 820804936.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-11-21",
+  "date": "2045-11-21",
+  "title": "2045 11",
+  "valuation": 826166487.75,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2045-12-21",
+  "date": "2045-12-21",
+  "title": "2045 12",
+  "valuation": 830336195.31,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-01-21",
+  "date": "2046-01-21",
+  "title": "2046 01",
+  "valuation": 833330041.98,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-02-21",
+  "date": "2046-02-21",
+  "title": "2046 02",
+  "valuation": 835188401.66,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-03-21",
+  "date": "2046-03-21",
+  "title": "2046 03",
+  "valuation": 835974975.33,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-04-21",
+  "date": "2046-04-21",
+  "title": "2046 04",
+  "valuation": 835775051.96,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-05-21",
+  "date": "2046-05-21",
+  "title": "2046 05",
+  "valuation": 834693189.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-06-21",
+  "date": "2046-06-21",
+  "title": "2046 06",
+  "valuation": 832850440.4,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-07-21",
+  "date": "2046-07-21",
+  "title": "2046 07",
+  "valuation": 830381255.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-08-21",
+  "date": "2046-08-21",
+  "title": "2046 08",
+  "valuation": 827430217.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-09-21",
+  "date": "2046-09-21",
+  "title": "2046 09",
+  "valuation": 824148742.22,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-10-21",
+  "date": "2046-10-21",
+  "title": "2046 10",
+  "valuation": 820691872.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-11-21",
+  "date": "2046-11-21",
+  "title": "2046 11",
+  "valuation": 817215276.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2046-12-21",
+  "date": "2046-12-21",
+  "title": "2046 12",
+  "valuation": 813872532.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-01-21",
+  "date": "2047-01-21",
+  "title": "2047 01",
+  "valuation": 696743861.98,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-02-21",
+  "date": "2047-02-21",
+  "title": "2047 02",
+  "valuation": 757396024.51,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-03-21",
+  "date": "2047-03-21",
+  "title": "2047 03",
+  "valuation": 755509292.05,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-04-21",
+  "date": "2047-04-21",
+  "title": "2047 04",
+  "valuation": 754264838.04,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-05-21",
+  "date": "2047-05-21",
+  "title": "2047 05",
+  "valuation": 753770377.63,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-06-21",
+  "date": "2047-06-21",
+  "title": "2047 06",
+  "valuation": 754123287.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-07-21",
+  "date": "2047-07-21",
+  "title": "2047 07",
+  "valuation": 755410132.58,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-08-21",
+  "date": "2047-08-21",
+  "title": "2047 08",
+  "valuation": 757706332.79,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-09-21",
+  "date": "2047-09-21",
+  "title": "2047 09",
+  "valuation": 761075899.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-10-21",
+  "date": "2047-10-21",
+  "title": "2047 10",
+  "valuation": 765571202.64,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-11-21",
+  "date": "2047-11-21",
+  "title": "2047 11",
+  "valuation": 771232718.58,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2047-12-21",
+  "date": "2047-12-21",
+  "title": "2047 12",
+  "valuation": 778088721.78,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-01-21",
+  "date": "2048-01-21",
+  "title": "2048 01",
+  "valuation": 786154901.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-02-21",
+  "date": "2048-02-21",
+  "title": "2048 02",
+  "valuation": 795433890.38,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-03-21",
+  "date": "2048-03-21",
+  "title": "2048 03",
+  "valuation": 805914708.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-04-21",
+  "date": "2048-04-21",
+  "title": "2048 04",
+  "valuation": 817572143.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-05-21",
+  "date": "2048-05-21",
+  "title": "2048 05",
+  "valuation": 830366091.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-06-21",
+  "date": "2048-06-21",
+  "title": "2048 06",
+  "valuation": 844240915.46,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-07-21",
+  "date": "2048-07-21",
+  "title": "2048 07",
+  "valuation": 859124871.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-08-21",
+  "date": "2048-08-21",
+  "title": "2048 08",
+  "valuation": 874929676.34,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-09-21",
+  "date": "2048-09-21",
+  "title": "2048 09",
+  "valuation": 891550292.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-10-21",
+  "date": "2048-10-21",
+  "title": "2048 10",
+  "valuation": 908865019.45,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-11-21",
+  "date": "2048-11-21",
+  "title": "2048 11",
+  "valuation": 926735966.72,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2048-12-21",
+  "date": "2048-12-21",
+  "title": "2048 12",
+  "valuation": 945009992.23,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-01-21",
+  "date": "2049-01-21",
+  "title": "2049 01",
+  "valuation": 963520168.88,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-02-21",
+  "date": "2049-02-21",
+  "title": "2049 02",
+  "valuation": 982087827.46,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-03-21",
+  "date": "2049-03-21",
+  "title": "2049 03",
+  "valuation": 1000525197.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-04-21",
+  "date": "2049-04-21",
+  "title": "2049 04",
+  "valuation": 1018638638.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-05-21",
+  "date": "2049-05-21",
+  "title": "2049 05",
+  "valuation": 1036232411.77,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-06-21",
+  "date": "2049-06-21",
+  "title": "2049 06",
+  "valuation": 1053112917.65,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-07-21",
+  "date": "2049-07-21",
+  "title": "2049 07",
+  "valuation": 1069093270.58,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-08-21",
+  "date": "2049-08-21",
+  "title": "2049 08",
+  "valuation": 1083998059.95,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-09-21",
+  "date": "2049-09-21",
+  "title": "2049 09",
+  "valuation": 1097668113.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-10-21",
+  "date": "2049-10-21",
+  "title": "2049 10",
+  "valuation": 1109965063.63,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-11-21",
+  "date": "2049-11-21",
+  "title": "2049 11",
+  "valuation": 1120775506.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2049-12-21",
+  "date": "2049-12-21",
+  "title": "2049 12",
+  "valuation": 1130014562.44,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-01-21",
+  "date": "2050-01-21",
+  "title": "2050 01",
+  "valuation": 1137628656.95,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-02-21",
+  "date": "2050-02-21",
+  "title": "2050 02",
+  "valuation": 1143597384.4,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-03-21",
+  "date": "2050-03-21",
+  "title": "2050 03",
+  "valuation": 1147934362.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-04-21",
+  "date": "2050-04-21",
+  "title": "2050 04",
+  "valuation": 1150687038.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-05-21",
+  "date": "2050-05-21",
+  "title": "2050 05",
+  "valuation": 1151935462.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-06-21",
+  "date": "2050-06-21",
+  "title": "2050 06",
+  "valuation": 1151790103.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-07-21",
+  "date": "2050-07-21",
+  "title": "2050 07",
+  "valuation": 1150388832.96,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-08-21",
+  "date": "2050-08-21",
+  "title": "2050 08",
+  "valuation": 1147893228.61,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-09-21",
+  "date": "2050-09-21",
+  "title": "2050 09",
+  "valuation": 1144484393.48,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-10-21",
+  "date": "2050-10-21",
+  "title": "2050 10",
+  "valuation": 1140358486.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-11-21",
+  "date": "2050-11-21",
+  "title": "2050 11",
+  "valuation": 1135722161.45,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2050-12-21",
+  "date": "2050-12-21",
+  "title": "2050 12",
+  "valuation": 1130788096.38,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-01-21",
+  "date": "2051-01-21",
+  "title": "2051 01",
+  "valuation": 1125770770.8,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-02-21",
+  "date": "2051-02-21",
+  "title": "2051 02",
+  "valuation": 1120882612.89,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-03-21",
+  "date": "2051-03-21",
+  "title": "2051 03",
+  "valuation": 1116330603.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-04-21",
+  "date": "2051-04-21",
+  "title": "2051 04",
+  "valuation": 1112313386.61,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-05-21",
+  "date": "2051-05-21",
+  "title": "2051 05",
+  "valuation": 1109018891.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-06-21",
+  "date": "2051-06-21",
+  "title": "2051 06",
+  "valuation": 1106622457.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-07-21",
+  "date": "2051-07-21",
+  "title": "2051 07",
+  "valuation": 1105285403.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-08-21",
+  "date": "2051-08-21",
+  "title": "2051 08",
+  "valuation": 1105153983.07,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-09-21",
+  "date": "2051-09-21",
+  "title": "2051 09",
+  "valuation": 1106358646.17,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-10-21",
+  "date": "2051-10-21",
+  "title": "2051 10",
+  "valuation": 1109013517.44,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-11-21",
+  "date": "2051-11-21",
+  "title": "2051 11",
+  "valuation": 1113216014.97,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2051-12-21",
+  "date": "2051-12-21",
+  "title": "2051 12",
+  "valuation": 1119046524.92,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-01-21",
+  "date": "2052-01-21",
+  "title": "2052 01",
+  "valuation": 1126568065.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-02-21",
+  "date": "2052-02-21",
+  "title": "2052 02",
+  "valuation": 1135825885.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-03-21",
+  "date": "2052-03-21",
+  "title": "2052 03",
+  "valuation": 1146846955.13,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-04-21",
+  "date": "2052-04-21",
+  "title": "2052 04",
+  "valuation": 1159639337.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-05-21",
+  "date": "2052-05-21",
+  "title": "2052 05",
+  "valuation": 1174191427.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-06-21",
+  "date": "2052-06-21",
+  "title": "2052 06",
+  "valuation": 1190471087.61,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-07-21",
+  "date": "2052-07-21",
+  "title": "2052 07",
+  "valuation": 1208424722.82,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-08-21",
+  "date": "2052-08-21",
+  "title": "2052 08",
+  "valuation": 1227976347.38,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-09-21",
+  "date": "2052-09-21",
+  "title": "2052 09",
+  "valuation": 1249026734.21,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-10-21",
+  "date": "2052-10-21",
+  "title": "2052 10",
+  "valuation": 1271452739.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-11-21",
+  "date": "2052-11-21",
+  "title": "2052 11",
+  "valuation": 1295106916.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2052-12-21",
+  "date": "2052-12-21",
+  "title": "2052 12",
+  "valuation": 1319817534.74,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-01-21",
+  "date": "2053-01-21",
+  "title": "2053 01",
+  "valuation": 1345389132.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-02-21",
+  "date": "2053-02-21",
+  "title": "2053 02",
+  "valuation": 1371603709.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-03-21",
+  "date": "2053-03-21",
+  "title": "2053 03",
+  "valuation": 1398222670.86,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-04-21",
+  "date": "2053-04-21",
+  "title": "2053 04",
+  "valuation": 1424989588.75,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-05-21",
+  "date": "2053-05-21",
+  "title": "2053 05",
+  "valuation": 1451633829.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-06-21",
+  "date": "2053-06-21",
+  "title": "2053 06",
+  "valuation": 1477875045.89,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-07-21",
+  "date": "2053-07-21",
+  "title": "2053 07",
+  "valuation": 1503428474.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-08-21",
+  "date": "2053-08-21",
+  "title": "2053 08",
+  "valuation": 1528010942.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-09-21",
+  "date": "2053-09-21",
+  "title": "2053 09",
+  "valuation": 1551347418.48,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-10-21",
+  "date": "2053-10-21",
+  "title": "2053 10",
+  "valuation": 1573177881.35,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-11-21",
+  "date": "2053-11-21",
+  "title": "2053 11",
+  "valuation": 1593264273.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2053-12-21",
+  "date": "2053-12-21",
+  "title": "2053 12",
+  "valuation": 1611397231.22,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-01-21",
+  "date": "2054-01-21",
+  "title": "2054 01",
+  "valuation": 1627402302.77,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-02-21",
+  "date": "2054-02-21",
+  "title": "2054 02",
+  "valuation": 1641145359.64,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-03-21",
+  "date": "2054-03-21",
+  "title": "2054 03",
+  "valuation": 1652536935.28,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-04-21",
+  "date": "2054-04-21",
+  "title": "2054 04",
+  "valuation": 1661535274.66,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-05-21",
+  "date": "2054-05-21",
+  "title": "2054 05",
+  "valuation": 1668147941.05,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-06-21",
+  "date": "2054-06-21",
+  "title": "2054 06",
+  "valuation": 1672431903.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-07-21",
+  "date": "2054-07-21",
+  "title": "2054 07",
+  "valuation": 1674492111.35,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-08-21",
+  "date": "2054-08-21",
+  "title": "2054 08",
+  "valuation": 1674478639.29,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-09-21",
+  "date": "2054-09-21",
+  "title": "2054 09",
+  "valuation": 1672582570.47,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-10-21",
+  "date": "2054-10-21",
+  "title": "2054 10",
+  "valuation": 1669030833.02,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-11-21",
+  "date": "2054-11-21",
+  "title": "2054 11",
+  "valuation": 1664080258.84,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2054-12-21",
+  "date": "2054-12-21",
+  "title": "2054 12",
+  "valuation": 1658011150.91,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-01-21",
+  "date": "2055-01-21",
+  "title": "2055 01",
+  "valuation": 1651120648.86,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-02-21",
+  "date": "2055-02-21",
+  "title": "2055 02",
+  "valuation": 1643716164.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-03-21",
+  "date": "2055-03-21",
+  "title": "2055 03",
+  "valuation": 1636109128.39,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-04-21",
+  "date": "2055-04-21",
+  "title": "2055 04",
+  "valuation": 1628609231.58,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-05-21",
+  "date": "2055-05-21",
+  "title": "2055 05",
+  "valuation": 1621519315.96,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-06-21",
+  "date": "2055-06-21",
+  "title": "2055 06",
+  "valuation": 1615130982.74,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-07-21",
+  "date": "2055-07-21",
+  "title": "2055 07",
+  "valuation": 1609720957.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-08-21",
+  "date": "2055-08-21",
+  "title": "2055 08",
+  "valuation": 1605548190.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-09-21",
+  "date": "2055-09-21",
+  "title": "2055 09",
+  "valuation": 1602851634.32,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-10-21",
+  "date": "2055-10-21",
+  "title": "2055 10",
+  "valuation": 1601848606.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-11-21",
+  "date": "2055-11-21",
+  "title": "2055 11",
+  "valuation": 1602733629.21,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2055-12-21",
+  "date": "2055-12-21",
+  "title": "2055 12",
+  "valuation": 1605677627.27,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-01-21",
+  "date": "2056-01-21",
+  "title": "2056 01",
+  "valuation": 1610827349.65,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-02-21",
+  "date": "2056-02-21",
+  "title": "2056 02",
+  "valuation": 1618304911.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-03-21",
+  "date": "2056-03-21",
+  "title": "2056 03",
+  "valuation": 1628207342.78,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-04-21",
+  "date": "2056-04-21",
+  "title": "2056 04",
+  "valuation": 1640606062.7,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-05-21",
+  "date": "2056-05-21",
+  "title": "2056 05",
+  "valuation": 1655546213.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-06-21",
+  "date": "2056-06-21",
+  "title": "2056 06",
+  "valuation": 1673045820.34,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-07-21",
+  "date": "2056-07-21",
+  "title": "2056 07",
+  "valuation": 1693094764.56,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-08-21",
+  "date": "2056-08-21",
+  "title": "2056 08",
+  "valuation": 1715653596.18,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-09-21",
+  "date": "2056-09-21",
+  "title": "2056 09",
+  "valuation": 1740652233.04,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-10-21",
+  "date": "2056-10-21",
+  "title": "2056 10",
+  "valuation": 1767988630.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-11-21",
+  "date": "2056-11-21",
+  "title": "2056 11",
+  "valuation": 1797527532.23,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2056-12-21",
+  "date": "2056-12-21",
+  "title": "2056 12",
+  "valuation": 1829099433.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-01-21",
+  "date": "2057-01-21",
+  "title": "2057 01",
+  "valuation": 1606255672.14,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-02-21",
+  "date": "2057-02-21",
+  "title": "2057 02",
+  "valuation": 1781275010.93,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-03-21",
+  "date": "2057-03-21",
+  "title": "2057 03",
+  "valuation": 1815432612.81,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-04-21",
+  "date": "2057-04-21",
+  "title": "2057 04",
+  "valuation": 1850538496.34,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-05-21",
+  "date": "2057-05-21",
+  "title": "2057 05",
+  "valuation": 1886276064.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-06-21",
+  "date": "2057-06-21",
+  "title": "2057 06",
+  "valuation": 1922303564.23,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-07-21",
+  "date": "2057-07-21",
+  "title": "2057 07",
+  "valuation": 1958258697.01,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-08-21",
+  "date": "2057-08-21",
+  "title": "2057 08",
+  "valuation": 1993764404.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-09-21",
+  "date": "2057-09-21",
+  "title": "2057 09",
+  "valuation": 2028435771.48,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-10-21",
+  "date": "2057-10-21",
+  "title": "2057 10",
+  "valuation": 2061887931.45,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-11-21",
+  "date": "2057-11-21",
+  "title": "2057 11",
+  "valuation": 2093744760.0,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2057-12-21",
+  "date": "2057-12-21",
+  "title": "2057 12",
+  "valuation": 2123648097.86,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-01-21",
+  "date": "2058-01-21",
+  "title": "2058 01",
+  "valuation": 2151267161.32,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-02-21",
+  "date": "2058-02-21",
+  "title": "2058 02",
+  "valuation": 2176307763.27,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-03-21",
+  "date": "2058-03-21",
+  "title": "2058 03",
+  "valuation": 2198520941.07,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-04-21",
+  "date": "2058-04-21",
+  "title": "2058 04",
+  "valuation": 2217710590.26,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-05-21",
+  "date": "2058-05-21",
+  "title": "2058 05",
+  "valuation": 2233739733.5,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-06-21",
+  "date": "2058-06-21",
+  "title": "2058 06",
+  "valuation": 2246535111.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-07-21",
+  "date": "2058-07-21",
+  "title": "2058 07",
+  "valuation": 2256089864.97,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-08-21",
+  "date": "2058-08-21",
+  "title": "2058 08",
+  "valuation": 2262464175.22,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-09-21",
+  "date": "2058-09-21",
+  "title": "2058 09",
+  "valuation": 2265783843.5,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-10-21",
+  "date": "2058-10-21",
+  "title": "2058 10",
+  "valuation": 2266236898.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-11-21",
+  "date": "2058-11-21",
+  "title": "2058 11",
+  "valuation": 2264068423.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2058-12-21",
+  "date": "2058-12-21",
+  "title": "2058 12",
+  "valuation": 2259573894.85,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-01-21",
+  "date": "2059-01-21",
+  "title": "2059 01",
+  "valuation": 2253091358.89,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-02-21",
+  "date": "2059-02-21",
+  "title": "2059 02",
+  "valuation": 2244992854.05,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-03-21",
+  "date": "2059-03-21",
+  "title": "2059 03",
+  "valuation": 2235675455.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-04-21",
+  "date": "2059-04-21",
+  "title": "2059 04",
+  "valuation": 2225552328.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-05-21",
+  "date": "2059-05-21",
+  "title": "2059 05",
+  "valuation": 2215044118.21,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-06-21",
+  "date": "2059-06-21",
+  "title": "2059 06",
+  "valuation": 2204570969.07,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-07-21",
+  "date": "2059-07-21",
+  "title": "2059 07",
+  "valuation": 2194545360.79,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-08-21",
+  "date": "2059-08-21",
+  "title": "2059 08",
+  "valuation": 2185365912.04,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-09-21",
+  "date": "2059-09-21",
+  "title": "2059 09",
+  "valuation": 2177412200.45,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-10-21",
+  "date": "2059-10-21",
+  "title": "2059 10",
+  "valuation": 2171040593.13,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-11-21",
+  "date": "2059-11-21",
+  "title": "2059 11",
+  "valuation": 2166581020.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2059-12-21",
+  "date": "2059-12-21",
+  "title": "2059 12",
+  "valuation": 2164334579.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-01-21",
+  "date": "2060-01-21",
+  "title": "2060 01",
+  "valuation": 2164571826.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-02-21",
+  "date": "2060-02-21",
+  "title": "2060 02",
+  "valuation": 2167531593.97,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-03-21",
+  "date": "2060-03-21",
+  "title": "2060 03",
+  "valuation": 2173420162.58,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-04-21",
+  "date": "2060-04-21",
+  "title": "2060 04",
+  "valuation": 2182410631.49,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-05-21",
+  "date": "2060-05-21",
+  "title": "2060 05",
+  "valuation": 2194642336.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-06-21",
+  "date": "2060-06-21",
+  "title": "2060 06",
+  "valuation": 2210220196.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-07-21",
+  "date": "2060-07-21",
+  "title": "2060 07",
+  "valuation": 2229213886.35,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-08-21",
+  "date": "2060-08-21",
+  "title": "2060 08",
+  "valuation": 2251656790.81,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-09-21",
+  "date": "2060-09-21",
+  "title": "2060 09",
+  "valuation": 2277544702.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-10-21",
+  "date": "2060-10-21",
+  "title": "2060 10",
+  "valuation": 2306834290.34,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-11-21",
+  "date": "2060-11-21",
+  "title": "2060 11",
+  "valuation": 2339441397.27,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2060-12-21",
+  "date": "2060-12-21",
+  "title": "2060 12",
+  "valuation": 2375239260.82,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-01-21",
+  "date": "2061-01-21",
+  "title": "2061 01",
+  "valuation": 2414056801.53,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-02-21",
+  "date": "2061-02-21",
+  "title": "2061 02",
+  "valuation": 2455677149.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-03-21",
+  "date": "2061-03-21",
+  "title": "2061 03",
+  "valuation": 2499836611.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-04-21",
+  "date": "2061-04-21",
+  "title": "2061 04",
+  "valuation": 2546224312.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-05-21",
+  "date": "2061-05-21",
+  "title": "2061 05",
+  "valuation": 2594482729.78,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-06-21",
+  "date": "2061-06-21",
+  "title": "2061 06",
+  "valuation": 2644209371.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-07-21",
+  "date": "2061-07-21",
+  "title": "2061 07",
+  "valuation": 2694959800.45,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-08-21",
+  "date": "2061-08-21",
+  "title": "2061 08",
+  "valuation": 2746252178.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-09-21",
+  "date": "2061-09-21",
+  "title": "2061 09",
+  "valuation": 2797573451.19,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-10-21",
+  "date": "2061-10-21",
+  "title": "2061 10",
+  "valuation": 2848387219.44,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-11-21",
+  "date": "2061-11-21",
+  "title": "2061 11",
+  "valuation": 2898143236.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2061-12-21",
+  "date": "2061-12-21",
+  "title": "2061 12",
+  "valuation": 2946288391.85,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-01-21",
+  "date": "2062-01-21",
+  "title": "2062 01",
+  "valuation": 2992278917.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-02-21",
+  "date": "2062-02-21",
+  "title": "2062 02",
+  "valuation": 3035593448.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-03-21",
+  "date": "2062-03-21",
+  "title": "2062 03",
+  "valuation": 3075746487.51,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-04-21",
+  "date": "2062-04-21",
+  "title": "2062 04",
+  "valuation": 3112301733.99,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-05-21",
+  "date": "2062-05-21",
+  "title": "2062 05",
+  "valuation": 3144884717.96,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-06-21",
+  "date": "2062-06-21",
+  "title": "2062 06",
+  "valuation": 3173194146.64,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-07-21",
+  "date": "2062-07-21",
+  "title": "2062 07",
+  "valuation": 3197011425.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-08-21",
+  "date": "2062-08-21",
+  "title": "2062 08",
+  "valuation": 3216207879.99,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-09-21",
+  "date": "2062-09-21",
+  "title": "2062 09",
+  "valuation": 3230749307.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-10-21",
+  "date": "2062-10-21",
+  "title": "2062 10",
+  "valuation": 3240697641.98,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-11-21",
+  "date": "2062-11-21",
+  "title": "2062 11",
+  "valuation": 3246209655.18,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2062-12-21",
+  "date": "2062-12-21",
+  "title": "2062 12",
+  "valuation": 3247532778.95,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-01-21",
+  "date": "2063-01-21",
+  "title": "2063 01",
+  "valuation": 3244998300.02,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-02-21",
+  "date": "2063-02-21",
+  "title": "2063 02",
+  "valuation": 3239012294.94,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-03-21",
+  "date": "2063-03-21",
+  "title": "2063 03",
+  "valuation": 3230044784.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-04-21",
+  "date": "2063-04-21",
+  "title": "2063 04",
+  "valuation": 3218617645.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-05-21",
+  "date": "2063-05-21",
+  "title": "2063 05",
+  "valuation": 3205291853.38,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-06-21",
+  "date": "2063-06-21",
+  "title": "2063 06",
+  "valuation": 3190654594.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-07-21",
+  "date": "2063-07-21",
+  "title": "2063 07",
+  "valuation": 3175306755.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-08-21",
+  "date": "2063-08-21",
+  "title": "2063 08",
+  "valuation": 3159851215.56,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-09-21",
+  "date": "2063-09-21",
+  "title": "2063 09",
+  "valuation": 3144882254.34,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-10-21",
+  "date": "2063-10-21",
+  "title": "2063 10",
+  "valuation": 3130976305.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-11-21",
+  "date": "2063-11-21",
+  "title": "2063 11",
+  "valuation": 3118684159.99,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2063-12-21",
+  "date": "2063-12-21",
+  "title": "2063 12",
+  "valuation": 3108524634.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-01-21",
+  "date": "2064-01-21",
+  "title": "2064 01",
+  "valuation": 3100979623.91,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-02-21",
+  "date": "2064-02-21",
+  "title": "2064 02",
+  "valuation": 3096490393.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-03-21",
+  "date": "2064-03-21",
+  "title": "2064 03",
+  "valuation": 3095454920.39,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-04-21",
+  "date": "2064-04-21",
+  "title": "2064 04",
+  "valuation": 3098226042.89,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-05-21",
+  "date": "2064-05-21",
+  "title": "2064 05",
+  "valuation": 3105110195.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-06-21",
+  "date": "2064-06-21",
+  "title": "2064 06",
+  "valuation": 3116366476.65,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-07-21",
+  "date": "2064-07-21",
+  "title": "2064 07",
+  "valuation": 3132205849.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-08-21",
+  "date": "2064-08-21",
+  "title": "2064 08",
+  "valuation": 3152790272.96,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-09-21",
+  "date": "2064-09-21",
+  "title": "2064 09",
+  "valuation": 3178231628.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-10-21",
+  "date": "2064-10-21",
+  "title": "2064 10",
+  "valuation": 3208590342.02,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-11-21",
+  "date": "2064-11-21",
+  "title": "2064 11",
+  "valuation": 3243873649.4,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2064-12-21",
+  "date": "2064-12-21",
+  "title": "2064 12",
+  "valuation": 3284033521.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-01-21",
+  "date": "2065-01-21",
+  "title": "2065 01",
+  "valuation": 3328964314.7,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-02-21",
+  "date": "2065-02-21",
+  "title": "2065 02",
+  "valuation": 3378500270.94,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-03-21",
+  "date": "2065-03-21",
+  "title": "2065 03",
+  "valuation": 3432413056.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-04-21",
+  "date": "2065-04-21",
+  "title": "2065 04",
+  "valuation": 3490409570.37,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-05-21",
+  "date": "2065-05-21",
+  "title": "2065 05",
+  "valuation": 3552130299.58,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-06-21",
+  "date": "2065-06-21",
+  "title": "2065 06",
+  "valuation": 3617148545.67,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-07-21",
+  "date": "2065-07-21",
+  "title": "2065 07",
+  "valuation": 3684970844.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-08-21",
+  "date": "2065-08-21",
+  "title": "2065 08",
+  "valuation": 3755038920.84,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-09-21",
+  "date": "2065-09-21",
+  "title": "2065 09",
+  "valuation": 3826733486.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-10-21",
+  "date": "2065-10-21",
+  "title": "2065 10",
+  "valuation": 3899380147.55,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-11-21",
+  "date": "2065-11-21",
+  "title": "2065 11",
+  "valuation": 3972257616.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2065-12-21",
+  "date": "2065-12-21",
+  "title": "2065 12",
+  "valuation": 4044608307.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-01-21",
+  "date": "2066-01-21",
+  "title": "2066 01",
+  "valuation": 4115651295.75,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-02-21",
+  "date": "2066-02-21",
+  "title": "2066 02",
+  "valuation": 4184597452.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-03-21",
+  "date": "2066-03-21",
+  "title": "2066 03",
+  "valuation": 4250666428.92,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-04-21",
+  "date": "2066-04-21",
+  "title": "2066 04",
+  "valuation": 4313105008.92,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-05-21",
+  "date": "2066-05-21",
+  "title": "2066 05",
+  "valuation": 4371206209.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-06-21",
+  "date": "2066-06-21",
+  "title": "2066 06",
+  "valuation": 4424328396.91,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-07-21",
+  "date": "2066-07-21",
+  "title": "2066 07",
+  "valuation": 4471913611.46,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-08-21",
+  "date": "2066-08-21",
+  "title": "2066 08",
+  "valuation": 4513504279.25,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-09-21",
+  "date": "2066-09-21",
+  "title": "2066 09",
+  "valuation": 4548757508.45,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-10-21",
+  "date": "2066-10-21",
+  "title": "2066 10",
+  "valuation": 4577456268.01,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-11-21",
+  "date": "2066-11-21",
+  "title": "2066 11",
+  "valuation": 4599516884.04,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2066-12-21",
+  "date": "2066-12-21",
+  "title": "2066 12",
+  "valuation": 4614992477.29,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-01-21",
+  "date": "2067-01-21",
+  "title": "2067 01",
+  "valuation": 4624072181.49,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-02-21",
+  "date": "2067-02-21",
+  "title": "2067 02",
+  "valuation": 4627076211.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-03-21",
+  "date": "2067-03-21",
+  "title": "2067 03",
+  "valuation": 4624447069.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-04-21",
+  "date": "2067-04-21",
+  "title": "2067 04",
+  "valuation": 4616737387.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-05-21",
+  "date": "2067-05-21",
+  "title": "2067 05",
+  "valuation": 4604595032.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-06-21",
+  "date": "2067-06-21",
+  "title": "2067 06",
+  "valuation": 4588746257.68,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-07-21",
+  "date": "2067-07-21",
+  "title": "2067 07",
+  "valuation": 4569977668.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-08-21",
+  "date": "2067-08-21",
+  "title": "2067 08",
+  "valuation": 4549117829.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-09-21",
+  "date": "2067-09-21",
+  "title": "2067 09",
+  "valuation": 4527019225.34,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-10-21",
+  "date": "2067-10-21",
+  "title": "2067 10",
+  "valuation": 4504541222.51,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-11-21",
+  "date": "2067-11-21",
+  "title": "2067 11",
+  "valuation": 4482534528.86,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2067-12-21",
+  "date": "2067-12-21",
+  "title": "2067 12",
+  "valuation": 4461827500.24,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-01-21",
+  "date": "2068-01-21",
+  "title": "2068 01",
+  "valuation": 4443214494.08,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-02-21",
+  "date": "2068-02-21",
+  "title": "2068 02",
+  "valuation": 4427446319.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-03-21",
+  "date": "2068-03-21",
+  "title": "2068 03",
+  "valuation": 4415222704.84,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-04-21",
+  "date": "2068-04-21",
+  "title": "2068 04",
+  "valuation": 4407186599.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-05-21",
+  "date": "2068-05-21",
+  "title": "2068 05",
+  "valuation": 4403920042.48,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-06-21",
+  "date": "2068-06-21",
+  "title": "2068 06",
+  "valuation": 4405941286.66,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-07-21",
+  "date": "2068-07-21",
+  "title": "2068 07",
+  "valuation": 4413702834.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-08-21",
+  "date": "2068-08-21",
+  "title": "2068 08",
+  "valuation": 4427590049.55,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-09-21",
+  "date": "2068-09-21",
+  "title": "2068 09",
+  "valuation": 4447920023.72,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-10-21",
+  "date": "2068-10-21",
+  "title": "2068 10",
+  "valuation": 4474940423.8,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-11-21",
+  "date": "2068-11-21",
+  "title": "2068 11",
+  "valuation": 4508828091.97,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2068-12-21",
+  "date": "2068-12-21",
+  "title": "2068 12",
+  "valuation": 4549687241.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-01-21",
+  "date": "2069-01-21",
+  "title": "2069 01",
+  "valuation": 4597547161.33,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-02-21",
+  "date": "2069-02-21",
+  "title": "2069 02",
+  "valuation": 4652359421.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-03-21",
+  "date": "2069-03-21",
+  "title": "2069 03",
+  "valuation": 4713994657.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-04-21",
+  "date": "2069-04-21",
+  "title": "2069 04",
+  "valuation": 4782239082.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-05-21",
+  "date": "2069-05-21",
+  "title": "2069 05",
+  "valuation": 4856790982.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-06-21",
+  "date": "2069-06-21",
+  "title": "2069 06",
+  "valuation": 4937257491.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-07-21",
+  "date": "2069-07-21",
+  "title": "2069 07",
+  "valuation": 5023152042.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-08-21",
+  "date": "2069-08-21",
+  "title": "2069 08",
+  "valuation": 5113892924.09,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-09-21",
+  "date": "2069-09-21",
+  "title": "2069 09",
+  "valuation": 5208803407.23,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-10-21",
+  "date": "2069-10-21",
+  "title": "2069 10",
+  "valuation": 5307113926.6,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-11-21",
+  "date": "2069-11-21",
+  "title": "2069 11",
+  "valuation": 5407966763.88,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2069-12-21",
+  "date": "2069-12-21",
+  "title": "2069 12",
+  "valuation": 5510423633.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-01-21",
+  "date": "2070-01-21",
+  "title": "2070 01",
+  "valuation": 5613476469.67,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-02-21",
+  "date": "2070-02-21",
+  "title": "2070 02",
+  "valuation": 5716061589.54,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-03-21",
+  "date": "2070-03-21",
+  "title": "2070 03",
+  "valuation": 5817077222.0,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-04-21",
+  "date": "2070-04-21",
+  "title": "2070 04",
+  "valuation": 5915404215.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-05-21",
+  "date": "2070-05-21",
+  "title": "2070 05",
+  "valuation": 6009929509.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-06-21",
+  "date": "2070-06-21",
+  "title": "2070 06",
+  "valuation": 6099571735.56,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-07-21",
+  "date": "2070-07-21",
+  "title": "2070 07",
+  "valuation": 6183308132.49,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-08-21",
+  "date": "2070-08-21",
+  "title": "2070 08",
+  "valuation": 6260201752.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-09-21",
+  "date": "2070-09-21",
+  "title": "2070 09",
+  "valuation": 6329427856.08,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-10-21",
+  "date": "2070-10-21",
+  "title": "2070 10",
+  "valuation": 6390298312.56,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-11-21",
+  "date": "2070-11-21",
+  "title": "2070 11",
+  "valuation": 6442282861.73,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2070-12-21",
+  "date": "2070-12-21",
+  "title": "2070 12",
+  "valuation": 6485026193.03,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-01-21",
+  "date": "2071-01-21",
+  "title": "2071 01",
+  "valuation": 6518359984.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-02-21",
+  "date": "2071-02-21",
+  "title": "2071 02",
+  "valuation": 6542309293.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-03-21",
+  "date": "2071-03-21",
+  "title": "2071 03",
+  "valuation": 6557092990.03,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-04-21",
+  "date": "2071-04-21",
+  "title": "2071 04",
+  "valuation": 6563118241.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-05-21",
+  "date": "2071-05-21",
+  "title": "2071 05",
+  "valuation": 6560969393.3,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-06-21",
+  "date": "2071-06-21",
+  "title": "2071 06",
+  "valuation": 6551391853.45,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-07-21",
+  "date": "2071-07-21",
+  "title": "2071 07",
+  "valuation": 6535271866.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-08-21",
+  "date": "2071-08-21",
+  "title": "2071 08",
+  "valuation": 6513613197.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-09-21",
+  "date": "2071-09-21",
+  "title": "2071 09",
+  "valuation": 6487511868.48,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-10-21",
+  "date": "2071-10-21",
+  "title": "2071 10",
+  "valuation": 6458130071.98,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-11-21",
+  "date": "2071-11-21",
+  "title": "2071 11",
+  "valuation": 6426670351.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2071-12-21",
+  "date": "2071-12-21",
+  "title": "2071 12",
+  "valuation": 6394350975.59,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-01-21",
+  "date": "2072-01-21",
+  "title": "2072 01",
+  "valuation": 6362383278.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-02-21",
+  "date": "2072-02-21",
+  "title": "2072 02",
+  "valuation": 6331951516.41,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-03-21",
+  "date": "2072-03-21",
+  "title": "2072 03",
+  "valuation": 6304195580.29,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-04-21",
+  "date": "2072-04-21",
+  "title": "2072 04",
+  "valuation": 6280196684.94,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-05-21",
+  "date": "2072-05-21",
+  "title": "2072 05",
+  "valuation": 6260965971.15,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-06-21",
+  "date": "2072-06-21",
+  "title": "2072 06",
+  "valuation": 6247435792.13,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-07-21",
+  "date": "2072-07-21",
+  "title": "2072 07",
+  "valuation": 6240453335.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-08-21",
+  "date": "2072-08-21",
+  "title": "2072 08",
+  "valuation": 6240776148.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-09-21",
+  "date": "2072-09-21",
+  "title": "2072 09",
+  "valuation": 6249069090.19,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-10-21",
+  "date": "2072-10-21",
+  "title": "2072 10",
+  "valuation": 6265902221.66,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-11-21",
+  "date": "2072-11-21",
+  "title": "2072 11",
+  "valuation": 6291749182.86,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2072-12-21",
+  "date": "2072-12-21",
+  "title": "2072 12",
+  "valuation": 6326985633.1,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-01-21",
+  "date": "2073-01-21",
+  "title": "2073 01",
+  "valuation": 6371887423.05,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-02-21",
+  "date": "2073-02-21",
+  "title": "2073 02",
+  "valuation": 6426628243.98,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-03-21",
+  "date": "2073-03-21",
+  "title": "2073 03",
+  "valuation": 6491276603.87,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-04-21",
+  "date": "2073-04-21",
+  "title": "2073 04",
+  "valuation": 6565792089.89,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-05-21",
+  "date": "2073-05-21",
+  "title": "2073 05",
+  "valuation": 6650020991.71,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-06-21",
+  "date": "2073-06-21",
+  "title": "2073 06",
+  "valuation": 6743691478.36,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-07-21",
+  "date": "2073-07-21",
+  "title": "2073 07",
+  "valuation": 6846408636.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-08-21",
+  "date": "2073-08-21",
+  "title": "2073 08",
+  "valuation": 6957649791.16,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-09-21",
+  "date": "2073-09-21",
+  "title": "2073 09",
+  "valuation": 7076760618.83,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-10-21",
+  "date": "2073-10-21",
+  "title": "2073 10",
+  "valuation": 7202952661.97,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-11-21",
+  "date": "2073-11-21",
+  "title": "2073 11",
+  "valuation": 7335302885.78,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2073-12-21",
+  "date": "2073-12-21",
+  "title": "2073 12",
+  "valuation": 7472755958.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-01-21",
+  "date": "2074-01-21",
+  "title": "2074 01",
+  "valuation": 7614129907.13,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-02-21",
+  "date": "2074-02-21",
+  "title": "2074 02",
+  "valuation": 7758125737.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-03-21",
+  "date": "2074-03-21",
+  "title": "2074 03",
+  "valuation": 7903341483.21,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-04-21",
+  "date": "2074-04-21",
+  "title": "2074 04",
+  "valuation": 8048290977.69,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-05-21",
+  "date": "2074-05-21",
+  "title": "2074 05",
+  "valuation": 8191427415.24,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-06-21",
+  "date": "2074-06-21",
+  "title": "2074 06",
+  "valuation": 8331171497.94,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-07-21",
+  "date": "2074-07-21",
+  "title": "2074 07",
+  "valuation": 8465943668.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-08-21",
+  "date": "2074-08-21",
+  "title": "2074 08",
+  "valuation": 8594199617.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-09-21",
+  "date": "2074-09-21",
+  "title": "2074 09",
+  "valuation": 8714467969.13,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-10-21",
+  "date": "2074-10-21",
+  "title": "2074 10",
+  "valuation": 8825388770.85,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-11-21",
+  "date": "2074-11-21",
+  "title": "2074 11",
+  "valuation": 8925751258.12,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2074-12-21",
+  "date": "2074-12-21",
+  "title": "2074 12",
+  "valuation": 9014529230.18,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-01-21",
+  "date": "2075-01-21",
+  "title": "2075 01",
+  "valuation": 9090912401.22,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-02-21",
+  "date": "2075-02-21",
+  "title": "2075 02",
+  "valuation": 9154332201.4,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-03-21",
+  "date": "2075-03-21",
+  "title": "2075 03",
+  "valuation": 9204480737.29,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-04-21",
+  "date": "2075-04-21",
+  "title": "2075 04",
+  "valuation": 9241321952.14,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-05-21",
+  "date": "2075-05-21",
+  "title": "2075 05",
+  "valuation": 9265094433.62,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-06-21",
+  "date": "2075-06-21",
+  "title": "2075 06",
+  "valuation": 9276305767.43,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-07-21",
+  "date": "2075-07-21",
+  "title": "2075 07",
+  "valuation": 9275718792.56,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-08-21",
+  "date": "2075-08-21",
+  "title": "2075 08",
+  "valuation": 9264330540.9,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-09-21",
+  "date": "2075-09-21",
+  "title": "2075 09",
+  "valuation": 9243345005.76,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-10-21",
+  "date": "2075-10-21",
+  "title": "2075 10",
+  "valuation": 9214141153.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-11-21",
+  "date": "2075-11-21",
+  "title": "2075 11",
+  "valuation": 9178237750.27,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2075-12-21",
+  "date": "2075-12-21",
+  "title": "2075 12",
+  "valuation": 9137256627.92,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-01-21",
+  "date": "2076-01-21",
+  "title": "2076 01",
+  "valuation": 9092885930.06,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-02-21",
+  "date": "2076-02-21",
+  "title": "2076 02",
+  "valuation": 9046844736.52,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-03-21",
+  "date": "2076-03-21",
+  "title": "2076 03",
+  "valuation": 9000850210.35,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-04-21",
+  "date": "2076-04-21",
+  "title": "2076 04",
+  "valuation": 8956588133.57,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-05-21",
+  "date": "2076-05-21",
+  "title": "2076 05",
+  "valuation": 8915687387.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-06-21",
+  "date": "2076-06-21",
+  "title": "2076 06",
+  "valuation": 8879698629.2,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-07-21",
+  "date": "2076-07-21",
+  "title": "2076 07",
+  "valuation": 8850077138.0,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-08-21",
+  "date": "2076-08-21",
+  "title": "2076 08",
+  "valuation": 8828169563.14,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-09-21",
+  "date": "2076-09-21",
+  "title": "2076 09",
+  "valuation": 8815204121.03,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-10-21",
+  "date": "2076-10-21",
+  "title": "2076 10",
+  "valuation": 8812283654.42,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-11-21",
+  "date": "2076-11-21",
+  "title": "2076 11",
+  "valuation": 8820380891.17,
+  "notes": "Monthly valuation"
+ },
+ {
+  "id": "v-2076-12-21",
+  "date": "2076-12-21",
+  "title": "2076 12",
+  "valuation": 8840335215.76,
+  "notes": "Monthly valuation"
+ }
 ]

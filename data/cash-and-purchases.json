@@ -1,76 +1,9202 @@
 [
-  {
-    "id": "c1",
-    "date": "2026-12-21",
-    "title": "Initial funding",
-    "cashInflow": 100000000,
-    "items": [
-      {
-        "asset": "Vanguard Total World Stock ETF",
-        "ticker": "VT",
-        "class": "Equities",
-        "shares": 337290,
-        "amount": 49999869.6
-      }
-    ],
-    "notes": "VT 50% of 100M, price 2026-12-18 close"
-  },
-  {
-    "id": "c2",
-    "date": "2026-12-22",
-    "title": "Anthropic, Google, Meta: 50%/6 each",
-    "items": [
-      {
-        "asset": "OpenAI",
-        "ticker": "OpenAI",
-        "class": "Equities",
-        "shares": 0,
-        "amount": 0
-      },
-      {
-        "asset": "ByteDance",
-        "ticker": "ByteDance",
-        "class": "Equities",
-        "shares": 0,
-        "amount": 0
-      },
-      {
-        "asset": "Anthropic",
-        "ticker": "ANT",
-        "class": "Equities",
-        "shares": 56116,
-        "amount": 8333226.0
-      },
-      {
-        "asset": "Alphabet (Google)",
-        "ticker": "GOOGL",
-        "class": "Equities",
-        "shares": 28719,
-        "amount": 8333105.04
-      },
-      {
-        "asset": "Meta Platforms",
-        "ticker": "META",
-        "class": "Equities",
-        "shares": 11534,
-        "amount": 8333199.66
-      }
-    ],
-    "notes": "Six companies split 50% equally; OpenAI and ByteDance placeholders 0, not yet listed, their share held in cash; prices 2026-12-21 close"
-  },
-  {
-    "id": "c4",
-    "date": "2026-12-22",
-    "title": "Apple: 50%/6",
-    "items": [
-      {
-        "asset": "Apple",
-        "ticker": "AAPL",
-        "class": "Equities",
-        "shares": 24365,
-        "amount": 8333073.65
-      }
-    ],
-    "notes": "Six companies split 50% equally, price 2026-12-21 close"
-  }
+ {
+  "date": "2027-01-21",
+  "cashInflow": 501233.13,
+  "items": []
+ },
+ {
+  "date": "2027-02-21",
+  "cashInflow": 502469.31,
+  "items": []
+ },
+ {
+  "date": "2027-03-21",
+  "cashInflow": 503708.54,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 90667.54,
+    "shares": 453
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 90667.54,
+    "shares": 453
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 90667.54,
+    "shares": 453
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 90667.54,
+    "shares": 453
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 90667.54,
+    "shares": 453
+   }
+  ]
+ },
+ {
+  "date": "2027-04-21",
+  "cashInflow": 504950.82,
+  "items": []
+ },
+ {
+  "date": "2027-05-21",
+  "cashInflow": 506196.16,
+  "items": []
+ },
+ {
+  "date": "2027-06-21",
+  "cashInflow": 507444.58,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 91340.02,
+    "shares": 457
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 91340.02,
+    "shares": 457
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 91340.02,
+    "shares": 457
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 91340.02,
+    "shares": 457
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 91340.02,
+    "shares": 457
+   }
+  ]
+ },
+ {
+  "date": "2027-07-21",
+  "cashInflow": 508696.07,
+  "items": []
+ },
+ {
+  "date": "2027-08-21",
+  "cashInflow": 509950.66,
+  "items": []
+ },
+ {
+  "date": "2027-09-21",
+  "cashInflow": 511208.33,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 92017.5,
+    "shares": 460
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 92017.5,
+    "shares": 460
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 92017.5,
+    "shares": 460
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 92017.5,
+    "shares": 460
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 92017.5,
+    "shares": 460
+   }
+  ]
+ },
+ {
+  "date": "2027-10-21",
+  "cashInflow": 512469.11,
+  "items": []
+ },
+ {
+  "date": "2027-11-21",
+  "cashInflow": 513733.0,
+  "items": []
+ },
+ {
+  "date": "2027-12-21",
+  "cashInflow": 515000.0,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 92700.0,
+    "shares": 464
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 92700.0,
+    "shares": 464
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 92700.0,
+    "shares": 464
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 92700.0,
+    "shares": 464
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 92700.0,
+    "shares": 464
+   }
+  ]
+ },
+ {
+  "date": "2028-01-21",
+  "cashInflow": 516270.13,
+  "items": []
+ },
+ {
+  "date": "2028-02-21",
+  "cashInflow": 517543.39,
+  "items": []
+ },
+ {
+  "date": "2028-03-21",
+  "cashInflow": 518819.79,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 93387.56,
+    "shares": 467
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 93387.56,
+    "shares": 467
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 93387.56,
+    "shares": 467
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 93387.56,
+    "shares": 467
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 93387.56,
+    "shares": 467
+   }
+  ]
+ },
+ {
+  "date": "2028-04-21",
+  "cashInflow": 520099.34,
+  "items": []
+ },
+ {
+  "date": "2028-05-21",
+  "cashInflow": 521382.05,
+  "items": []
+ },
+ {
+  "date": "2028-06-21",
+  "cashInflow": 522667.92,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 94080.22,
+    "shares": 470
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 94080.22,
+    "shares": 470
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 94080.22,
+    "shares": 470
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 94080.22,
+    "shares": 470
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 94080.22,
+    "shares": 470
+   }
+  ]
+ },
+ {
+  "date": "2028-07-21",
+  "cashInflow": 523956.96,
+  "items": []
+ },
+ {
+  "date": "2028-08-21",
+  "cashInflow": 525249.17,
+  "items": []
+ },
+ {
+  "date": "2028-09-21",
+  "cashInflow": 526544.58,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 94778.02,
+    "shares": 474
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 94778.02,
+    "shares": 474
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 94778.02,
+    "shares": 474
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 94778.02,
+    "shares": 474
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 94778.02,
+    "shares": 474
+   }
+  ]
+ },
+ {
+  "date": "2028-10-21",
+  "cashInflow": 527843.18,
+  "items": []
+ },
+ {
+  "date": "2028-11-21",
+  "cashInflow": 529144.99,
+  "items": []
+ },
+ {
+  "date": "2028-12-21",
+  "cashInflow": 530450.0,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 95481.0,
+    "shares": 477
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 95481.0,
+    "shares": 477
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 95481.0,
+    "shares": 477
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 95481.0,
+    "shares": 477
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 95481.0,
+    "shares": 477
+   }
+  ]
+ },
+ {
+  "date": "2029-01-21",
+  "cashInflow": 531758.23,
+  "items": []
+ },
+ {
+  "date": "2029-02-21",
+  "cashInflow": 533069.69,
+  "items": []
+ },
+ {
+  "date": "2029-03-21",
+  "cashInflow": 534384.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 96189.19,
+    "shares": 481
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 96189.19,
+    "shares": 481
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 96189.19,
+    "shares": 481
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 96189.19,
+    "shares": 481
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 96189.19,
+    "shares": 481
+   }
+  ]
+ },
+ {
+  "date": "2029-04-21",
+  "cashInflow": 535702.32,
+  "items": []
+ },
+ {
+  "date": "2029-05-21",
+  "cashInflow": 537023.51,
+  "items": []
+ },
+ {
+  "date": "2029-06-21",
+  "cashInflow": 538347.95,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 96902.63,
+    "shares": 485
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 96902.63,
+    "shares": 485
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 96902.63,
+    "shares": 485
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 96902.63,
+    "shares": 485
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 96902.63,
+    "shares": 485
+   }
+  ]
+ },
+ {
+  "date": "2029-07-21",
+  "cashInflow": 539675.66,
+  "items": []
+ },
+ {
+  "date": "2029-08-21",
+  "cashInflow": 541006.65,
+  "items": []
+ },
+ {
+  "date": "2029-09-21",
+  "cashInflow": 542340.92,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 97621.37,
+    "shares": 488
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 97621.37,
+    "shares": 488
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 97621.37,
+    "shares": 488
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 97621.37,
+    "shares": 488
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 97621.37,
+    "shares": 488
+   }
+  ]
+ },
+ {
+  "date": "2029-10-21",
+  "cashInflow": 543678.48,
+  "items": []
+ },
+ {
+  "date": "2029-11-21",
+  "cashInflow": 545019.34,
+  "items": []
+ },
+ {
+  "date": "2029-12-21",
+  "cashInflow": 546363.5,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 98345.43,
+    "shares": 492
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 98345.43,
+    "shares": 492
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 98345.43,
+    "shares": 492
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 98345.43,
+    "shares": 492
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 98345.43,
+    "shares": 492
+   }
+  ]
+ },
+ {
+  "date": "2030-01-21",
+  "cashInflow": 547710.98,
+  "items": []
+ },
+ {
+  "date": "2030-02-21",
+  "cashInflow": 549061.78,
+  "items": []
+ },
+ {
+  "date": "2030-03-21",
+  "cashInflow": 550415.92,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 99074.87,
+    "shares": 495
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 99074.87,
+    "shares": 495
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 99074.87,
+    "shares": 495
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 99074.87,
+    "shares": 495
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 99074.87,
+    "shares": 495
+   }
+  ]
+ },
+ {
+  "date": "2030-04-21",
+  "cashInflow": 551773.39,
+  "items": []
+ },
+ {
+  "date": "2030-05-21",
+  "cashInflow": 553134.21,
+  "items": []
+ },
+ {
+  "date": "2030-06-21",
+  "cashInflow": 554498.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 99809.71,
+    "shares": 499
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 99809.71,
+    "shares": 499
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 99809.71,
+    "shares": 499
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 99809.71,
+    "shares": 499
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 99809.71,
+    "shares": 499
+   }
+  ]
+ },
+ {
+  "date": "2030-07-21",
+  "cashInflow": 555865.93,
+  "items": []
+ },
+ {
+  "date": "2030-08-21",
+  "cashInflow": 557236.85,
+  "items": []
+ },
+ {
+  "date": "2030-09-21",
+  "cashInflow": 558611.15,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 100550.01,
+    "shares": 503
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 100550.01,
+    "shares": 503
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 100550.01,
+    "shares": 503
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 100550.01,
+    "shares": 503
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 100550.01,
+    "shares": 503
+   }
+  ]
+ },
+ {
+  "date": "2030-10-21",
+  "cashInflow": 559988.83,
+  "items": []
+ },
+ {
+  "date": "2030-11-21",
+  "cashInflow": 561369.92,
+  "items": []
+ },
+ {
+  "date": "2030-12-21",
+  "cashInflow": 562754.41,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 101295.79,
+    "shares": 506
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 101295.79,
+    "shares": 506
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 101295.79,
+    "shares": 506
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 101295.79,
+    "shares": 506
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 101295.79,
+    "shares": 506
+   }
+  ]
+ },
+ {
+  "date": "2031-01-21",
+  "cashInflow": 564142.31,
+  "items": []
+ },
+ {
+  "date": "2031-02-21",
+  "cashInflow": 565533.64,
+  "items": []
+ },
+ {
+  "date": "2031-03-21",
+  "cashInflow": 566928.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 102047.11,
+    "shares": 510
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 102047.11,
+    "shares": 510
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 102047.11,
+    "shares": 510
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 102047.11,
+    "shares": 510
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 102047.11,
+    "shares": 510
+   }
+  ]
+ },
+ {
+  "date": "2031-04-21",
+  "cashInflow": 568326.59,
+  "items": []
+ },
+ {
+  "date": "2031-05-21",
+  "cashInflow": 569728.24,
+  "items": []
+ },
+ {
+  "date": "2031-06-21",
+  "cashInflow": 571133.34,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 102804.0,
+    "shares": 514
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 102804.0,
+    "shares": 514
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 102804.0,
+    "shares": 514
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 102804.0,
+    "shares": 514
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 102804.0,
+    "shares": 514
+   }
+  ]
+ },
+ {
+  "date": "2031-07-21",
+  "cashInflow": 572541.91,
+  "items": []
+ },
+ {
+  "date": "2031-08-21",
+  "cashInflow": 573953.96,
+  "items": []
+ },
+ {
+  "date": "2031-09-21",
+  "cashInflow": 575369.48,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 103566.51,
+    "shares": 518
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 103566.51,
+    "shares": 518
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 103566.51,
+    "shares": 518
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 103566.51,
+    "shares": 518
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 103566.51,
+    "shares": 518
+   }
+  ]
+ },
+ {
+  "date": "2031-10-21",
+  "cashInflow": 576788.5,
+  "items": []
+ },
+ {
+  "date": "2031-11-21",
+  "cashInflow": 578211.01,
+  "items": []
+ },
+ {
+  "date": "2031-12-21",
+  "cashInflow": 579637.04,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 104334.67,
+    "shares": 522
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 104334.67,
+    "shares": 522
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 104334.67,
+    "shares": 522
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 104334.67,
+    "shares": 522
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 104334.67,
+    "shares": 522
+   }
+  ]
+ },
+ {
+  "date": "2032-01-21",
+  "cashInflow": 581066.58,
+  "items": []
+ },
+ {
+  "date": "2032-02-21",
+  "cashInflow": 582499.65,
+  "items": []
+ },
+ {
+  "date": "2032-03-21",
+  "cashInflow": 583936.25,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 105108.52,
+    "shares": 526
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 105108.52,
+    "shares": 526
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 105108.52,
+    "shares": 526
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 105108.52,
+    "shares": 526
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 105108.52,
+    "shares": 526
+   }
+  ]
+ },
+ {
+  "date": "2032-04-21",
+  "cashInflow": 585376.39,
+  "items": []
+ },
+ {
+  "date": "2032-05-21",
+  "cashInflow": 586820.09,
+  "items": []
+ },
+ {
+  "date": "2032-06-21",
+  "cashInflow": 588267.34,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 105888.12,
+    "shares": 529
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 105888.12,
+    "shares": 529
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 105888.12,
+    "shares": 529
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 105888.12,
+    "shares": 529
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 105888.12,
+    "shares": 529
+   }
+  ]
+ },
+ {
+  "date": "2032-07-21",
+  "cashInflow": 589718.17,
+  "items": []
+ },
+ {
+  "date": "2032-08-21",
+  "cashInflow": 591172.57,
+  "items": []
+ },
+ {
+  "date": "2032-09-21",
+  "cashInflow": 592630.56,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 106673.5,
+    "shares": 533
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 106673.5,
+    "shares": 533
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 106673.5,
+    "shares": 533
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 106673.5,
+    "shares": 533
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 106673.5,
+    "shares": 533
+   }
+  ]
+ },
+ {
+  "date": "2032-10-21",
+  "cashInflow": 594092.15,
+  "items": []
+ },
+ {
+  "date": "2032-11-21",
+  "cashInflow": 595557.34,
+  "items": []
+ },
+ {
+  "date": "2032-12-21",
+  "cashInflow": 597026.15,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 107464.71,
+    "shares": 537
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 107464.71,
+    "shares": 537
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 107464.71,
+    "shares": 537
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 107464.71,
+    "shares": 537
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 107464.71,
+    "shares": 537
+   }
+  ]
+ },
+ {
+  "date": "2033-01-21",
+  "cashInflow": 598498.58,
+  "items": []
+ },
+ {
+  "date": "2033-02-21",
+  "cashInflow": 599974.63,
+  "items": []
+ },
+ {
+  "date": "2033-03-21",
+  "cashInflow": 601454.33,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 108261.78,
+    "shares": 541
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 108261.78,
+    "shares": 541
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 108261.78,
+    "shares": 541
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 108261.78,
+    "shares": 541
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 108261.78,
+    "shares": 541
+   }
+  ]
+ },
+ {
+  "date": "2033-04-21",
+  "cashInflow": 602937.68,
+  "items": []
+ },
+ {
+  "date": "2033-05-21",
+  "cashInflow": 604424.69,
+  "items": []
+ },
+ {
+  "date": "2033-06-21",
+  "cashInflow": 605915.36,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 109064.77,
+    "shares": 545
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 109064.77,
+    "shares": 545
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 109064.77,
+    "shares": 545
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 109064.77,
+    "shares": 545
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 109064.77,
+    "shares": 545
+   }
+  ]
+ },
+ {
+  "date": "2033-07-21",
+  "cashInflow": 607409.71,
+  "items": []
+ },
+ {
+  "date": "2033-08-21",
+  "cashInflow": 608907.75,
+  "items": []
+ },
+ {
+  "date": "2033-09-21",
+  "cashInflow": 610409.48,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 109873.71,
+    "shares": 549
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 109873.71,
+    "shares": 549
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 109873.71,
+    "shares": 549
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 109873.71,
+    "shares": 549
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 109873.71,
+    "shares": 549
+   }
+  ]
+ },
+ {
+  "date": "2033-10-21",
+  "cashInflow": 611914.92,
+  "items": []
+ },
+ {
+  "date": "2033-11-21",
+  "cashInflow": 613424.06,
+  "items": []
+ },
+ {
+  "date": "2033-12-21",
+  "cashInflow": 614936.93,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 110688.65,
+    "shares": 553
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 110688.65,
+    "shares": 553
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 110688.65,
+    "shares": 553
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 110688.65,
+    "shares": 553
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 110688.65,
+    "shares": 553
+   }
+  ]
+ },
+ {
+  "date": "2034-01-21",
+  "cashInflow": 616453.53,
+  "items": []
+ },
+ {
+  "date": "2034-02-21",
+  "cashInflow": 617973.87,
+  "items": []
+ },
+ {
+  "date": "2034-03-21",
+  "cashInflow": 619497.96,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 111509.63,
+    "shares": 558
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 111509.63,
+    "shares": 558
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 111509.63,
+    "shares": 558
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 111509.63,
+    "shares": 558
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 111509.63,
+    "shares": 558
+   }
+  ]
+ },
+ {
+  "date": "2034-04-21",
+  "cashInflow": 621025.81,
+  "items": []
+ },
+ {
+  "date": "2034-05-21",
+  "cashInflow": 622557.43,
+  "items": []
+ },
+ {
+  "date": "2034-06-21",
+  "cashInflow": 624092.82,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 112336.71,
+    "shares": 562
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 112336.71,
+    "shares": 562
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 112336.71,
+    "shares": 562
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 112336.71,
+    "shares": 562
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 112336.71,
+    "shares": 562
+   }
+  ]
+ },
+ {
+  "date": "2034-07-21",
+  "cashInflow": 625632.01,
+  "items": []
+ },
+ {
+  "date": "2034-08-21",
+  "cashInflow": 627174.98,
+  "items": []
+ },
+ {
+  "date": "2034-09-21",
+  "cashInflow": 628721.77,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 113169.92,
+    "shares": 566
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 113169.92,
+    "shares": 566
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 113169.92,
+    "shares": 566
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 113169.92,
+    "shares": 566
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 113169.92,
+    "shares": 566
+   }
+  ]
+ },
+ {
+  "date": "2034-10-21",
+  "cashInflow": 630272.36,
+  "items": []
+ },
+ {
+  "date": "2034-11-21",
+  "cashInflow": 631826.79,
+  "items": []
+ },
+ {
+  "date": "2034-12-21",
+  "cashInflow": 633385.04,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 114009.31,
+    "shares": 570
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 114009.31,
+    "shares": 570
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 114009.31,
+    "shares": 570
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 114009.31,
+    "shares": 570
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 114009.31,
+    "shares": 570
+   }
+  ]
+ },
+ {
+  "date": "2035-01-21",
+  "cashInflow": 634947.14,
+  "items": []
+ },
+ {
+  "date": "2035-02-21",
+  "cashInflow": 636513.09,
+  "items": []
+ },
+ {
+  "date": "2035-03-21",
+  "cashInflow": 638082.9,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 114854.92,
+    "shares": 574
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 114854.92,
+    "shares": 574
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 114854.92,
+    "shares": 574
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 114854.92,
+    "shares": 574
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 114854.92,
+    "shares": 574
+   }
+  ]
+ },
+ {
+  "date": "2035-04-21",
+  "cashInflow": 639656.59,
+  "items": []
+ },
+ {
+  "date": "2035-05-21",
+  "cashInflow": 641234.15,
+  "items": []
+ },
+ {
+  "date": "2035-06-21",
+  "cashInflow": 642815.61,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 115706.81,
+    "shares": 579
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 115706.81,
+    "shares": 579
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 115706.81,
+    "shares": 579
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 115706.81,
+    "shares": 579
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 115706.81,
+    "shares": 579
+   }
+  ]
+ },
+ {
+  "date": "2035-07-21",
+  "cashInflow": 644400.97,
+  "items": []
+ },
+ {
+  "date": "2035-08-21",
+  "cashInflow": 645990.23,
+  "items": []
+ },
+ {
+  "date": "2035-09-21",
+  "cashInflow": 647583.42,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 116565.02,
+    "shares": 583
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 116565.02,
+    "shares": 583
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 116565.02,
+    "shares": 583
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 116565.02,
+    "shares": 583
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 116565.02,
+    "shares": 583
+   }
+  ]
+ },
+ {
+  "date": "2035-10-21",
+  "cashInflow": 649180.53,
+  "items": []
+ },
+ {
+  "date": "2035-11-21",
+  "cashInflow": 650781.59,
+  "items": []
+ },
+ {
+  "date": "2035-12-21",
+  "cashInflow": 652386.59,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 117429.59,
+    "shares": 587
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 117429.59,
+    "shares": 587
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 117429.59,
+    "shares": 587
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 117429.59,
+    "shares": 587
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 117429.59,
+    "shares": 587
+   }
+  ]
+ },
+ {
+  "date": "2036-01-21",
+  "cashInflow": 653995.55,
+  "items": []
+ },
+ {
+  "date": "2036-02-21",
+  "cashInflow": 655608.48,
+  "items": []
+ },
+ {
+  "date": "2036-03-21",
+  "cashInflow": 657225.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 118300.57,
+    "shares": 592
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 118300.57,
+    "shares": 592
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 118300.57,
+    "shares": 592
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 118300.57,
+    "shares": 592
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 118300.57,
+    "shares": 592
+   }
+  ]
+ },
+ {
+  "date": "2036-04-21",
+  "cashInflow": 658846.29,
+  "items": []
+ },
+ {
+  "date": "2036-05-21",
+  "cashInflow": 660471.18,
+  "items": []
+ },
+ {
+  "date": "2036-06-21",
+  "cashInflow": 662100.08,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 119178.01,
+    "shares": 596
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 119178.01,
+    "shares": 596
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 119178.01,
+    "shares": 596
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 119178.01,
+    "shares": 596
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 119178.01,
+    "shares": 596
+   }
+  ]
+ },
+ {
+  "date": "2036-07-21",
+  "cashInflow": 663733.0,
+  "items": []
+ },
+ {
+  "date": "2036-08-21",
+  "cashInflow": 665369.94,
+  "items": []
+ },
+ {
+  "date": "2036-09-21",
+  "cashInflow": 667010.92,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 120061.97,
+    "shares": 600
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 120061.97,
+    "shares": 600
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 120061.97,
+    "shares": 600
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 120061.97,
+    "shares": 600
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 120061.97,
+    "shares": 600
+   }
+  ]
+ },
+ {
+  "date": "2036-10-21",
+  "cashInflow": 668655.95,
+  "items": []
+ },
+ {
+  "date": "2036-11-21",
+  "cashInflow": 670305.04,
+  "items": []
+ },
+ {
+  "date": "2036-12-21",
+  "cashInflow": 671958.19,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 120952.47,
+    "shares": 605
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 120952.47,
+    "shares": 605
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 120952.47,
+    "shares": 605
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 120952.47,
+    "shares": 605
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 120952.47,
+    "shares": 605
+   }
+  ]
+ },
+ {
+  "date": "2037-01-21",
+  "cashInflow": 673615.42,
+  "items": []
+ },
+ {
+  "date": "2037-02-21",
+  "cashInflow": 675276.74,
+  "items": []
+ },
+ {
+  "date": "2037-03-21",
+  "cashInflow": 676942.15,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 121849.59,
+    "shares": 609
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 121849.59,
+    "shares": 609
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 121849.59,
+    "shares": 609
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 121849.59,
+    "shares": 609
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 121849.59,
+    "shares": 609
+   }
+  ]
+ },
+ {
+  "date": "2037-04-21",
+  "cashInflow": 678611.67,
+  "items": []
+ },
+ {
+  "date": "2037-05-21",
+  "cashInflow": 680285.31,
+  "items": []
+ },
+ {
+  "date": "2037-06-21",
+  "cashInflow": 681963.08,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 122753.35,
+    "shares": 614
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 122753.35,
+    "shares": 614
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 122753.35,
+    "shares": 614
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 122753.35,
+    "shares": 614
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 122753.35,
+    "shares": 614
+   }
+  ]
+ },
+ {
+  "date": "2037-07-21",
+  "cashInflow": 683644.99,
+  "items": []
+ },
+ {
+  "date": "2037-08-21",
+  "cashInflow": 685331.04,
+  "items": []
+ },
+ {
+  "date": "2037-09-21",
+  "cashInflow": 687021.25,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 123663.82,
+    "shares": 618
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 123663.82,
+    "shares": 618
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 123663.82,
+    "shares": 618
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 123663.82,
+    "shares": 618
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 123663.82,
+    "shares": 618
+   }
+  ]
+ },
+ {
+  "date": "2037-10-21",
+  "cashInflow": 688715.63,
+  "items": []
+ },
+ {
+  "date": "2037-11-21",
+  "cashInflow": 690414.19,
+  "items": []
+ },
+ {
+  "date": "2037-12-21",
+  "cashInflow": 692116.94,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 124581.05,
+    "shares": 623
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 124581.05,
+    "shares": 623
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 124581.05,
+    "shares": 623
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 124581.05,
+    "shares": 623
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 124581.05,
+    "shares": 623
+   }
+  ]
+ },
+ {
+  "date": "2038-01-21",
+  "cashInflow": 693823.88,
+  "items": []
+ },
+ {
+  "date": "2038-02-21",
+  "cashInflow": 695535.04,
+  "items": []
+ },
+ {
+  "date": "2038-03-21",
+  "cashInflow": 697250.42,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 125505.07,
+    "shares": 628
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 125505.07,
+    "shares": 628
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 125505.07,
+    "shares": 628
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 125505.07,
+    "shares": 628
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 125505.07,
+    "shares": 628
+   }
+  ]
+ },
+ {
+  "date": "2038-04-21",
+  "cashInflow": 698970.02,
+  "items": []
+ },
+ {
+  "date": "2038-05-21",
+  "cashInflow": 700693.87,
+  "items": []
+ },
+ {
+  "date": "2038-06-21",
+  "cashInflow": 702421.97,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 126435.96,
+    "shares": 632
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 126435.96,
+    "shares": 632
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 126435.96,
+    "shares": 632
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 126435.96,
+    "shares": 632
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 126435.96,
+    "shares": 632
+   }
+  ]
+ },
+ {
+  "date": "2038-07-21",
+  "cashInflow": 704154.33,
+  "items": []
+ },
+ {
+  "date": "2038-08-21",
+  "cashInflow": 705890.97,
+  "items": []
+ },
+ {
+  "date": "2038-09-21",
+  "cashInflow": 707631.89,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 127373.74,
+    "shares": 637
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 127373.74,
+    "shares": 637
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 127373.74,
+    "shares": 637
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 127373.74,
+    "shares": 637
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 127373.74,
+    "shares": 637
+   }
+  ]
+ },
+ {
+  "date": "2038-10-21",
+  "cashInflow": 709377.1,
+  "items": []
+ },
+ {
+  "date": "2038-11-21",
+  "cashInflow": 711126.61,
+  "items": []
+ },
+ {
+  "date": "2038-12-21",
+  "cashInflow": 712880.44,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 128318.48,
+    "shares": 642
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 128318.48,
+    "shares": 642
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 128318.48,
+    "shares": 642
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 128318.48,
+    "shares": 642
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 128318.48,
+    "shares": 642
+   }
+  ]
+ },
+ {
+  "date": "2039-01-21",
+  "cashInflow": 714638.6,
+  "items": []
+ },
+ {
+  "date": "2039-02-21",
+  "cashInflow": 716401.09,
+  "items": []
+ },
+ {
+  "date": "2039-03-21",
+  "cashInflow": 718167.93,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 129270.23,
+    "shares": 646
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 129270.23,
+    "shares": 646
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 129270.23,
+    "shares": 646
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 129270.23,
+    "shares": 646
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 129270.23,
+    "shares": 646
+   }
+  ]
+ },
+ {
+  "date": "2039-04-21",
+  "cashInflow": 719939.12,
+  "items": []
+ },
+ {
+  "date": "2039-05-21",
+  "cashInflow": 721714.69,
+  "items": []
+ },
+ {
+  "date": "2039-06-21",
+  "cashInflow": 723494.63,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 130229.03,
+    "shares": 651
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 130229.03,
+    "shares": 651
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 130229.03,
+    "shares": 651
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 130229.03,
+    "shares": 651
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 130229.03,
+    "shares": 651
+   }
+  ]
+ },
+ {
+  "date": "2039-07-21",
+  "cashInflow": 725278.96,
+  "items": []
+ },
+ {
+  "date": "2039-08-21",
+  "cashInflow": 727067.7,
+  "items": []
+ },
+ {
+  "date": "2039-09-21",
+  "cashInflow": 728860.84,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 131194.95,
+    "shares": 656
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 131194.95,
+    "shares": 656
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 131194.95,
+    "shares": 656
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 131194.95,
+    "shares": 656
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 131194.95,
+    "shares": 656
+   }
+  ]
+ },
+ {
+  "date": "2039-10-21",
+  "cashInflow": 730658.41,
+  "items": []
+ },
+ {
+  "date": "2039-11-21",
+  "cashInflow": 732460.41,
+  "items": []
+ },
+ {
+  "date": "2039-12-21",
+  "cashInflow": 734266.86,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 132168.03,
+    "shares": 661
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 132168.03,
+    "shares": 661
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 132168.03,
+    "shares": 661
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 132168.03,
+    "shares": 661
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 132168.03,
+    "shares": 661
+   }
+  ]
+ },
+ {
+  "date": "2040-01-21",
+  "cashInflow": 736077.76,
+  "items": []
+ },
+ {
+  "date": "2040-02-21",
+  "cashInflow": 737893.12,
+  "items": []
+ },
+ {
+  "date": "2040-03-21",
+  "cashInflow": 739712.97,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 133148.33,
+    "shares": 666
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 133148.33,
+    "shares": 666
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 133148.33,
+    "shares": 666
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 133148.33,
+    "shares": 666
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 133148.33,
+    "shares": 666
+   }
+  ]
+ },
+ {
+  "date": "2040-04-21",
+  "cashInflow": 741537.3,
+  "items": []
+ },
+ {
+  "date": "2040-05-21",
+  "cashInflow": 743366.13,
+  "items": []
+ },
+ {
+  "date": "2040-06-21",
+  "cashInflow": 745199.47,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 134135.9,
+    "shares": 671
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 134135.9,
+    "shares": 671
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 134135.9,
+    "shares": 671
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 134135.9,
+    "shares": 671
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 134135.9,
+    "shares": 671
+   }
+  ]
+ },
+ {
+  "date": "2040-07-21",
+  "cashInflow": 747037.33,
+  "items": []
+ },
+ {
+  "date": "2040-08-21",
+  "cashInflow": 748879.73,
+  "items": []
+ },
+ {
+  "date": "2040-09-21",
+  "cashInflow": 750726.67,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 135130.8,
+    "shares": 676
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 135130.8,
+    "shares": 676
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 135130.8,
+    "shares": 676
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 135130.8,
+    "shares": 676
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 135130.8,
+    "shares": 676
+   }
+  ]
+ },
+ {
+  "date": "2040-10-21",
+  "cashInflow": 752578.16,
+  "items": []
+ },
+ {
+  "date": "2040-11-21",
+  "cashInflow": 754434.22,
+  "items": []
+ },
+ {
+  "date": "2040-12-21",
+  "cashInflow": 756294.86,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 136133.08,
+    "shares": 681
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 136133.08,
+    "shares": 681
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 136133.08,
+    "shares": 681
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 136133.08,
+    "shares": 681
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 136133.08,
+    "shares": 681
+   }
+  ]
+ },
+ {
+  "date": "2041-01-21",
+  "cashInflow": 758160.09,
+  "items": []
+ },
+ {
+  "date": "2041-02-21",
+  "cashInflow": 760029.92,
+  "items": []
+ },
+ {
+  "date": "2041-03-21",
+  "cashInflow": 761904.36,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 137142.78,
+    "shares": 686
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 137142.78,
+    "shares": 686
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 137142.78,
+    "shares": 686
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 137142.78,
+    "shares": 686
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 137142.78,
+    "shares": 686
+   }
+  ]
+ },
+ {
+  "date": "2041-04-21",
+  "cashInflow": 763783.42,
+  "items": []
+ },
+ {
+  "date": "2041-05-21",
+  "cashInflow": 765667.11,
+  "items": []
+ },
+ {
+  "date": "2041-06-21",
+  "cashInflow": 767555.46,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 138159.98,
+    "shares": 691
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 138159.98,
+    "shares": 691
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 138159.98,
+    "shares": 691
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 138159.98,
+    "shares": 691
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 138159.98,
+    "shares": 691
+   }
+  ]
+ },
+ {
+  "date": "2041-07-21",
+  "cashInflow": 769448.45,
+  "items": []
+ },
+ {
+  "date": "2041-08-21",
+  "cashInflow": 771346.12,
+  "items": []
+ },
+ {
+  "date": "2041-09-21",
+  "cashInflow": 773248.47,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 139184.72,
+    "shares": 696
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 139184.72,
+    "shares": 696
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 139184.72,
+    "shares": 696
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 139184.72,
+    "shares": 696
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 139184.72,
+    "shares": 696
+   }
+  ]
+ },
+ {
+  "date": "2041-10-21",
+  "cashInflow": 775155.51,
+  "items": []
+ },
+ {
+  "date": "2041-11-21",
+  "cashInflow": 777067.25,
+  "items": []
+ },
+ {
+  "date": "2041-12-21",
+  "cashInflow": 778983.71,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 140217.07,
+    "shares": 701
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 140217.07,
+    "shares": 701
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 140217.07,
+    "shares": 701
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 140217.07,
+    "shares": 701
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 140217.07,
+    "shares": 701
+   }
+  ]
+ },
+ {
+  "date": "2042-01-21",
+  "cashInflow": 780904.89,
+  "items": []
+ },
+ {
+  "date": "2042-02-21",
+  "cashInflow": 782830.81,
+  "items": []
+ },
+ {
+  "date": "2042-03-21",
+  "cashInflow": 784761.49,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 141257.07,
+    "shares": 706
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 141257.07,
+    "shares": 706
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 141257.07,
+    "shares": 706
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 141257.07,
+    "shares": 706
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 141257.07,
+    "shares": 706
+   }
+  ]
+ },
+ {
+  "date": "2042-04-21",
+  "cashInflow": 786696.92,
+  "items": []
+ },
+ {
+  "date": "2042-05-21",
+  "cashInflow": 788637.13,
+  "items": []
+ },
+ {
+  "date": "2042-06-21",
+  "cashInflow": 790582.12,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 142304.78,
+    "shares": 712
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 142304.78,
+    "shares": 712
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 142304.78,
+    "shares": 712
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 142304.78,
+    "shares": 712
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 142304.78,
+    "shares": 712
+   }
+  ]
+ },
+ {
+  "date": "2042-07-21",
+  "cashInflow": 792531.91,
+  "items": []
+ },
+ {
+  "date": "2042-08-21",
+  "cashInflow": 794486.5,
+  "items": []
+ },
+ {
+  "date": "2042-09-21",
+  "cashInflow": 796445.92,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 143360.27,
+    "shares": 717
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 143360.27,
+    "shares": 717
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 143360.27,
+    "shares": 717
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 143360.27,
+    "shares": 717
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 143360.27,
+    "shares": 717
+   }
+  ]
+ },
+ {
+  "date": "2042-10-21",
+  "cashInflow": 798410.17,
+  "items": []
+ },
+ {
+  "date": "2042-11-21",
+  "cashInflow": 800379.27,
+  "items": []
+ },
+ {
+  "date": "2042-12-21",
+  "cashInflow": 802353.22,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 144423.58,
+    "shares": 722
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 144423.58,
+    "shares": 722
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 144423.58,
+    "shares": 722
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 144423.58,
+    "shares": 722
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 144423.58,
+    "shares": 722
+   }
+  ]
+ },
+ {
+  "date": "2043-01-21",
+  "cashInflow": 804332.04,
+  "items": []
+ },
+ {
+  "date": "2043-02-21",
+  "cashInflow": 806315.74,
+  "items": []
+ },
+ {
+  "date": "2043-03-21",
+  "cashInflow": 808304.33,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 145494.78,
+    "shares": 727
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 145494.78,
+    "shares": 727
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 145494.78,
+    "shares": 727
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 145494.78,
+    "shares": 727
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 145494.78,
+    "shares": 727
+   }
+  ]
+ },
+ {
+  "date": "2043-04-21",
+  "cashInflow": 810297.83,
+  "items": []
+ },
+ {
+  "date": "2043-05-21",
+  "cashInflow": 812296.24,
+  "items": []
+ },
+ {
+  "date": "2043-06-21",
+  "cashInflow": 814299.58,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 146573.92,
+    "shares": 733
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 146573.92,
+    "shares": 733
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 146573.92,
+    "shares": 733
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 146573.92,
+    "shares": 733
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 146573.92,
+    "shares": 733
+   }
+  ]
+ },
+ {
+  "date": "2043-07-21",
+  "cashInflow": 816307.86,
+  "items": []
+ },
+ {
+  "date": "2043-08-21",
+  "cashInflow": 818321.1,
+  "items": []
+ },
+ {
+  "date": "2043-09-21",
+  "cashInflow": 820339.3,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 147661.07,
+    "shares": 738
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 147661.07,
+    "shares": 738
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 147661.07,
+    "shares": 738
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 147661.07,
+    "shares": 738
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 147661.07,
+    "shares": 738
+   }
+  ]
+ },
+ {
+  "date": "2043-10-21",
+  "cashInflow": 822362.48,
+  "items": []
+ },
+ {
+  "date": "2043-11-21",
+  "cashInflow": 824390.65,
+  "items": []
+ },
+ {
+  "date": "2043-12-21",
+  "cashInflow": 826423.82,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 148756.29,
+    "shares": 744
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 148756.29,
+    "shares": 744
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 148756.29,
+    "shares": 744
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 148756.29,
+    "shares": 744
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 148756.29,
+    "shares": 744
+   }
+  ]
+ },
+ {
+  "date": "2044-01-21",
+  "cashInflow": 828462.0,
+  "items": []
+ },
+ {
+  "date": "2044-02-21",
+  "cashInflow": 830505.21,
+  "items": []
+ },
+ {
+  "date": "2044-03-21",
+  "cashInflow": 832553.46,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 149859.62,
+    "shares": 749
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 149859.62,
+    "shares": 749
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 149859.62,
+    "shares": 749
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 149859.62,
+    "shares": 749
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 149859.62,
+    "shares": 749
+   }
+  ]
+ },
+ {
+  "date": "2044-04-21",
+  "cashInflow": 834606.76,
+  "items": []
+ },
+ {
+  "date": "2044-05-21",
+  "cashInflow": 836665.13,
+  "items": []
+ },
+ {
+  "date": "2044-06-21",
+  "cashInflow": 838728.57,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 150971.14,
+    "shares": 755
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 150971.14,
+    "shares": 755
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 150971.14,
+    "shares": 755
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 150971.14,
+    "shares": 755
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 150971.14,
+    "shares": 755
+   }
+  ]
+ },
+ {
+  "date": "2044-07-21",
+  "cashInflow": 840797.1,
+  "items": []
+ },
+ {
+  "date": "2044-08-21",
+  "cashInflow": 842870.73,
+  "items": []
+ },
+ {
+  "date": "2044-09-21",
+  "cashInflow": 844949.48,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 152090.91,
+    "shares": 760
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 152090.91,
+    "shares": 760
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 152090.91,
+    "shares": 760
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 152090.91,
+    "shares": 760
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 152090.91,
+    "shares": 760
+   }
+  ]
+ },
+ {
+  "date": "2044-10-21",
+  "cashInflow": 847033.35,
+  "items": []
+ },
+ {
+  "date": "2044-11-21",
+  "cashInflow": 849122.37,
+  "items": []
+ },
+ {
+  "date": "2044-12-21",
+  "cashInflow": 851216.53,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 153218.98,
+    "shares": 766
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 153218.98,
+    "shares": 766
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 153218.98,
+    "shares": 766
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 153218.98,
+    "shares": 766
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 153218.98,
+    "shares": 766
+   }
+  ]
+ },
+ {
+  "date": "2045-01-21",
+  "cashInflow": 853315.86,
+  "items": []
+ },
+ {
+  "date": "2045-02-21",
+  "cashInflow": 855420.37,
+  "items": []
+ },
+ {
+  "date": "2045-03-21",
+  "cashInflow": 857530.06,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 154355.41,
+    "shares": 772
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 154355.41,
+    "shares": 772
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 154355.41,
+    "shares": 772
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 154355.41,
+    "shares": 772
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 154355.41,
+    "shares": 772
+   }
+  ]
+ },
+ {
+  "date": "2045-04-21",
+  "cashInflow": 859644.97,
+  "items": []
+ },
+ {
+  "date": "2045-05-21",
+  "cashInflow": 861765.08,
+  "items": []
+ },
+ {
+  "date": "2045-06-21",
+  "cashInflow": 863890.43,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 155500.28,
+    "shares": 778
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 155500.28,
+    "shares": 778
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 155500.28,
+    "shares": 778
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 155500.28,
+    "shares": 778
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 155500.28,
+    "shares": 778
+   }
+  ]
+ },
+ {
+  "date": "2045-07-21",
+  "cashInflow": 866021.01,
+  "items": []
+ },
+ {
+  "date": "2045-08-21",
+  "cashInflow": 868156.86,
+  "items": []
+ },
+ {
+  "date": "2045-09-21",
+  "cashInflow": 870297.96,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 156653.63,
+    "shares": 783
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 156653.63,
+    "shares": 783
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 156653.63,
+    "shares": 783
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 156653.63,
+    "shares": 783
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 156653.63,
+    "shares": 783
+   }
+  ]
+ },
+ {
+  "date": "2045-10-21",
+  "cashInflow": 872444.35,
+  "items": []
+ },
+ {
+  "date": "2045-11-21",
+  "cashInflow": 874596.04,
+  "items": []
+ },
+ {
+  "date": "2045-12-21",
+  "cashInflow": 876753.03,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 157815.54,
+    "shares": 789
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 157815.54,
+    "shares": 789
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 157815.54,
+    "shares": 789
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 157815.54,
+    "shares": 789
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 157815.54,
+    "shares": 789
+   }
+  ]
+ },
+ {
+  "date": "2046-01-21",
+  "cashInflow": 878915.34,
+  "items": []
+ },
+ {
+  "date": "2046-02-21",
+  "cashInflow": 881082.98,
+  "items": []
+ },
+ {
+  "date": "2046-03-21",
+  "cashInflow": 883255.97,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 158986.07,
+    "shares": 795
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 158986.07,
+    "shares": 795
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 158986.07,
+    "shares": 795
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 158986.07,
+    "shares": 795
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 158986.07,
+    "shares": 795
+   }
+  ]
+ },
+ {
+  "date": "2046-04-21",
+  "cashInflow": 885434.31,
+  "items": []
+ },
+ {
+  "date": "2046-05-21",
+  "cashInflow": 887618.03,
+  "items": []
+ },
+ {
+  "date": "2046-06-21",
+  "cashInflow": 889807.14,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 160165.29,
+    "shares": 801
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 160165.29,
+    "shares": 801
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 160165.29,
+    "shares": 801
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 160165.29,
+    "shares": 801
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 160165.29,
+    "shares": 801
+   }
+  ]
+ },
+ {
+  "date": "2046-07-21",
+  "cashInflow": 892001.64,
+  "items": []
+ },
+ {
+  "date": "2046-08-21",
+  "cashInflow": 894201.56,
+  "items": []
+ },
+ {
+  "date": "2046-09-21",
+  "cashInflow": 896406.9,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 161353.24,
+    "shares": 807
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 161353.24,
+    "shares": 807
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 161353.24,
+    "shares": 807
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 161353.24,
+    "shares": 807
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 161353.24,
+    "shares": 807
+   }
+  ]
+ },
+ {
+  "date": "2046-10-21",
+  "cashInflow": 898617.68,
+  "items": []
+ },
+ {
+  "date": "2046-11-21",
+  "cashInflow": 900833.92,
+  "items": []
+ },
+ {
+  "date": "2046-12-21",
+  "cashInflow": 903055.62,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 162550.01,
+    "shares": 813
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 162550.01,
+    "shares": 813
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 162550.01,
+    "shares": 813
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 162550.01,
+    "shares": 813
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 162550.01,
+    "shares": 813
+   }
+  ]
+ },
+ {
+  "date": "2047-01-21",
+  "cashInflow": 905282.8,
+  "items": []
+ },
+ {
+  "date": "2047-02-21",
+  "cashInflow": 907515.47,
+  "items": []
+ },
+ {
+  "date": "2047-03-21",
+  "cashInflow": 909753.65,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 163755.66,
+    "shares": 819
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 163755.66,
+    "shares": 819
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 163755.66,
+    "shares": 819
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 163755.66,
+    "shares": 819
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 163755.66,
+    "shares": 819
+   }
+  ]
+ },
+ {
+  "date": "2047-04-21",
+  "cashInflow": 911997.34,
+  "items": []
+ },
+ {
+  "date": "2047-05-21",
+  "cashInflow": 914246.58,
+  "items": []
+ },
+ {
+  "date": "2047-06-21",
+  "cashInflow": 916501.35,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 164970.24,
+    "shares": 825
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 164970.24,
+    "shares": 825
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 164970.24,
+    "shares": 825
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 164970.24,
+    "shares": 825
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 164970.24,
+    "shares": 825
+   }
+  ]
+ },
+ {
+  "date": "2047-07-21",
+  "cashInflow": 918761.69,
+  "items": []
+ },
+ {
+  "date": "2047-08-21",
+  "cashInflow": 921027.61,
+  "items": []
+ },
+ {
+  "date": "2047-09-21",
+  "cashInflow": 923299.11,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 166193.84,
+    "shares": 831
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 166193.84,
+    "shares": 831
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 166193.84,
+    "shares": 831
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 166193.84,
+    "shares": 831
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 166193.84,
+    "shares": 831
+   }
+  ]
+ },
+ {
+  "date": "2047-10-21",
+  "cashInflow": 925576.21,
+  "items": []
+ },
+ {
+  "date": "2047-11-21",
+  "cashInflow": 927858.94,
+  "items": []
+ },
+ {
+  "date": "2047-12-21",
+  "cashInflow": 930147.29,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 167426.51,
+    "shares": 837
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 167426.51,
+    "shares": 837
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 167426.51,
+    "shares": 837
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 167426.51,
+    "shares": 837
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 167426.51,
+    "shares": 837
+   }
+  ]
+ },
+ {
+  "date": "2048-01-21",
+  "cashInflow": 932441.28,
+  "items": []
+ },
+ {
+  "date": "2048-02-21",
+  "cashInflow": 934740.93,
+  "items": []
+ },
+ {
+  "date": "2048-03-21",
+  "cashInflow": 937046.26,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 168668.33,
+    "shares": 843
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 168668.33,
+    "shares": 843
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 168668.33,
+    "shares": 843
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 168668.33,
+    "shares": 843
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 168668.33,
+    "shares": 843
+   }
+  ]
+ },
+ {
+  "date": "2048-04-21",
+  "cashInflow": 939357.26,
+  "items": []
+ },
+ {
+  "date": "2048-05-21",
+  "cashInflow": 941673.97,
+  "items": []
+ },
+ {
+  "date": "2048-06-21",
+  "cashInflow": 943996.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 169919.35,
+    "shares": 850
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 169919.35,
+    "shares": 850
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 169919.35,
+    "shares": 850
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 169919.35,
+    "shares": 850
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 169919.35,
+    "shares": 850
+   }
+  ]
+ },
+ {
+  "date": "2048-07-21",
+  "cashInflow": 946324.54,
+  "items": []
+ },
+ {
+  "date": "2048-08-21",
+  "cashInflow": 948658.44,
+  "items": []
+ },
+ {
+  "date": "2048-09-21",
+  "cashInflow": 950998.08,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 171179.66,
+    "shares": 856
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 171179.66,
+    "shares": 856
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 171179.66,
+    "shares": 856
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 171179.66,
+    "shares": 856
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 171179.66,
+    "shares": 856
+   }
+  ]
+ },
+ {
+  "date": "2048-10-21",
+  "cashInflow": 953343.5,
+  "items": []
+ },
+ {
+  "date": "2048-11-21",
+  "cashInflow": 955694.7,
+  "items": []
+ },
+ {
+  "date": "2048-12-21",
+  "cashInflow": 958051.7,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 172449.31,
+    "shares": 862
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 172449.31,
+    "shares": 862
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 172449.31,
+    "shares": 862
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 172449.31,
+    "shares": 862
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 172449.31,
+    "shares": 862
+   }
+  ]
+ },
+ {
+  "date": "2049-01-21",
+  "cashInflow": 960414.52,
+  "items": []
+ },
+ {
+  "date": "2049-02-21",
+  "cashInflow": 962783.16,
+  "items": []
+ },
+ {
+  "date": "2049-03-21",
+  "cashInflow": 965157.64,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 173728.38,
+    "shares": 869
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 173728.38,
+    "shares": 869
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 173728.38,
+    "shares": 869
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 173728.38,
+    "shares": 869
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 173728.38,
+    "shares": 869
+   }
+  ]
+ },
+ {
+  "date": "2049-04-21",
+  "cashInflow": 967537.98,
+  "items": []
+ },
+ {
+  "date": "2049-05-21",
+  "cashInflow": 969924.19,
+  "items": []
+ },
+ {
+  "date": "2049-06-21",
+  "cashInflow": 972316.29,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 175016.93,
+    "shares": 875
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 175016.93,
+    "shares": 875
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 175016.93,
+    "shares": 875
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 175016.93,
+    "shares": 875
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 175016.93,
+    "shares": 875
+   }
+  ]
+ },
+ {
+  "date": "2049-07-21",
+  "cashInflow": 974714.28,
+  "items": []
+ },
+ {
+  "date": "2049-08-21",
+  "cashInflow": 977118.19,
+  "items": []
+ },
+ {
+  "date": "2049-09-21",
+  "cashInflow": 979528.03,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 176315.04,
+    "shares": 882
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 176315.04,
+    "shares": 882
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 176315.04,
+    "shares": 882
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 176315.04,
+    "shares": 882
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 176315.04,
+    "shares": 882
+   }
+  ]
+ },
+ {
+  "date": "2049-10-21",
+  "cashInflow": 981943.81,
+  "items": []
+ },
+ {
+  "date": "2049-11-21",
+  "cashInflow": 984365.54,
+  "items": []
+ },
+ {
+  "date": "2049-12-21",
+  "cashInflow": 986793.26,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 177622.79,
+    "shares": 888
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 177622.79,
+    "shares": 888
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 177622.79,
+    "shares": 888
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 177622.79,
+    "shares": 888
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 177622.79,
+    "shares": 888
+   }
+  ]
+ },
+ {
+  "date": "2050-01-21",
+  "cashInflow": 989226.95,
+  "items": []
+ },
+ {
+  "date": "2050-02-21",
+  "cashInflow": 991666.65,
+  "items": []
+ },
+ {
+  "date": "2050-03-21",
+  "cashInflow": 994112.37,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 178940.23,
+    "shares": 895
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 178940.23,
+    "shares": 895
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 178940.23,
+    "shares": 895
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 178940.23,
+    "shares": 895
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 178940.23,
+    "shares": 895
+   }
+  ]
+ },
+ {
+  "date": "2050-04-21",
+  "cashInflow": 996564.12,
+  "items": []
+ },
+ {
+  "date": "2050-05-21",
+  "cashInflow": 999021.92,
+  "items": []
+ },
+ {
+  "date": "2050-06-21",
+  "cashInflow": 1001485.77,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 180267.44,
+    "shares": 901
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 180267.44,
+    "shares": 901
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 180267.44,
+    "shares": 901
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 180267.44,
+    "shares": 901
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 180267.44,
+    "shares": 901
+   }
+  ]
+ },
+ {
+  "date": "2050-07-21",
+  "cashInflow": 1003955.71,
+  "items": []
+ },
+ {
+  "date": "2050-08-21",
+  "cashInflow": 1006431.73,
+  "items": []
+ },
+ {
+  "date": "2050-09-21",
+  "cashInflow": 1008913.87,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 181604.5,
+    "shares": 908
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 181604.5,
+    "shares": 908
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 181604.5,
+    "shares": 908
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 181604.5,
+    "shares": 908
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 181604.5,
+    "shares": 908
+   }
+  ]
+ },
+ {
+  "date": "2050-10-21",
+  "cashInflow": 1011402.12,
+  "items": []
+ },
+ {
+  "date": "2050-11-21",
+  "cashInflow": 1013896.51,
+  "items": []
+ },
+ {
+  "date": "2050-12-21",
+  "cashInflow": 1016397.05,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 182951.47,
+    "shares": 915
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 182951.47,
+    "shares": 915
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 182951.47,
+    "shares": 915
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 182951.47,
+    "shares": 915
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 182951.47,
+    "shares": 915
+   }
+  ]
+ },
+ {
+  "date": "2051-01-21",
+  "cashInflow": 1018903.76,
+  "items": []
+ },
+ {
+  "date": "2051-02-21",
+  "cashInflow": 1021416.65,
+  "items": []
+ },
+ {
+  "date": "2051-03-21",
+  "cashInflow": 1023935.74,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 184308.43,
+    "shares": 922
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 184308.43,
+    "shares": 922
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 184308.43,
+    "shares": 922
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 184308.43,
+    "shares": 922
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 184308.43,
+    "shares": 922
+   }
+  ]
+ },
+ {
+  "date": "2051-04-21",
+  "cashInflow": 1026461.04,
+  "items": []
+ },
+ {
+  "date": "2051-05-21",
+  "cashInflow": 1028992.57,
+  "items": []
+ },
+ {
+  "date": "2051-06-21",
+  "cashInflow": 1031530.35,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 185675.46,
+    "shares": 928
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 185675.46,
+    "shares": 928
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 185675.46,
+    "shares": 928
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 185675.46,
+    "shares": 928
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 185675.46,
+    "shares": 928
+   }
+  ]
+ },
+ {
+  "date": "2051-07-21",
+  "cashInflow": 1034074.38,
+  "items": []
+ },
+ {
+  "date": "2051-08-21",
+  "cashInflow": 1036624.69,
+  "items": []
+ },
+ {
+  "date": "2051-09-21",
+  "cashInflow": 1039181.28,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 187052.63,
+    "shares": 935
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 187052.63,
+    "shares": 935
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 187052.63,
+    "shares": 935
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 187052.63,
+    "shares": 935
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 187052.63,
+    "shares": 935
+   }
+  ]
+ },
+ {
+  "date": "2051-10-21",
+  "cashInflow": 1041744.18,
+  "items": []
+ },
+ {
+  "date": "2051-11-21",
+  "cashInflow": 1044313.41,
+  "items": []
+ },
+ {
+  "date": "2051-12-21",
+  "cashInflow": 1046888.96,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 188440.01,
+    "shares": 942
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 188440.01,
+    "shares": 942
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 188440.01,
+    "shares": 942
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 188440.01,
+    "shares": 942
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 188440.01,
+    "shares": 942
+   }
+  ]
+ },
+ {
+  "date": "2052-01-21",
+  "cashInflow": 1049470.88,
+  "items": []
+ },
+ {
+  "date": "2052-02-21",
+  "cashInflow": 1052059.15,
+  "items": []
+ },
+ {
+  "date": "2052-03-21",
+  "cashInflow": 1054653.82,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 189837.69,
+    "shares": 949
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 189837.69,
+    "shares": 949
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 189837.69,
+    "shares": 949
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 189837.69,
+    "shares": 949
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 189837.69,
+    "shares": 949
+   }
+  ]
+ },
+ {
+  "date": "2052-04-21",
+  "cashInflow": 1057254.88,
+  "items": []
+ },
+ {
+  "date": "2052-05-21",
+  "cashInflow": 1059862.35,
+  "items": []
+ },
+ {
+  "date": "2052-06-21",
+  "cashInflow": 1062476.26,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 191245.73,
+    "shares": 956
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 191245.73,
+    "shares": 956
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 191245.73,
+    "shares": 956
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 191245.73,
+    "shares": 956
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 191245.73,
+    "shares": 956
+   }
+  ]
+ },
+ {
+  "date": "2052-07-21",
+  "cashInflow": 1065096.61,
+  "items": []
+ },
+ {
+  "date": "2052-08-21",
+  "cashInflow": 1067723.43,
+  "items": []
+ },
+ {
+  "date": "2052-09-21",
+  "cashInflow": 1070356.72,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 192664.21,
+    "shares": 963
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 192664.21,
+    "shares": 963
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 192664.21,
+    "shares": 963
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 192664.21,
+    "shares": 963
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 192664.21,
+    "shares": 963
+   }
+  ]
+ },
+ {
+  "date": "2052-10-21",
+  "cashInflow": 1072996.51,
+  "items": []
+ },
+ {
+  "date": "2052-11-21",
+  "cashInflow": 1075642.81,
+  "items": []
+ },
+ {
+  "date": "2052-12-21",
+  "cashInflow": 1078295.63,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 194093.21,
+    "shares": 970
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 194093.21,
+    "shares": 970
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 194093.21,
+    "shares": 970
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 194093.21,
+    "shares": 970
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 194093.21,
+    "shares": 970
+   }
+  ]
+ },
+ {
+  "date": "2053-01-21",
+  "cashInflow": 1080955.0,
+  "items": []
+ },
+ {
+  "date": "2053-02-21",
+  "cashInflow": 1083620.93,
+  "items": []
+ },
+ {
+  "date": "2053-03-21",
+  "cashInflow": 1086293.43,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 195532.82,
+    "shares": 978
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 195532.82,
+    "shares": 978
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 195532.82,
+    "shares": 978
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 195532.82,
+    "shares": 978
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 195532.82,
+    "shares": 978
+   }
+  ]
+ },
+ {
+  "date": "2053-04-21",
+  "cashInflow": 1088972.52,
+  "items": []
+ },
+ {
+  "date": "2053-05-21",
+  "cashInflow": 1091658.22,
+  "items": []
+ },
+ {
+  "date": "2053-06-21",
+  "cashInflow": 1094350.55,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 196983.1,
+    "shares": 985
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 196983.1,
+    "shares": 985
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 196983.1,
+    "shares": 985
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 196983.1,
+    "shares": 985
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 196983.1,
+    "shares": 985
+   }
+  ]
+ },
+ {
+  "date": "2053-07-21",
+  "cashInflow": 1097049.51,
+  "items": []
+ },
+ {
+  "date": "2053-08-21",
+  "cashInflow": 1099755.13,
+  "items": []
+ },
+ {
+  "date": "2053-09-21",
+  "cashInflow": 1102467.42,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 198444.14,
+    "shares": 992
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 198444.14,
+    "shares": 992
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 198444.14,
+    "shares": 992
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 198444.14,
+    "shares": 992
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 198444.14,
+    "shares": 992
+   }
+  ]
+ },
+ {
+  "date": "2053-10-21",
+  "cashInflow": 1105186.4,
+  "items": []
+ },
+ {
+  "date": "2053-11-21",
+  "cashInflow": 1107912.09,
+  "items": []
+ },
+ {
+  "date": "2053-12-21",
+  "cashInflow": 1110644.5,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 199916.01,
+    "shares": 1000
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 199916.01,
+    "shares": 1000
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 199916.01,
+    "shares": 1000
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 199916.01,
+    "shares": 1000
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 199916.01,
+    "shares": 1000
+   }
+  ]
+ },
+ {
+  "date": "2054-01-21",
+  "cashInflow": 1113383.65,
+  "items": []
+ },
+ {
+  "date": "2054-02-21",
+  "cashInflow": 1116129.56,
+  "items": []
+ },
+ {
+  "date": "2054-03-21",
+  "cashInflow": 1118882.23,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 201398.8,
+    "shares": 1007
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 201398.8,
+    "shares": 1007
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 201398.8,
+    "shares": 1007
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 201398.8,
+    "shares": 1007
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 201398.8,
+    "shares": 1007
+   }
+  ]
+ },
+ {
+  "date": "2054-04-21",
+  "cashInflow": 1121641.7,
+  "items": []
+ },
+ {
+  "date": "2054-05-21",
+  "cashInflow": 1124407.97,
+  "items": []
+ },
+ {
+  "date": "2054-06-21",
+  "cashInflow": 1127181.06,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 202892.59,
+    "shares": 1014
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 202892.59,
+    "shares": 1014
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 202892.59,
+    "shares": 1014
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 202892.59,
+    "shares": 1014
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 202892.59,
+    "shares": 1014
+   }
+  ]
+ },
+ {
+  "date": "2054-07-21",
+  "cashInflow": 1129961.0,
+  "items": []
+ },
+ {
+  "date": "2054-08-21",
+  "cashInflow": 1132747.78,
+  "items": []
+ },
+ {
+  "date": "2054-09-21",
+  "cashInflow": 1135541.45,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 204397.46,
+    "shares": 1022
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 204397.46,
+    "shares": 1022
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 204397.46,
+    "shares": 1022
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 204397.46,
+    "shares": 1022
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 204397.46,
+    "shares": 1022
+   }
+  ]
+ },
+ {
+  "date": "2054-10-21",
+  "cashInflow": 1138342.0,
+  "items": []
+ },
+ {
+  "date": "2054-11-21",
+  "cashInflow": 1141149.46,
+  "items": []
+ },
+ {
+  "date": "2054-12-21",
+  "cashInflow": 1143963.84,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 205913.49,
+    "shares": 1030
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 205913.49,
+    "shares": 1030
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 205913.49,
+    "shares": 1030
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 205913.49,
+    "shares": 1030
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 205913.49,
+    "shares": 1030
+   }
+  ]
+ },
+ {
+  "date": "2055-01-21",
+  "cashInflow": 1146785.16,
+  "items": []
+ },
+ {
+  "date": "2055-02-21",
+  "cashInflow": 1149613.44,
+  "items": []
+ },
+ {
+  "date": "2055-03-21",
+  "cashInflow": 1152448.7,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 207440.77,
+    "shares": 1037
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 207440.77,
+    "shares": 1037
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 207440.77,
+    "shares": 1037
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 207440.77,
+    "shares": 1037
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 207440.77,
+    "shares": 1037
+   }
+  ]
+ },
+ {
+  "date": "2055-04-21",
+  "cashInflow": 1155290.95,
+  "items": []
+ },
+ {
+  "date": "2055-05-21",
+  "cashInflow": 1158140.21,
+  "items": []
+ },
+ {
+  "date": "2055-06-21",
+  "cashInflow": 1160996.49,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 208979.37,
+    "shares": 1045
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 208979.37,
+    "shares": 1045
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 208979.37,
+    "shares": 1045
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 208979.37,
+    "shares": 1045
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 208979.37,
+    "shares": 1045
+   }
+  ]
+ },
+ {
+  "date": "2055-07-21",
+  "cashInflow": 1163859.83,
+  "items": []
+ },
+ {
+  "date": "2055-08-21",
+  "cashInflow": 1166730.22,
+  "items": []
+ },
+ {
+  "date": "2055-09-21",
+  "cashInflow": 1169607.69,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 210529.38,
+    "shares": 1053
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 210529.38,
+    "shares": 1053
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 210529.38,
+    "shares": 1053
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 210529.38,
+    "shares": 1053
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 210529.38,
+    "shares": 1053
+   }
+  ]
+ },
+ {
+  "date": "2055-10-21",
+  "cashInflow": 1172492.26,
+  "items": []
+ },
+ {
+  "date": "2055-11-21",
+  "cashInflow": 1175383.94,
+  "items": []
+ },
+ {
+  "date": "2055-12-21",
+  "cashInflow": 1178282.75,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 212090.9,
+    "shares": 1060
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 212090.9,
+    "shares": 1060
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 212090.9,
+    "shares": 1060
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 212090.9,
+    "shares": 1060
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 212090.9,
+    "shares": 1060
+   }
+  ]
+ },
+ {
+  "date": "2056-01-21",
+  "cashInflow": 1181188.72,
+  "items": []
+ },
+ {
+  "date": "2056-02-21",
+  "cashInflow": 1184101.85,
+  "items": []
+ },
+ {
+  "date": "2056-03-21",
+  "cashInflow": 1187022.16,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 213663.99,
+    "shares": 1068
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 213663.99,
+    "shares": 1068
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 213663.99,
+    "shares": 1068
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 213663.99,
+    "shares": 1068
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 213663.99,
+    "shares": 1068
+   }
+  ]
+ },
+ {
+  "date": "2056-04-21",
+  "cashInflow": 1189949.68,
+  "items": []
+ },
+ {
+  "date": "2056-05-21",
+  "cashInflow": 1192884.41,
+  "items": []
+ },
+ {
+  "date": "2056-06-21",
+  "cashInflow": 1195826.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 215248.75,
+    "shares": 1076
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 215248.75,
+    "shares": 1076
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 215248.75,
+    "shares": 1076
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 215248.75,
+    "shares": 1076
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 215248.75,
+    "shares": 1076
+   }
+  ]
+ },
+ {
+  "date": "2056-07-21",
+  "cashInflow": 1198775.62,
+  "items": []
+ },
+ {
+  "date": "2056-08-21",
+  "cashInflow": 1201732.12,
+  "items": []
+ },
+ {
+  "date": "2056-09-21",
+  "cashInflow": 1204695.92,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 216845.27,
+    "shares": 1084
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 216845.27,
+    "shares": 1084
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 216845.27,
+    "shares": 1084
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 216845.27,
+    "shares": 1084
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 216845.27,
+    "shares": 1084
+   }
+  ]
+ },
+ {
+  "date": "2056-10-21",
+  "cashInflow": 1207667.02,
+  "items": []
+ },
+ {
+  "date": "2056-11-21",
+  "cashInflow": 1210645.46,
+  "items": []
+ },
+ {
+  "date": "2056-12-21",
+  "cashInflow": 1213631.24,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 218453.62,
+    "shares": 1092
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 218453.62,
+    "shares": 1092
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 218453.62,
+    "shares": 1092
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 218453.62,
+    "shares": 1092
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 218453.62,
+    "shares": 1092
+   }
+  ]
+ },
+ {
+  "date": "2057-01-21",
+  "cashInflow": 1216624.38,
+  "items": []
+ },
+ {
+  "date": "2057-02-21",
+  "cashInflow": 1219624.9,
+  "items": []
+ },
+ {
+  "date": "2057-03-21",
+  "cashInflow": 1222632.83,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 220073.91,
+    "shares": 1100
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 220073.91,
+    "shares": 1100
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 220073.91,
+    "shares": 1100
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 220073.91,
+    "shares": 1100
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 220073.91,
+    "shares": 1100
+   }
+  ]
+ },
+ {
+  "date": "2057-04-21",
+  "cashInflow": 1225648.17,
+  "items": []
+ },
+ {
+  "date": "2057-05-21",
+  "cashInflow": 1228670.95,
+  "items": []
+ },
+ {
+  "date": "2057-06-21",
+  "cashInflow": 1231701.18,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 221706.21,
+    "shares": 1109
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 221706.21,
+    "shares": 1109
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 221706.21,
+    "shares": 1109
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 221706.21,
+    "shares": 1109
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 221706.21,
+    "shares": 1109
+   }
+  ]
+ },
+ {
+  "date": "2057-07-21",
+  "cashInflow": 1234738.89,
+  "items": []
+ },
+ {
+  "date": "2057-08-21",
+  "cashInflow": 1237784.09,
+  "items": []
+ },
+ {
+  "date": "2057-09-21",
+  "cashInflow": 1240836.8,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 223350.62,
+    "shares": 1117
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 223350.62,
+    "shares": 1117
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 223350.62,
+    "shares": 1117
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 223350.62,
+    "shares": 1117
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 223350.62,
+    "shares": 1117
+   }
+  ]
+ },
+ {
+  "date": "2057-10-21",
+  "cashInflow": 1243897.04,
+  "items": []
+ },
+ {
+  "date": "2057-11-21",
+  "cashInflow": 1246964.82,
+  "items": []
+ },
+ {
+  "date": "2057-12-21",
+  "cashInflow": 1250040.17,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 225007.23,
+    "shares": 1125
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 225007.23,
+    "shares": 1125
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 225007.23,
+    "shares": 1125
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 225007.23,
+    "shares": 1125
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 225007.23,
+    "shares": 1125
+   }
+  ]
+ },
+ {
+  "date": "2058-01-21",
+  "cashInflow": 1253123.11,
+  "items": []
+ },
+ {
+  "date": "2058-02-21",
+  "cashInflow": 1256213.65,
+  "items": []
+ },
+ {
+  "date": "2058-03-21",
+  "cashInflow": 1259311.81,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 226676.13,
+    "shares": 1133
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 226676.13,
+    "shares": 1133
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 226676.13,
+    "shares": 1133
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 226676.13,
+    "shares": 1133
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 226676.13,
+    "shares": 1133
+   }
+  ]
+ },
+ {
+  "date": "2058-04-21",
+  "cashInflow": 1262417.61,
+  "items": []
+ },
+ {
+  "date": "2058-05-21",
+  "cashInflow": 1265531.08,
+  "items": []
+ },
+ {
+  "date": "2058-06-21",
+  "cashInflow": 1268652.22,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 228357.4,
+    "shares": 1142
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 228357.4,
+    "shares": 1142
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 228357.4,
+    "shares": 1142
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 228357.4,
+    "shares": 1142
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 228357.4,
+    "shares": 1142
+   }
+  ]
+ },
+ {
+  "date": "2058-07-21",
+  "cashInflow": 1271781.06,
+  "items": []
+ },
+ {
+  "date": "2058-08-21",
+  "cashInflow": 1274917.61,
+  "items": []
+ },
+ {
+  "date": "2058-09-21",
+  "cashInflow": 1278061.9,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 230051.14,
+    "shares": 1150
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 230051.14,
+    "shares": 1150
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 230051.14,
+    "shares": 1150
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 230051.14,
+    "shares": 1150
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 230051.14,
+    "shares": 1150
+   }
+  ]
+ },
+ {
+  "date": "2058-10-21",
+  "cashInflow": 1281213.95,
+  "items": []
+ },
+ {
+  "date": "2058-11-21",
+  "cashInflow": 1284373.77,
+  "items": []
+ },
+ {
+  "date": "2058-12-21",
+  "cashInflow": 1287541.38,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 231757.45,
+    "shares": 1159
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 231757.45,
+    "shares": 1159
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 231757.45,
+    "shares": 1159
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 231757.45,
+    "shares": 1159
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 231757.45,
+    "shares": 1159
+   }
+  ]
+ },
+ {
+  "date": "2059-01-21",
+  "cashInflow": 1290716.8,
+  "items": []
+ },
+ {
+  "date": "2059-02-21",
+  "cashInflow": 1293900.06,
+  "items": []
+ },
+ {
+  "date": "2059-03-21",
+  "cashInflow": 1297091.16,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 233476.41,
+    "shares": 1167
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 233476.41,
+    "shares": 1167
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 233476.41,
+    "shares": 1167
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 233476.41,
+    "shares": 1167
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 233476.41,
+    "shares": 1167
+   }
+  ]
+ },
+ {
+  "date": "2059-04-21",
+  "cashInflow": 1300290.14,
+  "items": []
+ },
+ {
+  "date": "2059-05-21",
+  "cashInflow": 1303497.01,
+  "items": []
+ },
+ {
+  "date": "2059-06-21",
+  "cashInflow": 1306711.78,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 235208.12,
+    "shares": 1176
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 235208.12,
+    "shares": 1176
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 235208.12,
+    "shares": 1176
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 235208.12,
+    "shares": 1176
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 235208.12,
+    "shares": 1176
+   }
+  ]
+ },
+ {
+  "date": "2059-07-21",
+  "cashInflow": 1309934.49,
+  "items": []
+ },
+ {
+  "date": "2059-08-21",
+  "cashInflow": 1313165.14,
+  "items": []
+ },
+ {
+  "date": "2059-09-21",
+  "cashInflow": 1316403.76,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 236952.68,
+    "shares": 1185
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 236952.68,
+    "shares": 1185
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 236952.68,
+    "shares": 1185
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 236952.68,
+    "shares": 1185
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 236952.68,
+    "shares": 1185
+   }
+  ]
+ },
+ {
+  "date": "2059-10-21",
+  "cashInflow": 1319650.36,
+  "items": []
+ },
+ {
+  "date": "2059-11-21",
+  "cashInflow": 1322904.98,
+  "items": []
+ },
+ {
+  "date": "2059-12-21",
+  "cashInflow": 1326167.62,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 238710.17,
+    "shares": 1194
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 238710.17,
+    "shares": 1194
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 238710.17,
+    "shares": 1194
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 238710.17,
+    "shares": 1194
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 238710.17,
+    "shares": 1194
+   }
+  ]
+ },
+ {
+  "date": "2060-01-21",
+  "cashInflow": 1329438.31,
+  "items": []
+ },
+ {
+  "date": "2060-02-21",
+  "cashInflow": 1332717.06,
+  "items": []
+ },
+ {
+  "date": "2060-03-21",
+  "cashInflow": 1336003.9,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 240480.7,
+    "shares": 1202
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 240480.7,
+    "shares": 1202
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 240480.7,
+    "shares": 1202
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 240480.7,
+    "shares": 1202
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 240480.7,
+    "shares": 1202
+   }
+  ]
+ },
+ {
+  "date": "2060-04-21",
+  "cashInflow": 1339298.85,
+  "items": []
+ },
+ {
+  "date": "2060-05-21",
+  "cashInflow": 1342601.92,
+  "items": []
+ },
+ {
+  "date": "2060-06-21",
+  "cashInflow": 1345913.14,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 242264.36,
+    "shares": 1211
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 242264.36,
+    "shares": 1211
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 242264.36,
+    "shares": 1211
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 242264.36,
+    "shares": 1211
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 242264.36,
+    "shares": 1211
+   }
+  ]
+ },
+ {
+  "date": "2060-07-21",
+  "cashInflow": 1349232.52,
+  "items": []
+ },
+ {
+  "date": "2060-08-21",
+  "cashInflow": 1352560.09,
+  "items": []
+ },
+ {
+  "date": "2060-09-21",
+  "cashInflow": 1355895.87,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 244061.26,
+    "shares": 1220
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 244061.26,
+    "shares": 1220
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 244061.26,
+    "shares": 1220
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 244061.26,
+    "shares": 1220
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 244061.26,
+    "shares": 1220
+   }
+  ]
+ },
+ {
+  "date": "2060-10-21",
+  "cashInflow": 1359239.88,
+  "items": []
+ },
+ {
+  "date": "2060-11-21",
+  "cashInflow": 1362592.13,
+  "items": []
+ },
+ {
+  "date": "2060-12-21",
+  "cashInflow": 1365952.65,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 245871.48,
+    "shares": 1229
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 245871.48,
+    "shares": 1229
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 245871.48,
+    "shares": 1229
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 245871.48,
+    "shares": 1229
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 245871.48,
+    "shares": 1229
+   }
+  ]
+ },
+ {
+  "date": "2061-01-21",
+  "cashInflow": 1369321.46,
+  "items": []
+ },
+ {
+  "date": "2061-02-21",
+  "cashInflow": 1372698.57,
+  "items": []
+ },
+ {
+  "date": "2061-03-21",
+  "cashInflow": 1376084.02,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 247695.12,
+    "shares": 1238
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 247695.12,
+    "shares": 1238
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 247695.12,
+    "shares": 1238
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 247695.12,
+    "shares": 1238
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 247695.12,
+    "shares": 1238
+   }
+  ]
+ },
+ {
+  "date": "2061-04-21",
+  "cashInflow": 1379477.81,
+  "items": []
+ },
+ {
+  "date": "2061-05-21",
+  "cashInflow": 1382879.98,
+  "items": []
+ },
+ {
+  "date": "2061-06-21",
+  "cashInflow": 1386290.53,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 249532.3,
+    "shares": 1248
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 249532.3,
+    "shares": 1248
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 249532.3,
+    "shares": 1248
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 249532.3,
+    "shares": 1248
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 249532.3,
+    "shares": 1248
+   }
+  ]
+ },
+ {
+  "date": "2061-07-21",
+  "cashInflow": 1389709.5,
+  "items": []
+ },
+ {
+  "date": "2061-08-21",
+  "cashInflow": 1393136.9,
+  "items": []
+ },
+ {
+  "date": "2061-09-21",
+  "cashInflow": 1396572.75,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 251383.09,
+    "shares": 1257
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 251383.09,
+    "shares": 1257
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 251383.09,
+    "shares": 1257
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 251383.09,
+    "shares": 1257
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 251383.09,
+    "shares": 1257
+   }
+  ]
+ },
+ {
+  "date": "2061-10-21",
+  "cashInflow": 1400017.07,
+  "items": []
+ },
+ {
+  "date": "2061-11-21",
+  "cashInflow": 1403469.89,
+  "items": []
+ },
+ {
+  "date": "2061-12-21",
+  "cashInflow": 1406931.23,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 253247.62,
+    "shares": 1266
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 253247.62,
+    "shares": 1266
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 253247.62,
+    "shares": 1266
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 253247.62,
+    "shares": 1266
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 253247.62,
+    "shares": 1266
+   }
+  ]
+ },
+ {
+  "date": "2062-01-21",
+  "cashInflow": 1410401.1,
+  "items": []
+ },
+ {
+  "date": "2062-02-21",
+  "cashInflow": 1413879.53,
+  "items": []
+ },
+ {
+  "date": "2062-03-21",
+  "cashInflow": 1417366.54,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 255125.98,
+    "shares": 1276
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 255125.98,
+    "shares": 1276
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 255125.98,
+    "shares": 1276
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 255125.98,
+    "shares": 1276
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 255125.98,
+    "shares": 1276
+   }
+  ]
+ },
+ {
+  "date": "2062-04-21",
+  "cashInflow": 1420862.15,
+  "items": []
+ },
+ {
+  "date": "2062-05-21",
+  "cashInflow": 1424366.37,
+  "items": []
+ },
+ {
+  "date": "2062-06-21",
+  "cashInflow": 1427879.25,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 257018.26,
+    "shares": 1285
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 257018.26,
+    "shares": 1285
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 257018.26,
+    "shares": 1285
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 257018.26,
+    "shares": 1285
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 257018.26,
+    "shares": 1285
+   }
+  ]
+ },
+ {
+  "date": "2062-07-21",
+  "cashInflow": 1431400.78,
+  "items": []
+ },
+ {
+  "date": "2062-08-21",
+  "cashInflow": 1434931.0,
+  "items": []
+ },
+ {
+  "date": "2062-09-21",
+  "cashInflow": 1438469.93,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 258924.59,
+    "shares": 1295
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 258924.59,
+    "shares": 1295
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 258924.59,
+    "shares": 1295
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 258924.59,
+    "shares": 1295
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 258924.59,
+    "shares": 1295
+   }
+  ]
+ },
+ {
+  "date": "2062-10-21",
+  "cashInflow": 1442017.58,
+  "items": []
+ },
+ {
+  "date": "2062-11-21",
+  "cashInflow": 1445573.99,
+  "items": []
+ },
+ {
+  "date": "2062-12-21",
+  "cashInflow": 1449139.16,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 260845.05,
+    "shares": 1304
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 260845.05,
+    "shares": 1304
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 260845.05,
+    "shares": 1304
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 260845.05,
+    "shares": 1304
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 260845.05,
+    "shares": 1304
+   }
+  ]
+ },
+ {
+  "date": "2063-01-21",
+  "cashInflow": 1452713.13,
+  "items": []
+ },
+ {
+  "date": "2063-02-21",
+  "cashInflow": 1456295.91,
+  "items": []
+ },
+ {
+  "date": "2063-03-21",
+  "cashInflow": 1459887.53,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 262779.76,
+    "shares": 1314
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 262779.76,
+    "shares": 1314
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 262779.76,
+    "shares": 1314
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 262779.76,
+    "shares": 1314
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 262779.76,
+    "shares": 1314
+   }
+  ]
+ },
+ {
+  "date": "2063-04-21",
+  "cashInflow": 1463488.01,
+  "items": []
+ },
+ {
+  "date": "2063-05-21",
+  "cashInflow": 1467097.37,
+  "items": []
+ },
+ {
+  "date": "2063-06-21",
+  "cashInflow": 1470715.62,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 264728.81,
+    "shares": 1324
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 264728.81,
+    "shares": 1324
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 264728.81,
+    "shares": 1324
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 264728.81,
+    "shares": 1324
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 264728.81,
+    "shares": 1324
+   }
+  ]
+ },
+ {
+  "date": "2063-07-21",
+  "cashInflow": 1474342.81,
+  "items": []
+ },
+ {
+  "date": "2063-08-21",
+  "cashInflow": 1477978.93,
+  "items": []
+ },
+ {
+  "date": "2063-09-21",
+  "cashInflow": 1481624.03,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 266692.32,
+    "shares": 1333
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 266692.32,
+    "shares": 1333
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 266692.32,
+    "shares": 1333
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 266692.32,
+    "shares": 1333
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 266692.32,
+    "shares": 1333
+   }
+  ]
+ },
+ {
+  "date": "2063-10-21",
+  "cashInflow": 1485278.11,
+  "items": []
+ },
+ {
+  "date": "2063-11-21",
+  "cashInflow": 1488941.21,
+  "items": []
+ },
+ {
+  "date": "2063-12-21",
+  "cashInflow": 1492613.34,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 268670.4,
+    "shares": 1343
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 268670.4,
+    "shares": 1343
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 268670.4,
+    "shares": 1343
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 268670.4,
+    "shares": 1343
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 268670.4,
+    "shares": 1343
+   }
+  ]
+ },
+ {
+  "date": "2064-01-21",
+  "cashInflow": 1496294.53,
+  "items": []
+ },
+ {
+  "date": "2064-02-21",
+  "cashInflow": 1499984.79,
+  "items": []
+ },
+ {
+  "date": "2064-03-21",
+  "cashInflow": 1503684.16,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 270663.15,
+    "shares": 1353
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 270663.15,
+    "shares": 1353
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 270663.15,
+    "shares": 1353
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 270663.15,
+    "shares": 1353
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 270663.15,
+    "shares": 1353
+   }
+  ]
+ },
+ {
+  "date": "2064-04-21",
+  "cashInflow": 1507392.65,
+  "items": []
+ },
+ {
+  "date": "2064-05-21",
+  "cashInflow": 1511110.29,
+  "items": []
+ },
+ {
+  "date": "2064-06-21",
+  "cashInflow": 1514837.09,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 272670.68,
+    "shares": 1363
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 272670.68,
+    "shares": 1363
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 272670.68,
+    "shares": 1363
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 272670.68,
+    "shares": 1363
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 272670.68,
+    "shares": 1363
+   }
+  ]
+ },
+ {
+  "date": "2064-07-21",
+  "cashInflow": 1518573.09,
+  "items": []
+ },
+ {
+  "date": "2064-08-21",
+  "cashInflow": 1522318.3,
+  "items": []
+ },
+ {
+  "date": "2064-09-21",
+  "cashInflow": 1526072.75,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 274693.09,
+    "shares": 1373
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 274693.09,
+    "shares": 1373
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 274693.09,
+    "shares": 1373
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 274693.09,
+    "shares": 1373
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 274693.09,
+    "shares": 1373
+   }
+  ]
+ },
+ {
+  "date": "2064-10-21",
+  "cashInflow": 1529836.46,
+  "items": []
+ },
+ {
+  "date": "2064-11-21",
+  "cashInflow": 1533609.44,
+  "items": []
+ },
+ {
+  "date": "2064-12-21",
+  "cashInflow": 1537391.74,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 276730.51,
+    "shares": 1384
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 276730.51,
+    "shares": 1384
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 276730.51,
+    "shares": 1384
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 276730.51,
+    "shares": 1384
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 276730.51,
+    "shares": 1384
+   }
+  ]
+ },
+ {
+  "date": "2065-01-21",
+  "cashInflow": 1541183.36,
+  "items": []
+ },
+ {
+  "date": "2065-02-21",
+  "cashInflow": 1544984.34,
+  "items": []
+ },
+ {
+  "date": "2065-03-21",
+  "cashInflow": 1548794.68,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 278783.04,
+    "shares": 1394
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 278783.04,
+    "shares": 1394
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 278783.04,
+    "shares": 1394
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 278783.04,
+    "shares": 1394
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 278783.04,
+    "shares": 1394
+   }
+  ]
+ },
+ {
+  "date": "2065-04-21",
+  "cashInflow": 1552614.43,
+  "items": []
+ },
+ {
+  "date": "2065-05-21",
+  "cashInflow": 1556443.6,
+  "items": []
+ },
+ {
+  "date": "2065-06-21",
+  "cashInflow": 1560282.21,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 280850.8,
+    "shares": 1404
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 280850.8,
+    "shares": 1404
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 280850.8,
+    "shares": 1404
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 280850.8,
+    "shares": 1404
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 280850.8,
+    "shares": 1404
+   }
+  ]
+ },
+ {
+  "date": "2065-07-21",
+  "cashInflow": 1564130.28,
+  "items": []
+ },
+ {
+  "date": "2065-08-21",
+  "cashInflow": 1567987.85,
+  "items": []
+ },
+ {
+  "date": "2065-09-21",
+  "cashInflow": 1571854.93,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 282933.89,
+    "shares": 1415
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 282933.89,
+    "shares": 1415
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 282933.89,
+    "shares": 1415
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 282933.89,
+    "shares": 1415
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 282933.89,
+    "shares": 1415
+   }
+  ]
+ },
+ {
+  "date": "2065-10-21",
+  "cashInflow": 1575731.55,
+  "items": []
+ },
+ {
+  "date": "2065-11-21",
+  "cashInflow": 1579617.73,
+  "items": []
+ },
+ {
+  "date": "2065-12-21",
+  "cashInflow": 1583513.49,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 285032.43,
+    "shares": 1425
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 285032.43,
+    "shares": 1425
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 285032.43,
+    "shares": 1425
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 285032.43,
+    "shares": 1425
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 285032.43,
+    "shares": 1425
+   }
+  ]
+ },
+ {
+  "date": "2066-01-21",
+  "cashInflow": 1587418.86,
+  "items": []
+ },
+ {
+  "date": "2066-02-21",
+  "cashInflow": 1591333.87,
+  "items": []
+ },
+ {
+  "date": "2066-03-21",
+  "cashInflow": 1595258.52,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 287146.53,
+    "shares": 1436
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 287146.53,
+    "shares": 1436
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 287146.53,
+    "shares": 1436
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 287146.53,
+    "shares": 1436
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 287146.53,
+    "shares": 1436
+   }
+  ]
+ },
+ {
+  "date": "2066-04-21",
+  "cashInflow": 1599192.86,
+  "items": []
+ },
+ {
+  "date": "2066-05-21",
+  "cashInflow": 1603136.9,
+  "items": []
+ },
+ {
+  "date": "2066-06-21",
+  "cashInflow": 1607090.67,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 289276.32,
+    "shares": 1446
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 289276.32,
+    "shares": 1446
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 289276.32,
+    "shares": 1446
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 289276.32,
+    "shares": 1446
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 289276.32,
+    "shares": 1446
+   }
+  ]
+ },
+ {
+  "date": "2066-07-21",
+  "cashInflow": 1611054.19,
+  "items": []
+ },
+ {
+  "date": "2066-08-21",
+  "cashInflow": 1615027.48,
+  "items": []
+ },
+ {
+  "date": "2066-09-21",
+  "cashInflow": 1619010.58,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 291421.9,
+    "shares": 1457
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 291421.9,
+    "shares": 1457
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 291421.9,
+    "shares": 1457
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 291421.9,
+    "shares": 1457
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 291421.9,
+    "shares": 1457
+   }
+  ]
+ },
+ {
+  "date": "2066-10-21",
+  "cashInflow": 1623003.5,
+  "items": []
+ },
+ {
+  "date": "2066-11-21",
+  "cashInflow": 1627006.26,
+  "items": []
+ },
+ {
+  "date": "2066-12-21",
+  "cashInflow": 1631018.9,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 293583.4,
+    "shares": 1468
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 293583.4,
+    "shares": 1468
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 293583.4,
+    "shares": 1468
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 293583.4,
+    "shares": 1468
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 293583.4,
+    "shares": 1468
+   }
+  ]
+ },
+ {
+  "date": "2067-01-21",
+  "cashInflow": 1635041.43,
+  "items": []
+ },
+ {
+  "date": "2067-02-21",
+  "cashInflow": 1639073.88,
+  "items": []
+ },
+ {
+  "date": "2067-03-21",
+  "cashInflow": 1643116.28,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 295760.93,
+    "shares": 1479
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 295760.93,
+    "shares": 1479
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 295760.93,
+    "shares": 1479
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 295760.93,
+    "shares": 1479
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 295760.93,
+    "shares": 1479
+   }
+  ]
+ },
+ {
+  "date": "2067-04-21",
+  "cashInflow": 1647168.65,
+  "items": []
+ },
+ {
+  "date": "2067-05-21",
+  "cashInflow": 1651231.01,
+  "items": []
+ },
+ {
+  "date": "2067-06-21",
+  "cashInflow": 1655303.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 297954.61,
+    "shares": 1490
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 297954.61,
+    "shares": 1490
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 297954.61,
+    "shares": 1490
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 297954.61,
+    "shares": 1490
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 297954.61,
+    "shares": 1490
+   }
+  ]
+ },
+ {
+  "date": "2067-07-21",
+  "cashInflow": 1659385.82,
+  "items": []
+ },
+ {
+  "date": "2067-08-21",
+  "cashInflow": 1663478.31,
+  "items": []
+ },
+ {
+  "date": "2067-09-21",
+  "cashInflow": 1667580.9,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 300164.56,
+    "shares": 1501
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 300164.56,
+    "shares": 1501
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 300164.56,
+    "shares": 1501
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 300164.56,
+    "shares": 1501
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 300164.56,
+    "shares": 1501
+   }
+  ]
+ },
+ {
+  "date": "2067-10-21",
+  "cashInflow": 1671693.6,
+  "items": []
+ },
+ {
+  "date": "2067-11-21",
+  "cashInflow": 1675816.45,
+  "items": []
+ },
+ {
+  "date": "2067-12-21",
+  "cashInflow": 1679949.46,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 302390.9,
+    "shares": 1512
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 302390.9,
+    "shares": 1512
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 302390.9,
+    "shares": 1512
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 302390.9,
+    "shares": 1512
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 302390.9,
+    "shares": 1512
+   }
+  ]
+ },
+ {
+  "date": "2068-01-21",
+  "cashInflow": 1684092.67,
+  "items": []
+ },
+ {
+  "date": "2068-02-21",
+  "cashInflow": 1688246.1,
+  "items": []
+ },
+ {
+  "date": "2068-03-21",
+  "cashInflow": 1692409.77,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 304633.76,
+    "shares": 1523
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 304633.76,
+    "shares": 1523
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 304633.76,
+    "shares": 1523
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 304633.76,
+    "shares": 1523
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 304633.76,
+    "shares": 1523
+   }
+  ]
+ },
+ {
+  "date": "2068-04-21",
+  "cashInflow": 1696583.71,
+  "items": []
+ },
+ {
+  "date": "2068-05-21",
+  "cashInflow": 1700767.94,
+  "items": []
+ },
+ {
+  "date": "2068-06-21",
+  "cashInflow": 1704962.49,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 306893.25,
+    "shares": 1534
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 306893.25,
+    "shares": 1534
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 306893.25,
+    "shares": 1534
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 306893.25,
+    "shares": 1534
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 306893.25,
+    "shares": 1534
+   }
+  ]
+ },
+ {
+  "date": "2068-07-21",
+  "cashInflow": 1709167.39,
+  "items": []
+ },
+ {
+  "date": "2068-08-21",
+  "cashInflow": 1713382.66,
+  "items": []
+ },
+ {
+  "date": "2068-09-21",
+  "cashInflow": 1717608.32,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 309169.5,
+    "shares": 1546
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 309169.5,
+    "shares": 1546
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 309169.5,
+    "shares": 1546
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 309169.5,
+    "shares": 1546
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 309169.5,
+    "shares": 1546
+   }
+  ]
+ },
+ {
+  "date": "2068-10-21",
+  "cashInflow": 1721844.41,
+  "items": []
+ },
+ {
+  "date": "2068-11-21",
+  "cashInflow": 1726090.94,
+  "items": []
+ },
+ {
+  "date": "2068-12-21",
+  "cashInflow": 1730347.95,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 311462.63,
+    "shares": 1557
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 311462.63,
+    "shares": 1557
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 311462.63,
+    "shares": 1557
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 311462.63,
+    "shares": 1557
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 311462.63,
+    "shares": 1557
+   }
+  ]
+ },
+ {
+  "date": "2069-01-21",
+  "cashInflow": 1734615.45,
+  "items": []
+ },
+ {
+  "date": "2069-02-21",
+  "cashInflow": 1738893.48,
+  "items": []
+ },
+ {
+  "date": "2069-03-21",
+  "cashInflow": 1743182.06,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 313772.77,
+    "shares": 1569
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 313772.77,
+    "shares": 1569
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 313772.77,
+    "shares": 1569
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 313772.77,
+    "shares": 1569
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 313772.77,
+    "shares": 1569
+   }
+  ]
+ },
+ {
+  "date": "2069-04-21",
+  "cashInflow": 1747481.22,
+  "items": []
+ },
+ {
+  "date": "2069-05-21",
+  "cashInflow": 1751790.98,
+  "items": []
+ },
+ {
+  "date": "2069-06-21",
+  "cashInflow": 1756111.37,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 316100.05,
+    "shares": 1581
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 316100.05,
+    "shares": 1581
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 316100.05,
+    "shares": 1581
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 316100.05,
+    "shares": 1581
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 316100.05,
+    "shares": 1581
+   }
+  ]
+ },
+ {
+  "date": "2069-07-21",
+  "cashInflow": 1760442.41,
+  "items": []
+ },
+ {
+  "date": "2069-08-21",
+  "cashInflow": 1764784.14,
+  "items": []
+ },
+ {
+  "date": "2069-09-21",
+  "cashInflow": 1769136.57,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 318444.58,
+    "shares": 1592
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 318444.58,
+    "shares": 1592
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 318444.58,
+    "shares": 1592
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 318444.58,
+    "shares": 1592
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 318444.58,
+    "shares": 1592
+   }
+  ]
+ },
+ {
+  "date": "2069-10-21",
+  "cashInflow": 1773499.74,
+  "items": []
+ },
+ {
+  "date": "2069-11-21",
+  "cashInflow": 1777873.67,
+  "items": []
+ },
+ {
+  "date": "2069-12-21",
+  "cashInflow": 1782258.39,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 320806.51,
+    "shares": 1604
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 320806.51,
+    "shares": 1604
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 320806.51,
+    "shares": 1604
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 320806.51,
+    "shares": 1604
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 320806.51,
+    "shares": 1604
+   }
+  ]
+ },
+ {
+  "date": "2070-01-21",
+  "cashInflow": 1786653.92,
+  "items": []
+ },
+ {
+  "date": "2070-02-21",
+  "cashInflow": 1791060.29,
+  "items": []
+ },
+ {
+  "date": "2070-03-21",
+  "cashInflow": 1795477.52,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 323185.95,
+    "shares": 1616
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 323185.95,
+    "shares": 1616
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 323185.95,
+    "shares": 1616
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 323185.95,
+    "shares": 1616
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 323185.95,
+    "shares": 1616
+   }
+  ]
+ },
+ {
+  "date": "2070-04-21",
+  "cashInflow": 1799905.66,
+  "items": []
+ },
+ {
+  "date": "2070-05-21",
+  "cashInflow": 1804344.71,
+  "items": []
+ },
+ {
+  "date": "2070-06-21",
+  "cashInflow": 1808794.71,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 325583.05,
+    "shares": 1628
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 325583.05,
+    "shares": 1628
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 325583.05,
+    "shares": 1628
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 325583.05,
+    "shares": 1628
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 325583.05,
+    "shares": 1628
+   }
+  ]
+ },
+ {
+  "date": "2070-07-21",
+  "cashInflow": 1813255.68,
+  "items": []
+ },
+ {
+  "date": "2070-08-21",
+  "cashInflow": 1817727.66,
+  "items": []
+ },
+ {
+  "date": "2070-09-21",
+  "cashInflow": 1822210.67,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 327997.92,
+    "shares": 1640
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 327997.92,
+    "shares": 1640
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 327997.92,
+    "shares": 1640
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 327997.92,
+    "shares": 1640
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 327997.92,
+    "shares": 1640
+   }
+  ]
+ },
+ {
+  "date": "2070-10-21",
+  "cashInflow": 1826704.73,
+  "items": []
+ },
+ {
+  "date": "2070-11-21",
+  "cashInflow": 1831209.88,
+  "items": []
+ },
+ {
+  "date": "2070-12-21",
+  "cashInflow": 1835726.14,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 330430.7,
+    "shares": 1652
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 330430.7,
+    "shares": 1652
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 330430.7,
+    "shares": 1652
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 330430.7,
+    "shares": 1652
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 330430.7,
+    "shares": 1652
+   }
+  ]
+ },
+ {
+  "date": "2071-01-21",
+  "cashInflow": 1840253.53,
+  "items": []
+ },
+ {
+  "date": "2071-02-21",
+  "cashInflow": 1844792.09,
+  "items": []
+ },
+ {
+  "date": "2071-03-21",
+  "cashInflow": 1849341.85,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 332881.53,
+    "shares": 1664
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 332881.53,
+    "shares": 1664
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 332881.53,
+    "shares": 1664
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 332881.53,
+    "shares": 1664
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 332881.53,
+    "shares": 1664
+   }
+  ]
+ },
+ {
+  "date": "2071-04-21",
+  "cashInflow": 1853902.83,
+  "items": []
+ },
+ {
+  "date": "2071-05-21",
+  "cashInflow": 1858475.05,
+  "items": []
+ },
+ {
+  "date": "2071-06-21",
+  "cashInflow": 1863058.55,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 335350.54,
+    "shares": 1677
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 335350.54,
+    "shares": 1677
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 335350.54,
+    "shares": 1677
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 335350.54,
+    "shares": 1677
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 335350.54,
+    "shares": 1677
+   }
+  ]
+ },
+ {
+  "date": "2071-07-21",
+  "cashInflow": 1867653.36,
+  "items": []
+ },
+ {
+  "date": "2071-08-21",
+  "cashInflow": 1872259.49,
+  "items": []
+ },
+ {
+  "date": "2071-09-21",
+  "cashInflow": 1876876.99,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 337837.86,
+    "shares": 1689
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 337837.86,
+    "shares": 1689
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 337837.86,
+    "shares": 1689
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 337837.86,
+    "shares": 1689
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 337837.86,
+    "shares": 1689
+   }
+  ]
+ },
+ {
+  "date": "2071-10-21",
+  "cashInflow": 1881505.87,
+  "items": []
+ },
+ {
+  "date": "2071-11-21",
+  "cashInflow": 1886146.18,
+  "items": []
+ },
+ {
+  "date": "2071-12-21",
+  "cashInflow": 1890797.92,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 340343.63,
+    "shares": 1702
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 340343.63,
+    "shares": 1702
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 340343.63,
+    "shares": 1702
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 340343.63,
+    "shares": 1702
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 340343.63,
+    "shares": 1702
+   }
+  ]
+ },
+ {
+  "date": "2072-01-21",
+  "cashInflow": 1895461.14,
+  "items": []
+ },
+ {
+  "date": "2072-02-21",
+  "cashInflow": 1900135.86,
+  "items": []
+ },
+ {
+  "date": "2072-03-21",
+  "cashInflow": 1904822.1,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 342867.98,
+    "shares": 1714
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 342867.98,
+    "shares": 1714
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 342867.98,
+    "shares": 1714
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 342867.98,
+    "shares": 1714
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 342867.98,
+    "shares": 1714
+   }
+  ]
+ },
+ {
+  "date": "2072-04-21",
+  "cashInflow": 1909519.91,
+  "items": []
+ },
+ {
+  "date": "2072-05-21",
+  "cashInflow": 1914229.3,
+  "items": []
+ },
+ {
+  "date": "2072-06-21",
+  "cashInflow": 1918950.31,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 345411.06,
+    "shares": 1727
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 345411.06,
+    "shares": 1727
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 345411.06,
+    "shares": 1727
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 345411.06,
+    "shares": 1727
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 345411.06,
+    "shares": 1727
+   }
+  ]
+ },
+ {
+  "date": "2072-07-21",
+  "cashInflow": 1923682.96,
+  "items": []
+ },
+ {
+  "date": "2072-08-21",
+  "cashInflow": 1928427.28,
+  "items": []
+ },
+ {
+  "date": "2072-09-21",
+  "cashInflow": 1933183.3,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 347972.99,
+    "shares": 1740
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 347972.99,
+    "shares": 1740
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 347972.99,
+    "shares": 1740
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 347972.99,
+    "shares": 1740
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 347972.99,
+    "shares": 1740
+   }
+  ]
+ },
+ {
+  "date": "2072-10-21",
+  "cashInflow": 1937951.05,
+  "items": []
+ },
+ {
+  "date": "2072-11-21",
+  "cashInflow": 1942730.56,
+  "items": []
+ },
+ {
+  "date": "2072-12-21",
+  "cashInflow": 1947521.86,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 350553.93,
+    "shares": 1753
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 350553.93,
+    "shares": 1753
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 350553.93,
+    "shares": 1753
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 350553.93,
+    "shares": 1753
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 350553.93,
+    "shares": 1753
+   }
+  ]
+ },
+ {
+  "date": "2073-01-21",
+  "cashInflow": 1952324.97,
+  "items": []
+ },
+ {
+  "date": "2073-02-21",
+  "cashInflow": 1957139.93,
+  "items": []
+ },
+ {
+  "date": "2073-03-21",
+  "cashInflow": 1961966.77,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 353154.02,
+    "shares": 1766
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 353154.02,
+    "shares": 1766
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 353154.02,
+    "shares": 1766
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 353154.02,
+    "shares": 1766
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 353154.02,
+    "shares": 1766
+   }
+  ]
+ },
+ {
+  "date": "2073-04-21",
+  "cashInflow": 1966805.51,
+  "items": []
+ },
+ {
+  "date": "2073-05-21",
+  "cashInflow": 1971656.18,
+  "items": []
+ },
+ {
+  "date": "2073-06-21",
+  "cashInflow": 1976518.82,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 355773.39,
+    "shares": 1779
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 355773.39,
+    "shares": 1779
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 355773.39,
+    "shares": 1779
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 355773.39,
+    "shares": 1779
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 355773.39,
+    "shares": 1779
+   }
+  ]
+ },
+ {
+  "date": "2073-07-21",
+  "cashInflow": 1981393.44,
+  "items": []
+ },
+ {
+  "date": "2073-08-21",
+  "cashInflow": 1986280.1,
+  "items": []
+ },
+ {
+  "date": "2073-09-21",
+  "cashInflow": 1991178.8,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 358412.18,
+    "shares": 1792
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 358412.18,
+    "shares": 1792
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 358412.18,
+    "shares": 1792
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 358412.18,
+    "shares": 1792
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 358412.18,
+    "shares": 1792
+   }
+  ]
+ },
+ {
+  "date": "2073-10-21",
+  "cashInflow": 1996089.58,
+  "items": []
+ },
+ {
+  "date": "2073-11-21",
+  "cashInflow": 2001012.48,
+  "items": []
+ },
+ {
+  "date": "2073-12-21",
+  "cashInflow": 2005947.51,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 361070.55,
+    "shares": 1805
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 361070.55,
+    "shares": 1805
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 361070.55,
+    "shares": 1805
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 361070.55,
+    "shares": 1805
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 361070.55,
+    "shares": 1805
+   }
+  ]
+ },
+ {
+  "date": "2074-01-21",
+  "cashInflow": 2010894.72,
+  "items": []
+ },
+ {
+  "date": "2074-02-21",
+  "cashInflow": 2015854.13,
+  "items": []
+ },
+ {
+  "date": "2074-03-21",
+  "cashInflow": 2020825.77,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 363748.64,
+    "shares": 1819
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 363748.64,
+    "shares": 1819
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 363748.64,
+    "shares": 1819
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 363748.64,
+    "shares": 1819
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 363748.64,
+    "shares": 1819
+   }
+  ]
+ },
+ {
+  "date": "2074-04-21",
+  "cashInflow": 2025809.67,
+  "items": []
+ },
+ {
+  "date": "2074-05-21",
+  "cashInflow": 2030805.87,
+  "items": []
+ },
+ {
+  "date": "2074-06-21",
+  "cashInflow": 2035814.38,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 366446.59,
+    "shares": 1832
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 366446.59,
+    "shares": 1832
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 366446.59,
+    "shares": 1832
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 366446.59,
+    "shares": 1832
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 366446.59,
+    "shares": 1832
+   }
+  ]
+ },
+ {
+  "date": "2074-07-21",
+  "cashInflow": 2040835.25,
+  "items": []
+ },
+ {
+  "date": "2074-08-21",
+  "cashInflow": 2045868.5,
+  "items": []
+ },
+ {
+  "date": "2074-09-21",
+  "cashInflow": 2050914.16,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 369164.55,
+    "shares": 1846
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 369164.55,
+    "shares": 1846
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 369164.55,
+    "shares": 1846
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 369164.55,
+    "shares": 1846
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 369164.55,
+    "shares": 1846
+   }
+  ]
+ },
+ {
+  "date": "2074-10-21",
+  "cashInflow": 2055972.27,
+  "items": []
+ },
+ {
+  "date": "2074-11-21",
+  "cashInflow": 2061042.85,
+  "items": []
+ },
+ {
+  "date": "2074-12-21",
+  "cashInflow": 2066125.94,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 371902.67,
+    "shares": 1860
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 371902.67,
+    "shares": 1860
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 371902.67,
+    "shares": 1860
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 371902.67,
+    "shares": 1860
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 371902.67,
+    "shares": 1860
+   }
+  ]
+ },
+ {
+  "date": "2075-01-21",
+  "cashInflow": 2071221.56,
+  "items": []
+ },
+ {
+  "date": "2075-02-21",
+  "cashInflow": 2076329.75,
+  "items": []
+ },
+ {
+  "date": "2075-03-21",
+  "cashInflow": 2081450.54,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 374661.1,
+    "shares": 1873
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 374661.1,
+    "shares": 1873
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 374661.1,
+    "shares": 1873
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 374661.1,
+    "shares": 1873
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 374661.1,
+    "shares": 1873
+   }
+  ]
+ },
+ {
+  "date": "2075-04-21",
+  "cashInflow": 2086583.96,
+  "items": []
+ },
+ {
+  "date": "2075-05-21",
+  "cashInflow": 2091730.04,
+  "items": []
+ },
+ {
+  "date": "2075-06-21",
+  "cashInflow": 2096888.81,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 377439.99,
+    "shares": 1887
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 377439.99,
+    "shares": 1887
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 377439.99,
+    "shares": 1887
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 377439.99,
+    "shares": 1887
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 377439.99,
+    "shares": 1887
+   }
+  ]
+ },
+ {
+  "date": "2075-07-21",
+  "cashInflow": 2102060.31,
+  "items": []
+ },
+ {
+  "date": "2075-08-21",
+  "cashInflow": 2107244.55,
+  "items": []
+ },
+ {
+  "date": "2075-09-21",
+  "cashInflow": 2112441.59,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 380239.49,
+    "shares": 1901
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 380239.49,
+    "shares": 1901
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 380239.49,
+    "shares": 1901
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 380239.49,
+    "shares": 1901
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 380239.49,
+    "shares": 1901
+   }
+  ]
+ },
+ {
+  "date": "2075-10-21",
+  "cashInflow": 2117651.44,
+  "items": []
+ },
+ {
+  "date": "2075-11-21",
+  "cashInflow": 2122874.14,
+  "items": []
+ },
+ {
+  "date": "2075-12-21",
+  "cashInflow": 2128109.72,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 383059.75,
+    "shares": 1915
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 383059.75,
+    "shares": 1915
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 383059.75,
+    "shares": 1915
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 383059.75,
+    "shares": 1915
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 383059.75,
+    "shares": 1915
+   }
+  ]
+ },
+ {
+  "date": "2076-01-21",
+  "cashInflow": 2133358.21,
+  "items": []
+ },
+ {
+  "date": "2076-02-21",
+  "cashInflow": 2138619.65,
+  "items": []
+ },
+ {
+  "date": "2076-03-21",
+  "cashInflow": 2143894.06,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 385900.93,
+    "shares": 1930
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 385900.93,
+    "shares": 1930
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 385900.93,
+    "shares": 1930
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 385900.93,
+    "shares": 1930
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 385900.93,
+    "shares": 1930
+   }
+  ]
+ },
+ {
+  "date": "2076-04-21",
+  "cashInflow": 2149181.48,
+  "items": []
+ },
+ {
+  "date": "2076-05-21",
+  "cashInflow": 2154481.94,
+  "items": []
+ },
+ {
+  "date": "2076-06-21",
+  "cashInflow": 2159795.48,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 388763.19,
+    "shares": 1944
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 388763.19,
+    "shares": 1944
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 388763.19,
+    "shares": 1944
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 388763.19,
+    "shares": 1944
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 388763.19,
+    "shares": 1944
+   }
+  ]
+ },
+ {
+  "date": "2076-07-21",
+  "cashInflow": 2165122.11,
+  "items": []
+ },
+ {
+  "date": "2076-08-21",
+  "cashInflow": 2170461.89,
+  "items": []
+ },
+ {
+  "date": "2076-09-21",
+  "cashInflow": 2175814.83,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 391646.67,
+    "shares": 1958
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 391646.67,
+    "shares": 1958
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 391646.67,
+    "shares": 1958
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 391646.67,
+    "shares": 1958
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 391646.67,
+    "shares": 1958
+   }
+  ]
+ },
+ {
+  "date": "2076-10-21",
+  "cashInflow": 2181180.98,
+  "items": []
+ },
+ {
+  "date": "2076-11-21",
+  "cashInflow": 2186560.36,
+  "items": []
+ },
+ {
+  "date": "2076-12-21",
+  "cashInflow": 2191953.01,
+  "items": [
+   {
+    "ticker": "VT",
+    "asset": "Vanguard Total World Stock ETF",
+    "amount": 394551.54,
+    "shares": 1973
+   },
+   {
+    "ticker": "ANT",
+    "asset": "Anthropic",
+    "amount": 394551.54,
+    "shares": 1973
+   },
+   {
+    "ticker": "GOOGL",
+    "asset": "Alphabet (Google)",
+    "amount": 394551.54,
+    "shares": 1973
+   },
+   {
+    "ticker": "META",
+    "asset": "Meta Platforms",
+    "amount": 394551.54,
+    "shares": 1973
+   },
+   {
+    "ticker": "AAPL",
+    "asset": "Apple",
+    "amount": 394551.54,
+    "shares": 1973
+   }
+  ]
+ }
 ]

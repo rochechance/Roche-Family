@@ -1,7 +1,5 @@
 name: Update prices
 on:
-  schedule:
-    - cron: '30 22 * * 1-5'
   workflow_dispatch:
 permissions:
   contents: write

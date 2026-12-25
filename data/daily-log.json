@@ -1,11 +1,10802 @@
 [
-  {
-    "id": "d1",
-    "date": "2026-12-21",
-    "title": "2026-12-21",
-    "dailyPnl": 0,
-    "closingBalance": 100000000,
-    "trades": [],
-    "notes": "Initial funding"
-  }
+ {
+  "date": "2027-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4498613.04
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2999075.36
+   }
+  ],
+  "closingBalance": 107497688.4
+ },
+ {
+  "date": "2027-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4817675.3
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3211783.53
+   }
+  ],
+  "closingBalance": 108629273.91
+ },
+ {
+  "date": "2027-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5125856.7
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3417237.8
+   }
+  ],
+  "closingBalance": 109785266.29
+ },
+ {
+  "date": "2027-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5415375.07
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3610250.04
+   }
+  ],
+  "closingBalance": 110951244.45
+ },
+ {
+  "date": "2027-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5678795.83
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3785863.89
+   }
+  ],
+  "closingBalance": 112112329.07
+ },
+ {
+  "date": "2027-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5909222.51
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3939481.67
+   }
+  ],
+  "closingBalance": 113253546.3
+ },
+ {
+  "date": "2027-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6100485.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4066990.56
+   }
+  ],
+  "closingBalance": 114360214.86
+ },
+ {
+  "date": "2027-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6247327.73
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4164885.15
+   }
+  ],
+  "closingBalance": 115418349.45
+ },
+ {
+  "date": "2027-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6345574.5
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4230383.0
+   }
+  ],
+  "closingBalance": 116415071.11
+ },
+ {
+  "date": "2027-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6392293.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4261528.77
+   }
+  ],
+  "closingBalance": 117339012.14
+ },
+ {
+  "date": "2027-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6385923.19
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4257282.12
+   }
+  ],
+  "closingBalance": 118180701.27
+ },
+ {
+  "date": "2027-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6326376.32
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4217584.21
+   }
+  ],
+  "closingBalance": 118932912.91
+ },
+ {
+  "date": "2028-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6215096.62
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4143397.75
+   }
+  ],
+  "closingBalance": 119590963.59
+ },
+ {
+  "date": "2028-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6055074.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4036716.12
+   }
+  ],
+  "closingBalance": 120152939.07
+ },
+ {
+  "date": "2028-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5850807.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3900538.23
+   }
+  ],
+  "closingBalance": 120619837.56
+ },
+ {
+  "date": "2028-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5608210.46
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3738806.97
+   }
+  ],
+  "closingBalance": 120995617.07
+ },
+ {
+  "date": "2028-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5334467.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3556311.41
+   }
+  ],
+  "closingBalance": 121287139.56
+ },
+ {
+  "date": "2028-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5037831.66
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3358554.44
+   }
+  ],
+  "closingBalance": 121504009.41
+ },
+ {
+  "date": "2028-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4727385.14
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3151590.09
+   }
+  ],
+  "closingBalance": 121658309.43
+ },
+ {
+  "date": "2028-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4412754.74
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2941836.49
+   }
+  ],
+  "closingBalance": 121764243.45
+ },
+ {
+  "date": "2028-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4103808.04
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2735872.03
+   }
+  ],
+  "closingBalance": 121837699.6
+ },
+ {
+  "date": "2028-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3810335.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2540223.58
+   }
+  ],
+  "closingBalance": 121895752.89
+ },
+ {
+  "date": "2028-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3541734.0
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2361156.0
+   }
+  ],
+  "closingBalance": 121956128.65
+ },
+ {
+  "date": "2028-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3306707.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2204471.96
+   }
+  ],
+  "closingBalance": 122036649.74
+ },
+ {
+  "date": "2029-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3112995.81
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2075330.54
+   }
+  ],
+  "closingBalance": 122154690.59
+ },
+ {
+  "date": "2029-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 2967137.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 1978091.44
+   }
+  ],
+  "closingBalance": 122326658.94
+ },
+ {
+  "date": "2029-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 2874285.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 1916190.02
+   }
+  ],
+  "closingBalance": 122567523.67
+ },
+ {
+  "date": "2029-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 2838069.65
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 1892046.43
+   }
+  ],
+  "closingBalance": 122890402.72
+ },
+ {
+  "date": "2029-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 2860515.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 1907010.03
+   }
+  ],
+  "closingBalance": 123306221.01
+ },
+ {
+  "date": "2029-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 2942007.48
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 1961338.32
+   }
+  ],
+  "closingBalance": 123823443.73
+ },
+ {
+  "date": "2029-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3081312.47
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2054208.31
+   }
+  ],
+  "closingBalance": 124447886.38
+ },
+ {
+  "date": "2029-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3275635.45
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2183756.96
+   }
+  ],
+  "closingBalance": 125182599.67
+ },
+ {
+  "date": "2029-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3520719.73
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2347146.49
+   }
+  ],
+  "closingBalance": 126027824.86
+ },
+ {
+  "date": "2029-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3810975.69
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2540650.46
+   }
+  ],
+  "closingBalance": 126981014.1
+ },
+ {
+  "date": "2029-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4139634.79
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2759756.53
+   }
+  ],
+  "closingBalance": 128036909.35
+ },
+ {
+  "date": "2029-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4498923.09
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2999282.06
+   }
+  ],
+  "closingBalance": 129187674.49
+ },
+ {
+  "date": "2030-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4880249.9
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3253499.93
+   }
+  ],
+  "closingBalance": 130423075.59
+ },
+ {
+  "date": "2030-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5274408.17
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3516272.11
+   }
+  ],
+  "closingBalance": 131730706.02
+ },
+ {
+  "date": "2030-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5671784.3
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3781189.54
+   }
+  ],
+  "closingBalance": 133096254.0
+ },
+ {
+  "date": "2030-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6062575.95
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4041717.3
+   }
+  ],
+  "closingBalance": 134503811.32
+ },
+ {
+  "date": "2030-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6437016.49
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4291344.33
+   }
+  ],
+  "closingBalance": 135936222.34
+ },
+ {
+  "date": "2030-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6785605.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4523736.75
+   }
+  ],
+  "closingBalance": 137375472.27
+ },
+ {
+  "date": "2030-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7099340.77
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4732893.85
+   }
+  ],
+  "closingBalance": 138803112.36
+ },
+ {
+  "date": "2030-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7369957.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4913304.7
+   }
+  ],
+  "closingBalance": 140200718.26
+ },
+ {
+  "date": "2030-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7590154.46
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5060102.97
+   }
+  ],
+  "closingBalance": 141550374.89
+ },
+ {
+  "date": "2030-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7753824.17
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5169216.11
+   }
+  ],
+  "closingBalance": 142835178.33
+ },
+ {
+  "date": "2030-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7856256.43
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5237504.29
+   }
+  ],
+  "closingBalance": 144039741.99
+ },
+ {
+  "date": "2030-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7894325.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5262883.58
+   }
+  ],
+  "closingBalance": 145150691.08
+ },
+ {
+  "date": "2031-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7866640.77
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5244427.18
+   }
+  ],
+  "closingBalance": 146157126.8
+ },
+ {
+  "date": "2031-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7773657.43
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5182438.29
+   }
+  ],
+  "closingBalance": 147051040.0
+ },
+ {
+  "date": "2031-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7617732.87
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5078488.58
+   }
+  ],
+  "closingBalance": 147827653.38
+ },
+ {
+  "date": "2031-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7403125.69
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4935417.12
+   }
+  ],
+  "closingBalance": 148485672.47
+ },
+ {
+  "date": "2031-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7135928.96
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4757285.97
+   }
+  ],
+  "closingBalance": 149027428.01
+ },
+ {
+  "date": "2031-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6823935.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4549290.65
+   }
+  ],
+  "closingBalance": 149458896.91
+ },
+ {
+  "date": "2031-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6476439.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4317626.22
+   }
+  ],
+  "closingBalance": 149789593.95
+ },
+ {
+  "date": "2031-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6103968.01
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4069312.01
+   }
+  ],
+  "closingBalance": 150032333.67
+ },
+ {
+  "date": "2031-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5717971.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3811980.92
+   }
+  ],
+  "closingBalance": 150202868.36
+ },
+ {
+  "date": "2031-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5330461.86
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3553641.24
+   }
+  ],
+  "closingBalance": 150319415.34
+ },
+ {
+  "date": "2031-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4953631.41
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3302420.94
+   }
+  ],
+  "closingBalance": 150402092.83
+ },
+ {
+  "date": "2031-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4599458.28
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3066305.52
+   }
+  ],
+  "closingBalance": 150472288.47
+ },
+ {
+  "date": "2032-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4279321.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2852880.92
+   }
+  ],
+  "closingBalance": 150551988.08
+ },
+ {
+  "date": "2032-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4003638.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2669092.41
+   }
+  ],
+  "closingBalance": 150663092.98
+ },
+ {
+  "date": "2032-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3781544.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2521029.35
+   }
+  ],
+  "closingBalance": 150826753.81
+ },
+ {
+  "date": "2032-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3620615.74
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2413743.82
+   }
+  ],
+  "closingBalance": 151062745.87
+ },
+ {
+  "date": "2032-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3526663.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2351108.77
+   }
+  ],
+  "closingBalance": 151388907.01
+ },
+ {
+  "date": "2032-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3503578.3
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2335718.87
+   }
+  ],
+  "closingBalance": 151820653.99
+ },
+ {
+  "date": "2032-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3553252.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2368834.9
+   }
+  ],
+  "closingBalance": 152370587.85
+ },
+ {
+  "date": "2032-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3675555.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2450370.24
+   }
+  ],
+  "closingBalance": 153048193.17
+ },
+ {
+  "date": "2032-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 3868374.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2578916.1
+   }
+  ],
+  "closingBalance": 153859631.89
+ },
+ {
+  "date": "2032-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4127701.89
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2751801.26
+   }
+  ],
+  "closingBalance": 154807628.01
+ },
+ {
+  "date": "2032-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4447771.39
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2965180.93
+   }
+  ],
+  "closingBalance": 155891437.43
+ },
+ {
+  "date": "2032-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4821224.55
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3214149.7
+   }
+  ],
+  "closingBalance": 157106895.55
+ },
+ {
+  "date": "2033-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5239310.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3492873.58
+   }
+  ],
+  "closingBalance": 158446535.19
+ },
+ {
+  "date": "2033-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5692105.27
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3794736.85
+   }
+  ],
+  "closingBalance": 159899768.06
+ },
+ {
+  "date": "2033-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6168750.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4112500.39
+   }
+  ],
+  "closingBalance": 161453124.29
+ },
+ {
+  "date": "2033-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6657703.71
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4438469.14
+   }
+  ],
+  "closingBalance": 163090546.24
+ },
+ {
+  "date": "2033-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7147000.2
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4764666.8
+   }
+  ],
+  "closingBalance": 164793734.22
+ },
+ {
+  "date": "2033-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7624525.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5083016.77
+   }
+  ],
+  "closingBalance": 166542542.51
+ },
+ {
+  "date": "2033-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8078292.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5385528.42
+   }
+  ],
+  "closingBalance": 168315424.98
+ },
+ {
+  "date": "2033-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8496731.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5664487.48
+   }
+  ],
+  "closingBalance": 170089928.31
+ },
+ {
+  "date": "2033-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8868973.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5912649.08
+   }
+  ],
+  "closingBalance": 171843229.83
+ },
+ {
+  "date": "2033-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9185146.26
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6123430.84
+   }
+  ],
+  "closingBalance": 173552714.03
+ },
+ {
+  "date": "2033-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9436653.42
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6291102.28
+   }
+  ],
+  "closingBalance": 175196578.81
+ },
+ {
+  "date": "2033-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9616448.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6410965.92
+   }
+  ],
+  "closingBalance": 176754458.35
+ },
+ {
+  "date": "2034-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9719285.42
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6479523.62
+   }
+  ],
+  "closingBalance": 178208045.78
+ },
+ {
+  "date": "2034-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9741931.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6494621.3
+   }
+  ],
+  "closingBalance": 179541694.7
+ },
+ {
+  "date": "2034-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9683346.25
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6455564.17
+   }
+  ],
+  "closingBalance": 180742976.14
+ },
+ {
+  "date": "2034-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9544791.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6363194.65
+   }
+  ],
+  "closingBalance": 181803165.18
+ },
+ {
+  "date": "2034-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9329888.7
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6219925.8
+   }
+  ],
+  "closingBalance": 182717631.99
+ },
+ {
+  "date": "2034-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9044586.36
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6029724.24
+   }
+  ],
+  "closingBalance": 183486113.25
+ },
+ {
+  "date": "2034-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8697058.07
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5798038.71
+   }
+  ],
+  "closingBalance": 184112844.27
+ },
+ {
+  "date": "2034-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8297509.29
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5531672.86
+   }
+  ],
+  "closingBalance": 184606537.38
+ },
+ {
+  "date": "2034-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7857906.04
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5238604.03
+   }
+  ],
+  "closingBalance": 184980199.87
+ },
+ {
+  "date": "2034-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7391629.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4927752.9
+   }
+  ],
+  "closingBalance": 185250792.85
+ },
+ {
+  "date": "2034-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6913068.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4608712.02
+   }
+  ],
+  "closingBalance": 185438741.24
+ },
+ {
+  "date": "2034-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6437165.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4291443.99
+   }
+  ],
+  "closingBalance": 185567313.57
+ },
+ {
+  "date": "2035-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5978942.93
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3985961.95
+   }
+  ],
+  "closingBalance": 185661897.28
+ },
+ {
+  "date": "2035-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5553009.68
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3702006.45
+   }
+  ],
+  "closingBalance": 185749200.92
+ },
+ {
+  "date": "2035-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5173098.97
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3448732.64
+   }
+  ],
+  "closingBalance": 185856417.69
+ },
+ {
+  "date": "2035-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4851631.71
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3234421.14
+   }
+  ],
+  "closingBalance": 186010385.45
+ },
+ {
+  "date": "2035-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4599336.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3066224.02
+   }
+  ],
+  "closingBalance": 186236776.87
+ },
+ {
+  "date": "2035-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4424932.53
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2949955.02
+   }
+  ],
+  "closingBalance": 186559349.19
+ },
+ {
+  "date": "2035-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4334895.1
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2889930.06
+   }
+  ],
+  "closingBalance": 186999277.8
+ },
+ {
+  "date": "2035-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4333291.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2888861.07
+   }
+  ],
+  "closingBalance": 187574591.34
+ },
+ {
+  "date": "2035-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4421704.92
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 2947803.28
+   }
+  ],
+  "closingBalance": 188299719.06
+ },
+ {
+  "date": "2035-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4599230.1
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3066153.4
+   }
+  ],
+  "closingBalance": 189185155.03
+ },
+ {
+  "date": "2035-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 4862541.43
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3241694.29
+   }
+  ],
+  "closingBalance": 190237237.92
+ },
+ {
+  "date": "2035-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5206020.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3470680.08
+   }
+  ],
+  "closingBalance": 191458041.25
+ },
+ {
+  "date": "2036-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5621933.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3747955.58
+   }
+  ],
+  "closingBalance": 192845366.02
+ },
+ {
+  "date": "2036-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6100654.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4067103.32
+   }
+  ],
+  "closingBalance": 194392826.5
+ },
+ {
+  "date": "2036-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6630918.8
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4420612.53
+   }
+  ],
+  "closingBalance": 196090020.19
+ },
+ {
+  "date": "2036-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7200097.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4800065.06
+   }
+  ],
+  "closingBalance": 197922774.0
+ },
+ {
+  "date": "2036-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7794501.66
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5196334.44
+   }
+  ],
+  "closingBalance": 199873460.47
+ },
+ {
+  "date": "2036-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8399693.19
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5599795.46
+   }
+  ],
+  "closingBalance": 201921379.91
+ },
+ {
+  "date": "2036-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9000813.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6000542.22
+   }
+  ],
+  "closingBalance": 204043205.91
+ },
+ {
+  "date": "2036-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9582920.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6388613.58
+   }
+  ],
+  "closingBalance": 206213492.74
+ },
+ {
+  "date": "2036-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10131337.08
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6754224.72
+   }
+  ],
+  "closingBalance": 208405243.31
+ },
+ {
+  "date": "2036-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10632005.14
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7088003.43
+   }
+  ],
+  "closingBalance": 210590535.02
+ },
+ {
+  "date": "2036-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11071843.06
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7381228.71
+   }
+  ],
+  "closingBalance": 212741198.91
+ },
+ {
+  "date": "2036-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11439102.44
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7626068.29
+   }
+  ],
+  "closingBalance": 214829543.62
+ },
+ {
+  "date": "2037-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11723715.14
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7815810.09
+   }
+  ],
+  "closingBalance": 216829111.77
+ },
+ {
+  "date": "2037-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11917621.52
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7945081.02
+   }
+  ],
+  "closingBalance": 218715451.1
+ },
+ {
+  "date": "2037-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12015067.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8010045.29
+   }
+  ],
+  "closingBalance": 220466877.99
+ },
+ {
+  "date": "2037-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12012859.68
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8008573.12
+   }
+  ],
+  "closingBalance": 222065206.63
+ },
+ {
+  "date": "2037-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11910555.09
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7940370.06
+   }
+  ],
+  "closingBalance": 223496413.6
+ },
+ {
+  "date": "2037-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11710586.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7807057.56
+   }
+  ],
+  "closingBalance": 224751206.35
+ },
+ {
+  "date": "2037-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11418294.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7612196.1
+   }
+  ],
+  "closingBalance": 225825464.23
+ },
+ {
+  "date": "2037-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11041866.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7361244.39
+   }
+  ],
+  "closingBalance": 226720524.16
+ },
+ {
+  "date": "2037-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10592175.57
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7061450.38
+   }
+  ],
+  "closingBalance": 227443288.03
+ },
+ {
+  "date": "2037-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10082510.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6721673.89
+   }
+  ],
+  "closingBalance": 228006136.88
+ },
+ {
+  "date": "2037-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9528215.72
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6352143.81
+   }
+  ],
+  "closingBalance": 228426646.46
+ },
+ {
+  "date": "2037-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8946236.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5964157.34
+   }
+  ],
+  "closingBalance": 228727109.05
+ },
+ {
+  "date": "2038-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8354598.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5569732.12
+   }
+  ],
+  "closingBalance": 228933877.46
+ },
+ {
+  "date": "2038-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7771838.06
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5181225.37
+   }
+  ],
+  "closingBalance": 229076557.01
+ },
+ {
+  "date": "2038-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7216404.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4810936.4
+   }
+  ],
+  "closingBalance": 229187079.67
+ },
+ {
+  "date": "2038-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6706064.65
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4470709.77
+   }
+  ],
+  "closingBalance": 229298700.35
+ },
+ {
+  "date": "2038-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6257334.49
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4171556.33
+   }
+  ],
+  "closingBalance": 229444958.71
+ },
+ {
+  "date": "2038-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5884962.14
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3923308.1
+   }
+  ],
+  "closingBalance": 229658649.39
+ },
+ {
+  "date": "2038-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5601480.14
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3734320.09
+   }
+  ],
+  "closingBalance": 229970841.01
+ },
+ {
+  "date": "2038-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5416844.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3611229.48
+   }
+  ],
+  "closingBalance": 230409978.5
+ },
+ {
+  "date": "2038-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5338167.43
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3558778.29
+   }
+  ],
+  "closingBalance": 231001096.4
+ },
+ {
+  "date": "2038-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5369553.55
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3579702.37
+   }
+  ],
+  "closingBalance": 231765162.27
+ },
+ {
+  "date": "2038-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5512028.6
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3674685.73
+   }
+  ],
+  "closingBalance": 232718561.15
+ },
+ {
+  "date": "2038-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 5763564.28
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 3842376.19
+   }
+  ],
+  "closingBalance": 233872724.44
+ },
+ {
+  "date": "2039-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6119184.49
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4079456.33
+   }
+  ],
+  "closingBalance": 235233900.03
+ },
+ {
+  "date": "2039-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6571143.3
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4380762.2
+   }
+  ],
+  "closingBalance": 236803055.97
+ },
+ {
+  "date": "2039-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7109162.56
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4739441.71
+   }
+  ],
+  "closingBalance": 238575907.18
+ },
+ {
+  "date": "2039-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7720717.51
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5147145.0
+   }
+  ],
+  "closingBalance": 240543053.76
+ },
+ {
+  "date": "2039-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8391359.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5594239.9
+   }
+  ],
+  "closingBalance": 242690219.99
+ },
+ {
+  "date": "2039-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9105069.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6070046.65
+   }
+  ],
+  "closingBalance": 244998584.86
+ },
+ {
+  "date": "2039-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9844631.85
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6563087.9
+   }
+  ],
+  "closingBalance": 247445197.32
+ },
+ {
+  "date": "2039-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10592025.93
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7061350.62
+   }
+  ],
+  "closingBalance": 250003471.69
+ },
+ {
+  "date": "2039-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11328837.28
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7552558.19
+   }
+  ],
+  "closingBalance": 252643760.74
+ },
+ {
+  "date": "2039-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12036676.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8024451.07
+   }
+  ],
+  "closingBalance": 255334004.58
+ },
+ {
+  "date": "2039-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12697611.92
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8465074.61
+   }
+  ],
+  "closingBalance": 258040453.65
+ },
+ {
+  "date": "2039-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13294607.83
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8863071.89
+   }
+  ],
+  "closingBalance": 260728461.76
+ },
+ {
+  "date": "2040-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13811967.5
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9207978.33
+   }
+  ],
+  "closingBalance": 263363342.25
+ },
+ {
+  "date": "2040-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14235770.08
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9490513.39
+   }
+  ],
+  "closingBalance": 265911275.55
+ },
+ {
+  "date": "2040-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14554293.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9702862.39
+   }
+  ],
+  "closingBalance": 268340250.73
+ },
+ {
+  "date": "2040-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14758410.24
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9838940.16
+   }
+  ],
+  "closingBalance": 270621017.63
+ },
+ {
+  "date": "2040-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14841938.99
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9894625.99
+   }
+  ],
+  "closingBalance": 272728020.26
+ },
+ {
+  "date": "2040-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14801937.76
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9867958.51
+   }
+  ],
+  "closingBalance": 274640276.74
+ },
+ {
+  "date": "2040-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14638917.56
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9759278.38
+   }
+  ],
+  "closingBalance": 276342168.11
+ },
+ {
+  "date": "2040-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14356961.19
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9571307.46
+   }
+  ],
+  "closingBalance": 277824096.5
+ },
+ {
+  "date": "2040-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13963731.54
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9309154.36
+   }
+  ],
+  "closingBalance": 279082975.24
+ },
+ {
+  "date": "2040-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13470358.56
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8980239.04
+   }
+  ],
+  "closingBalance": 280122517.8
+ },
+ {
+  "date": "2040-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12891199.21
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8594132.81
+   }
+  ],
+  "closingBalance": 280953300.03
+ },
+ {
+  "date": "2040-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12243471.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8162314.42
+   }
+  ],
+  "closingBalance": 281592580.64
+ },
+ {
+  "date": "2041-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11546771.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7697847.75
+   }
+  ],
+  "closingBalance": 282063876.84
+ },
+ {
+  "date": "2041-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10822487.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7214991.41
+   }
+  ],
+  "closingBalance": 282396305.55
+ },
+ {
+  "date": "2041-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10093132.83
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6728755.22
+   }
+  ],
+  "closingBalance": 282623713.34
+ },
+ {
+  "date": "2041-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9381632.52
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6254421.68
+   }
+  ],
+  "closingBalance": 282783630.55
+ },
+ {
+  "date": "2041-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8710580.07
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5807053.38
+   }
+  ],
+  "closingBalance": 282916094.13
+ },
+ {
+  "date": "2041-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8101511.44
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5401007.62
+   }
+  ],
+  "closingBalance": 283062390.42
+ },
+ {
+  "date": "2041-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7574219.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5049479.35
+   }
+  ],
+  "closingBalance": 283263771.24
+ },
+ {
+  "date": "2041-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7146136.46
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4764090.97
+   }
+  ],
+  "closingBalance": 283560196.18
+ },
+ {
+  "date": "2041-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6831816.93
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4554544.62
+   }
+  ],
+  "closingBalance": 283989148.49
+ },
+ {
+  "date": "2041-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6642521.66
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4428347.77
+   }
+  ],
+  "closingBalance": 284584565.3
+ },
+ {
+  "date": "2041-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6585928.45
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4390618.97
+   }
+  ],
+  "closingBalance": 285375912.84
+ },
+ {
+  "date": "2041-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6665962.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4443975.32
+   }
+  ],
+  "closingBalance": 286387427.52
+ },
+ {
+  "date": "2042-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 6882749.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4588499.57
+   }
+  ],
+  "closingBalance": 287637533.2
+ },
+ {
+  "date": "2042-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7232671.25
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 4821780.84
+   }
+  ],
+  "closingBalance": 289138436.28
+ },
+ {
+  "date": "2042-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 7708531.47
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5139020.98
+   }
+  ],
+  "closingBalance": 290895892.81
+ },
+ {
+  "date": "2042-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8299795.28
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5533196.86
+   }
+  ],
+  "closingBalance": 292909136.7
+ },
+ {
+  "date": "2042-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8992903.04
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5995268.7
+   }
+  ],
+  "closingBalance": 295170955.66
+ },
+ {
+  "date": "2042-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9771637.79
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6514425.19
+   }
+  ],
+  "closingBalance": 297667900.65
+ },
+ {
+  "date": "2042-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10617535.89
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7078357.26
+   }
+  ],
+  "closingBalance": 300380615.86
+ },
+ {
+  "date": "2042-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11510330.89
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7673553.93
+   }
+  ],
+  "closingBalance": 303284278.97
+ },
+ {
+  "date": "2042-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12428423.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8285615.57
+   }
+  ],
+  "closingBalance": 306349143.86
+ },
+ {
+  "date": "2042-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13349371.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8899581.25
+   }
+  ],
+  "closingBalance": 309541181.18
+ },
+ {
+  "date": "2042-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14250401.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9500267.89
+   }
+  ],
+  "closingBalance": 312822814.03
+ },
+ {
+  "date": "2042-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15108929.31
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10072619.54
+   }
+  ],
+  "closingBalance": 316153746.74
+ },
+ {
+  "date": "2043-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15903097.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10602064.81
+   }
+  ],
+  "closingBalance": 319491883.82
+ },
+ {
+  "date": "2043-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16612319.2
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11074879.47
+   }
+  ],
+  "closingBalance": 322794333.43
+ },
+ {
+  "date": "2043-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17217824.6
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11478549.74
+   }
+  ],
+  "closingBalance": 326018484.99
+ },
+ {
+  "date": "2043-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17703194.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11802129.58
+   }
+  ],
+  "closingBalance": 329123144.55
+ },
+ {
+  "date": "2043-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18054874.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12036583.08
+   }
+  ],
+  "closingBalance": 332069704.22
+ },
+ {
+  "date": "2043-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18262650.87
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12175100.58
+   }
+  ],
+  "closingBalance": 334823314.59
+ },
+ {
+  "date": "2043-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18320062.97
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12213375.31
+   }
+  ],
+  "closingBalance": 337354021.53
+ },
+ {
+  "date": "2043-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18224739.19
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12149826.13
+   }
+  ],
+  "closingBalance": 339637823.63
+ },
+ {
+  "date": "2043-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17978627.21
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11985751.48
+   }
+  ],
+  "closingBalance": 341657602.23
+ },
+ {
+  "date": "2043-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17588101.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11725400.92
+   }
+  ],
+  "closingBalance": 343403876.12
+ },
+ {
+  "date": "2043-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17063929.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11375952.68
+   }
+  ],
+  "closingBalance": 344875335.71
+ },
+ {
+  "date": "2043-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16421084.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10947389.45
+   }
+  ],
+  "closingBalance": 346079118.18
+ },
+ {
+  "date": "2044-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15678404.08
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10452269.38
+   }
+  ],
+  "closingBalance": 347030795.9
+ },
+ {
+  "date": "2044-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14858092.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9905394.89
+   }
+  ],
+  "closingBalance": 347754063.54
+ },
+ {
+  "date": "2044-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13985081.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9323387.96
+   }
+  ],
+  "closingBalance": 348280125.19
+ },
+ {
+  "date": "2044-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13086279.67
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8724186.45
+   }
+  ],
+  "closingBalance": 348646799.0
+ },
+ {
+  "date": "2044-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12189721.6
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8126481.07
+   }
+  ],
+  "closingBalance": 348897372.85
+ },
+ {
+  "date": "2044-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11323675.24
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7549116.82
+   }
+  ],
+  "closingBalance": 349079258.45
+ },
+ {
+  "date": "2044-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10515727.25
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7010484.84
+   }
+  ],
+  "closingBalance": 349242501.84
+ },
+ {
+  "date": "2044-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9791896.81
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6527931.21
+   }
+  ],
+  "closingBalance": 349438214.74
+ },
+ {
+  "date": "2044-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9175812.0
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6117208.0
+   }
+  ],
+  "closingBalance": 349716992.97
+ },
+ {
+  "date": "2044-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8687982.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5791988.4
+   }
+  ],
+  "closingBalance": 350127385.57
+ },
+ {
+  "date": "2044-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8345195.3
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5563463.53
+   }
+  ],
+  "closingBalance": 350714471.08
+ },
+ {
+  "date": "2044-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8160049.51
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5440033.01
+   }
+  ],
+  "closingBalance": 351518587.48
+ },
+ {
+  "date": "2045-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8140643.26
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5427095.5
+   }
+  ],
+  "closingBalance": 352574250.31
+ },
+ {
+  "date": "2045-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8290409.96
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5526939.98
+   }
+  ],
+  "closingBalance": 353909280.59
+ },
+ {
+  "date": "2045-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 8608099.91
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 5738733.28
+   }
+  ],
+  "closingBalance": 355544151.84
+ },
+ {
+  "date": "2045-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9087894.0
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6058596.0
+   }
+  ],
+  "closingBalance": 357491555.3
+ },
+ {
+  "date": "2045-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 9719633.67
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6479755.78
+   }
+  ],
+  "closingBalance": 359756173.95
+ },
+ {
+  "date": "2045-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10489148.95
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6992765.97
+   }
+  ],
+  "closingBalance": 362334650.58
+ },
+ {
+  "date": "2045-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11378666.44
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7585777.62
+   }
+  ],
+  "closingBalance": 365215732.91
+ },
+ {
+  "date": "2045-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12367280.42
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8244853.62
+   }
+  ],
+  "closingBalance": 368380578.42
+ },
+ {
+  "date": "2045-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13431473.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8954315.48
+   }
+  ],
+  "closingBalance": 371803203.8
+ },
+ {
+  "date": "2045-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14545673.41
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9697115.6
+   }
+  ],
+  "closingBalance": 375451067.21
+ },
+ {
+  "date": "2045-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15682844.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10455229.44
+   }
+  ],
+  "closingBalance": 379285774.92
+ },
+ {
+  "date": "2045-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16815096.23
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11210064.15
+   }
+  ],
+  "closingBalance": 383263907.59
+ },
+ {
+  "date": "2046-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17914321.81
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11942881.21
+   }
+  ],
+  "closingBalance": 387337963.06
+ },
+ {
+  "date": "2046-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18952846.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12635230.82
+   }
+  ],
+  "closingBalance": 391457413.32
+ },
+ {
+  "date": "2046-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19904093.17
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13269395.45
+   }
+  ],
+  "closingBalance": 395569871.07
+ },
+ {
+  "date": "2046-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 20743257.53
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13828838.35
+   }
+  ],
+  "closingBalance": 399622357.41
+ },
+ {
+  "date": "2046-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21447976.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14298650.69
+   }
+  ],
+  "closingBalance": 403562655.92
+ },
+ {
+  "date": "2046-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21998982.45
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14665988.3
+   }
+  ],
+  "closingBalance": 407340730.09
+ },
+ {
+  "date": "2046-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22380729.21
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14920486.14
+   }
+  ],
+  "closingBalance": 410910172.35
+ },
+ {
+  "date": "2046-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22581953.36
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15054635.57
+   }
+  ],
+  "closingBalance": 414229643.16
+ },
+ {
+  "date": "2046-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22596161.66
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15064107.77
+   }
+  ],
+  "closingBalance": 417264250.78
+ },
+ {
+  "date": "2046-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22422007.41
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14948004.94
+   }
+  ],
+  "closingBalance": 419986815.24
+ },
+ {
+  "date": "2046-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22063532.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14709021.42
+   }
+  ],
+  "closingBalance": 422378957.44
+ },
+ {
+  "date": "2046-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21530247.64
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14353498.43
+   }
+  ],
+  "closingBalance": 424431954.24
+ },
+ {
+  "date": "2047-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 20837038.93
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13891359.29
+   }
+  ],
+  "closingBalance": 426147306.07
+ },
+ {
+  "date": "2047-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 20003875.95
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13335917.3
+   }
+  ],
+  "closingBalance": 427536972.96
+ },
+ {
+  "date": "2047-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19055331.75
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12703554.5
+   }
+  ],
+  "closingBalance": 428623249.41
+ },
+ {
+  "date": "2047-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18019914.99
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12013276.66
+   }
+  ],
+  "closingBalance": 429438265.72
+ },
+ {
+  "date": "2047-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16929236.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11286157.59
+   }
+  ],
+  "closingBalance": 430023123.37
+ },
+ {
+  "date": "2047-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15817038.83
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10544692.56
+   }
+  ],
+  "closingBalance": 430426692.31
+ },
+ {
+  "date": "2047-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14718130.46
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9812086.97
+   }
+  ],
+  "closingBalance": 430704116.86
+ },
+ {
+  "date": "2047-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13667265.81
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9111510.54
+   }
+  ],
+  "closingBalance": 430915093.17
+ },
+ {
+  "date": "2047-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12698024.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8465349.56
+   }
+  ],
+  "closingBalance": 431121992.83
+ },
+ {
+  "date": "2047-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11841734.7
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7894489.8
+   }
+  ],
+  "closingBalance": 431387913.35
+ },
+ {
+  "date": "2047-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11126490.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7417660.09
+   }
+  ],
+  "closingBalance": 431774737.03
+ },
+ {
+  "date": "2047-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10576293.32
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7050862.21
+   }
+  ],
+  "closingBalance": 432341274.36
+ },
+ {
+  "date": "2048-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10210360.31
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6806906.87
+   }
+  ],
+  "closingBalance": 433141558.44
+ },
+ {
+  "date": "2048-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10042602.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6695068.39
+   }
+  ],
+  "closingBalance": 434223343.61
+ },
+ {
+  "date": "2048-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10081295.72
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6720863.81
+   }
+  ],
+  "closingBalance": 435626845.84
+ },
+ {
+  "date": "2048-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10328932.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 6885955.25
+   }
+  ],
+  "closingBalance": 437383747.21
+ },
+ {
+  "date": "2048-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 10782252.9
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7188168.6
+   }
+  ],
+  "closingBalance": 439516471.63
+ },
+ {
+  "date": "2048-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 11432426.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 7621617.41
+   }
+  ],
+  "closingBalance": 442037727.38
+ },
+ {
+  "date": "2048-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12265376.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8176917.98
+   }
+  ],
+  "closingBalance": 444950302.29
+ },
+ {
+  "date": "2048-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13262220.92
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8841480.61
+   }
+  ],
+  "closingBalance": 448247092.46
+ },
+ {
+  "date": "2048-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14399793.42
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9599862.28
+   }
+  ],
+  "closingBalance": 451911342.75
+ },
+ {
+  "date": "2048-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15651251.46
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10434167.64
+   }
+  ],
+  "closingBalance": 455917078.6
+ },
+ {
+  "date": "2048-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16986731.04
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11324487.36
+   }
+  ],
+  "closingBalance": 460229711.43
+ },
+ {
+  "date": "2048-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18374048.27
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12249365.52
+   }
+  ],
+  "closingBalance": 464806804.3
+ },
+ {
+  "date": "2049-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19779435.27
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13186290.18
+   }
+  ],
+  "closingBalance": 469598989.06
+ },
+ {
+  "date": "2049-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21168304.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14112203.25
+   }
+  ],
+  "closingBalance": 474551029.77
+ },
+ {
+  "date": "2049-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22506040.11
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15004026.74
+   }
+  ],
+  "closingBalance": 479603029.14
+ },
+ {
+  "date": "2049-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23758804.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15839202.75
+   }
+  ],
+  "closingBalance": 484691774.51
+ },
+ {
+  "date": "2049-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24894365.11
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16596243.41
+   }
+  ],
+  "closingBalance": 489752216.71
+ },
+ {
+  "date": "2049-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 25882927.36
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17255284.91
+   }
+  ],
+  "closingBalance": 494719069.14
+ },
+ {
+  "date": "2049-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 26697955.29
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17798636.86
+   }
+  ],
+  "closingBalance": 499528506.0
+ },
+ {
+  "date": "2049-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27316972.21
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18211314.81
+   }
+  ],
+  "closingBalance": 504119928.25
+ },
+ {
+  "date": "2049-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27722310.01
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18481540.01
+   }
+  ],
+  "closingBalance": 508437754.21
+ },
+ {
+  "date": "2049-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27901781.09
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18601187.39
+   }
+  ],
+  "closingBalance": 512433180.67
+ },
+ {
+  "date": "2049-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27849240.43
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18566160.29
+   }
+  ],
+  "closingBalance": 516065850.39
+ },
+ {
+  "date": "2049-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27565003.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18376669.32
+   }
+  ],
+  "closingBalance": 519305355.02
+ },
+ {
+  "date": "2050-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27056090.6
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18037393.73
+   }
+  ],
+  "closingBalance": 522132499.91
+ },
+ {
+  "date": "2050-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 26336258.97
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17557505.98
+   }
+  ],
+  "closingBalance": 524540259.29
+ },
+ {
+  "date": "2050-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 25425817.86
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16950545.24
+   }
+  ],
+  "closingBalance": 526534358.64
+ },
+ {
+  "date": "2050-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24351198.2
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16234132.14
+   }
+  ],
+  "closingBalance": 528133434.92
+ },
+ {
+  "date": "2050-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23144287.72
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15429525.14
+   }
+  ],
+  "closingBalance": 529368743.87
+ },
+ {
+  "date": "2050-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21841542.26
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14561028.18
+   }
+  ],
+  "closingBalance": 530283406.47
+ },
+ {
+  "date": "2050-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 20482901.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13655267.96
+   }
+  ],
+  "closingBalance": 530931211.57
+ },
+ {
+  "date": "2050-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19110552.47
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12740368.31
+   }
+  ],
+  "closingBalance": 531375016.04
+ },
+ {
+  "date": "2050-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17767582.82
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11845055.21
+   }
+  ],
+  "closingBalance": 531684806.95
+ },
+ {
+  "date": "2050-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16496596.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10997731.29
+   }
+  ],
+  "closingBalance": 531935508.2
+ },
+ {
+  "date": "2050-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15338340.29
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10225560.19
+   }
+  ],
+  "closingBalance": 532204626.7
+ },
+ {
+  "date": "2050-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14330400.41
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9553600.27
+   }
+  ],
+  "closingBalance": 532569838.95
+ },
+ {
+  "date": "2051-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13506035.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9004023.48
+   }
+  ],
+  "closingBalance": 533106617.02
+ },
+ {
+  "date": "2051-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12893173.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8595448.89
+   }
+  ],
+  "closingBalance": 533885985.23
+ },
+ {
+  "date": "2051-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12513619.19
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8342412.8
+   }
+  ],
+  "closingBalance": 534972484.78
+ },
+ {
+  "date": "2051-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12382482.65
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8254988.43
+   }
+  ],
+  "closingBalance": 536422406.43
+ },
+ {
+  "date": "2051-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12507839.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8338559.56
+   }
+  ],
+  "closingBalance": 538282331.93
+ },
+ {
+  "date": "2051-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 12890616.48
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 8593744.32
+   }
+  ],
+  "closingBalance": 540588005.74
+ },
+ {
+  "date": "2051-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 13524688.59
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9016459.06
+   }
+  ],
+  "closingBalance": 543363541.46
+ },
+ {
+  "date": "2051-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 14397160.51
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 9598107.0
+   }
+  ],
+  "closingBalance": 546620953.13
+ },
+ {
+  "date": "2051-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15488810.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10325873.98
+   }
+  ],
+  "closingBalance": 550359991.98
+ },
+ {
+  "date": "2051-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16774668.86
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11183112.57
+   }
+  ],
+  "closingBalance": 554568263.25
+ },
+ {
+  "date": "2051-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18224695.4
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12149796.93
+   }
+  ],
+  "closingBalance": 559221596.66
+ },
+ {
+  "date": "2051-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19804549.32
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13203032.88
+   }
+  ],
+  "closingBalance": 564284645.93
+ },
+ {
+  "date": "2052-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21476415.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14317610.65
+   }
+  ],
+  "closingBalance": 569711696.92
+ },
+ {
+  "date": "2052-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23199886.51
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15466591.01
+   }
+  ],
+  "closingBalance": 575447669.95
+ },
+ {
+  "date": "2052-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24932877.52
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16621918.35
+   }
+  ],
+  "closingBalance": 581429306.5
+ },
+ {
+  "date": "2052-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 26632584.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17755056.41
+   }
+  ],
+  "closingBalance": 587586535.32
+ },
+ {
+  "date": "2052-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 28256464.96
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18837643.31
+   }
+  ],
+  "closingBalance": 593844013.85
+ },
+ {
+  "date": "2052-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29763243.47
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19842162.31
+   }
+  ],
+  "closingBalance": 600122840.03
+ },
+ {
+  "date": "2052-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31113934.51
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 20742623.01
+   }
+  ],
+  "closingBalance": 606342424.23
+ },
+ {
+  "date": "2052-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 32272867.08
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 21515244.72
+   }
+  ],
+  "closingBalance": 612422503.11
+ },
+ {
+  "date": "2052-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33208695.16
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22139130.1
+   }
+  ],
+  "closingBalance": 618285265.51
+ },
+ {
+  "date": "2052-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33895368.75
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22596912.5
+   }
+  ],
+  "closingBalance": 623857547.52
+ },
+ {
+  "date": "2052-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 34313034.27
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22875356.18
+   }
+  ],
+  "closingBalance": 629073039.23
+ },
+ {
+  "date": "2052-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 34448827.42
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22965884.95
+   }
+  ],
+  "closingBalance": 633874432.37
+ },
+ {
+  "date": "2053-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 34297517.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22865011.96
+   }
+  ],
+  "closingBalance": 638215426.89
+ },
+ {
+  "date": "2053-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33861964.59
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22574643.06
+   }
+  ],
+  "closingBalance": 642062507.04
+ },
+ {
+  "date": "2053-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33153341.04
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22102227.36
+   }
+  ],
+  "closingBalance": 645396396.41
+ },
+ {
+  "date": "2053-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 32191099.52
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 21460733.01
+   }
+  ],
+  "closingBalance": 648213106.0
+ },
+ {
+  "date": "2053-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31002649.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 20668432.68
+   }
+  ],
+  "closingBalance": 650524501.77
+ },
+ {
+  "date": "2053-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29622738.17
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19748492.11
+   }
+  ],
+  "closingBalance": 652358336.9
+ },
+ {
+  "date": "2053-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 28092548.4
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18728365.6
+   }
+  ],
+  "closingBalance": 653757719.04
+ },
+ {
+  "date": "2053-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 26458520.25
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17639013.5
+   }
+  ],
+  "closingBalance": 654780011.9
+ },
+ {
+  "date": "2053-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24770952.1
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16513968.07
+   }
+  ],
+  "closingBalance": 655495201.03
+ },
+ {
+  "date": "2053-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23082425.9
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15388283.93
+   }
+  ],
+  "closingBalance": 655983784.3
+ },
+ {
+  "date": "2053-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21446125.39
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14297416.92
+   }
+  ],
+  "closingBalance": 656334273.57
+ },
+ {
+  "date": "2053-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19914120.27
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13276080.18
+   }
+  ],
+  "closingBalance": 656640415.09
+ },
+ {
+  "date": "2054-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18535691.0
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12357127.33
+   }
+  ],
+  "closingBalance": 656998249.01
+ },
+ {
+  "date": "2054-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 17355765.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11570510.58
+   }
+  ],
+  "closingBalance": 657503132.6
+ },
+ {
+  "date": "2054-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16413533.55
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10942355.7
+   }
+  ],
+  "closingBalance": 658246847.51
+ },
+ {
+  "date": "2054-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15741281.75
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10494187.83
+   }
+  ],
+  "closingBalance": 659314898.98
+ },
+ {
+  "date": "2054-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15363497.73
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10242331.82
+   }
+  ],
+  "closingBalance": 660784096.51
+ },
+ {
+  "date": "2054-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15296249.78
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10197499.85
+   }
+  ],
+  "closingBalance": 662720482.97
+ },
+ {
+  "date": "2054-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 15546853.17
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10364568.78
+   }
+  ],
+  "closingBalance": 665177655.25
+ },
+ {
+  "date": "2054-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16113809.55
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 10742539.7
+   }
+  ],
+  "closingBalance": 668195496.31
+ },
+ {
+  "date": "2054-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 16986997.96
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 11324665.31
+   }
+  ],
+  "closingBalance": 671799318.27
+ },
+ {
+  "date": "2054-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18148087.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12098724.89
+   }
+  ],
+  "closingBalance": 675999400.29
+ },
+ {
+  "date": "2054-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19571136.89
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13047424.59
+   }
+  ],
+  "closingBalance": 680790894.52
+ },
+ {
+  "date": "2054-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21223349.99
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14148899.99
+   }
+  ],
+  "closingBalance": 686154067.93
+ },
+ {
+  "date": "2055-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23065949.8
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15377299.87
+   }
+  ],
+  "closingBalance": 692054847.62
+ },
+ {
+  "date": "2055-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 25055149.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16703433.05
+   }
+  ],
+  "closingBalance": 698445640.56
+ },
+ {
+  "date": "2055-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27143196.14
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18095464.1
+   }
+  ],
+  "closingBalance": 705266404.78
+ },
+ {
+  "date": "2055-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29279471.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19519647.42
+   }
+  ],
+  "closingBalance": 712445955.9
+ },
+ {
+  "date": "2055-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31411639.32
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 20941092.88
+   }
+  ],
+  "closingBalance": 719903499.04
+ },
+ {
+  "date": "2055-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33486837.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22324558.03
+   }
+  ],
+  "closingBalance": 727550380.5
+ },
+ {
+  "date": "2055-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 35452894.45
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 23635262.97
+   }
+  ],
+  "closingBalance": 735292054.44
+ },
+ {
+  "date": "2055-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 37259584.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24839722.89
+   }
+  ],
+  "closingBalance": 743030256.84
+ },
+ {
+  "date": "2055-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 38859886.49
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 25906590.99
+   }
+  ],
+  "closingBalance": 750665371.68
+ },
+ {
+  "date": "2055-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 40211250.15
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 26807500.1
+   }
+  ],
+  "closingBalance": 758098962.64
+ },
+ {
+  "date": "2055-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 41276830.07
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 27517886.72
+   }
+  ],
+  "closingBalance": 765236429.2
+ },
+ {
+  "date": "2055-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 42026663.19
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28017775.46
+   }
+  ],
+  "closingBalance": 771989728.4
+ },
+ {
+  "date": "2056-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 42438745.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28292496.68
+   }
+  ],
+  "closingBalance": 778280086.56
+ },
+ {
+  "date": "2056-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 42499958.78
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28333305.85
+   }
+  ],
+  "closingBalance": 784040608.81
+ },
+ {
+  "date": "2056-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 42206805.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28137870.63
+   }
+  ],
+  "closingBalance": 789218681.92
+ },
+ {
+  "date": "2056-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 41565887.65
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 27710591.77
+   }
+  ],
+  "closingBalance": 793778058.9
+ },
+ {
+  "date": "2056-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 40594089.93
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 27062726.62
+   }
+  ],
+  "closingBalance": 797700514.39
+ },
+ {
+  "date": "2056-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 39318435.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 26212290.12
+   }
+  ],
+  "closingBalance": 800986968.46
+ },
+ {
+  "date": "2056-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 37775575.75
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 25183717.17
+   }
+  ],
+  "closingBalance": 803657994.1
+ },
+ {
+  "date": "2056-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 36010922.97
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24007281.98
+   }
+  ],
+  "closingBalance": 805753649.57
+ },
+ {
+  "date": "2056-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 34077424.86
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22718283.24
+   }
+  ],
+  "closingBalance": 807332609.11
+ },
+ {
+  "date": "2056-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 32034026.97
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 21356017.98
+   }
+  ],
+  "closingBalance": 808470602.6
+ },
+ {
+  "date": "2056-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29943870.79
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19962580.52
+   }
+  ],
+  "closingBalance": 809258212.57
+ },
+ {
+  "date": "2056-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27872301.67
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18581534.45
+   }
+  ],
+  "closingBalance": 809798113.48
+ },
+ {
+  "date": "2057-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 25884770.77
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17256513.84
+   }
+  ],
+  "closingBalance": 810201868.86
+ },
+ {
+  "date": "2057-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24044722.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16029815.07
+   }
+  ],
+  "closingBalance": 810586424.69
+ },
+ {
+  "date": "2057-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22411560.26
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14941040.17
+   }
+  ],
+  "closingBalance": 811070450.46
+ },
+ {
+  "date": "2057-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21038773.85
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14025849.23
+   }
+  ],
+  "closingBalance": 811770681.15
+ },
+ {
+  "date": "2057-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19972306.28
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13314870.85
+   }
+  ],
+  "closingBalance": 812798405.05
+ },
+ {
+  "date": "2057-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19249213.36
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12832808.91
+   }
+  ],
+  "closingBalance": 814256224.35
+ },
+ {
+  "date": "2057-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18896656.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12597770.91
+   }
+  ],
+  "closingBalance": 816235191.14
+ },
+ {
+  "date": "2057-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 18931244.68
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12620829.79
+   }
+  ],
+  "closingBalance": 818812392.52
+ },
+ {
+  "date": "2057-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 19358727.17
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 12905818.12
+   }
+  ],
+  "closingBalance": 822049029.29
+ },
+ {
+  "date": "2057-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 20174014.24
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 13449342.83
+   }
+  ],
+  "closingBalance": 825989004.69
+ },
+ {
+  "date": "2057-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 21361499.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 14240999.99
+   }
+  ],
+  "closingBalance": 830658016.16
+ },
+ {
+  "date": "2057-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 22895645.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15263763.76
+   }
+  ],
+  "closingBalance": 836063125.58
+ },
+ {
+  "date": "2058-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24741781.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16494521.32
+   }
+  ],
+  "closingBalance": 842192772.25
+ },
+ {
+  "date": "2058-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 26857088.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17904725.96
+   }
+  ],
+  "closingBalance": 849017188.11
+ },
+ {
+  "date": "2058-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29191714.7
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19461143.13
+   }
+  ],
+  "closingBalance": 856489176.22
+ },
+ {
+  "date": "2058-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31690002.91
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 21126668.61
+   }
+  ],
+  "closingBalance": 864545218.55
+ },
+ {
+  "date": "2058-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 34291803.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22861202.56
+   }
+  ],
+  "closingBalance": 873106887.14
+ },
+ {
+  "date": "2058-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 36933852.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24622568.08
+   }
+  ],
+  "closingBalance": 882082541.45
+ },
+ {
+  "date": "2058-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 39551199.87
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 26367466.58
+   }
+  ],
+  "closingBalance": 891369301.33
+ },
+ {
+  "date": "2058-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 42078696.81
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28052464.54
+   }
+  ],
+  "closingBalance": 900855289.55
+ },
+ {
+  "date": "2058-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 44452509.86
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 29635006.57
+   }
+  ],
+  "closingBalance": 910422137.53
+ },
+ {
+  "date": "2058-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 46611672.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 31074448.02
+   }
+  ],
+  "closingBalance": 919947742.45
+ },
+ {
+  "date": "2058-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 48499644.85
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 32333096.56
+   }
+  ],
+  "closingBalance": 929309253.43
+ },
+ {
+  "date": "2058-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 50065870.47
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33377246.98
+   }
+  ],
+  "closingBalance": 938386248.78
+ },
+ {
+  "date": "2059-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 51267279.95
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 34178186.63
+   }
+  ],
+  "closingBalance": 947064047.31
+ },
+ {
+  "date": "2059-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 52069714.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 34713142.68
+   }
+  ],
+  "closingBalance": 955237074.76
+ },
+ {
+  "date": "2059-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 52449203.42
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 34966135.61
+   }
+  ],
+  "closingBalance": 962812185.62
+ },
+ {
+  "date": "2059-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 52393048.54
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 34928699.03
+   }
+  ],
+  "closingBalance": 969711821.28
+ },
+ {
+  "date": "2059-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 51900635.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 34600423.48
+   }
+  ],
+  "closingBalance": 975876872.22
+ },
+ {
+  "date": "2059-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 50983924.5
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33989283.0
+   }
+  ],
+  "closingBalance": 981269105.71
+ },
+ {
+  "date": "2059-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 49667561.54
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33111707.69
+   }
+  ],
+  "closingBalance": 985873024.04
+ },
+ {
+  "date": "2059-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 47988561.67
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 31992374.45
+   }
+  ],
+  "closingBalance": 989697032.47
+ },
+ {
+  "date": "2059-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 45995549.72
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 30663699.81
+   }
+  ],
+  "closingBalance": 992773820.78
+ },
+ {
+  "date": "2059-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 43747551.62
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 29165034.41
+   }
+  ],
+  "closingBalance": 995159897.24
+ },
+ {
+  "date": "2059-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 41312362.46
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 27541574.97
+   }
+  ],
+  "closingBalance": 996934255.52
+ },
+ {
+  "date": "2059-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 38764541.19
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 25843027.46
+   }
+  ],
+  "closingBalance": 998196201.73
+ },
+ {
+  "date": "2060-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 36183106.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24122070.7
+   }
+  ],
+  "closingBalance": 999062415.32
+ },
+ {
+  "date": "2060-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33649024.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22432683.3
+   }
+  ],
+  "closingBalance": 999663360.95
+ },
+ {
+  "date": "2060-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31242608.49
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 20828405.66
+   }
+  ],
+  "closingBalance": 1000139203.53
+ },
+ {
+  "date": "2060-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29040919.82
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19360613.21
+   }
+  ],
+  "closingBalance": 1000635403.53
+ },
+ {
+  "date": "2060-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 27115313.08
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 18076875.39
+   }
+  ],
+  "closingBalance": 1001298181.62
+ },
+ {
+  "date": "2060-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 25529202.98
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17019468.65
+   }
+  ],
+  "closingBalance": 1002270039.86
+ },
+ {
+  "date": "2060-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24336150.5
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16224100.33
+   }
+  ],
+  "closingBalance": 1003685512.79
+ },
+ {
+  "date": "2060-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23578328.89
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15718885.93
+   }
+  ],
+  "closingBalance": 1005667296.84
+ },
+ {
+  "date": "2060-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23285409.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15523606.01
+   }
+  ],
+  "closingBalance": 1008322874.24
+ },
+ {
+  "date": "2060-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 23473878.74
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 15649252.5
+   }
+  ],
+  "closingBalance": 1011741711.65
+ },
+ {
+  "date": "2060-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 24146787.93
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16097858.62
+   }
+  ],
+  "closingBalance": 1015993077.46
+ },
+ {
+  "date": "2060-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 25293891.69
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 16862594.46
+   }
+  ],
+  "closingBalance": 1021124488.77
+ },
+ {
+  "date": "2061-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 26892150.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 17928100.23
+   }
+  ],
+  "closingBalance": 1027160772.1
+ },
+ {
+  "date": "2061-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 28906536.49
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19271024.33
+   }
+  ],
+  "closingBalance": 1034103702.39
+ },
+ {
+  "date": "2061-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31291096.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 20860730.91
+   }
+  ],
+  "closingBalance": 1041932173.72
+ },
+ {
+  "date": "2061-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33990215.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22660143.58
+   }
+  ],
+  "closingBalance": 1050602851.58
+ },
+ {
+  "date": "2061-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 36940043.17
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24626695.45
+   }
+  ],
+  "closingBalance": 1060051259.96
+ },
+ {
+  "date": "2061-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 40070042.29
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 26713361.52
+   }
+  ],
+  "closingBalance": 1070193264.24
+ },
+ {
+  "date": "2061-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 43304632.96
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28869755.31
+   }
+  ],
+  "closingBalance": 1080926921.0
+ },
+ {
+  "date": "2061-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 46564915.54
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 31043277.03
+   }
+  ],
+  "closingBalance": 1092134676.36
+ },
+ {
+  "date": "2061-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 49770457.65
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33180305.1
+   }
+  ],
+  "closingBalance": 1103685901.95
+ },
+ {
+  "date": "2061-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 52841136.8
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 35227424.53
+   }
+  ],
+  "closingBalance": 1115439761.55
+ },
+ {
+  "date": "2061-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 55699028.41
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 37132685.61
+   }
+  ],
+  "closingBalance": 1127248399.14
+ },
+ {
+  "date": "2061-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 58270325.04
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 38846883.36
+   }
+  ],
+  "closingBalance": 1138960430.64
+ },
+ {
+  "date": "2062-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 60487264.57
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 40324843.05
+   }
+  ],
+  "closingBalance": 1150424706.54
+ },
+ {
+  "date": "2062-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 62290034.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 41526689.72
+   }
+  ],
+  "closingBalance": 1161494291.83
+ },
+ {
+  "date": "2062-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 63628607.68
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42419071.79
+   }
+  ],
+  "closingBalance": 1172030584.94
+ },
+ {
+  "date": "2062-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 64464450.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42976300.22
+   }
+  ],
+  "closingBalance": 1181907470.39
+ },
+ {
+  "date": "2062-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 64772036.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 43181357.75
+   }
+  ],
+  "closingBalance": 1191015374.25
+ },
+ {
+  "date": "2062-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 64540091.2
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 43026727.46
+   }
+  ],
+  "closingBalance": 1199265070.08
+ },
+ {
+  "date": "2062-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 63772482.76
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42514988.5
+   }
+  ],
+  "closingBalance": 1206591068.18
+ },
+ {
+  "date": "2062-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 62488693.76
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 41659129.17
+   }
+  ],
+  "closingBalance": 1212954417.54
+ },
+ {
+  "date": "2062-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 60723802.3
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 40482534.86
+   }
+  ],
+  "closingBalance": 1218344757.61
+ },
+ {
+  "date": "2062-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 58527930.61
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 39018620.41
+   }
+  ],
+  "closingBalance": 1222781478.45
+ },
+ {
+  "date": "2062-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 55965138.72
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 37310092.48
+   }
+  ],
+  "closingBalance": 1226313882.71
+ },
+ {
+  "date": "2062-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 53111771.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 35407847.34
+   }
+  ],
+  "closingBalance": 1229020288.36
+ },
+ {
+  "date": "2063-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 50054295.44
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33369530.29
+   }
+  ],
+  "closingBalance": 1231006065.21
+ },
+ {
+  "date": "2063-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 46886706.42
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 31257804.28
+   }
+  ],
+  "closingBalance": 1232400656.23
+ },
+ {
+  "date": "2063-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 43707591.1
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 29138394.06
+   }
+  ],
+  "closingBalance": 1233353691.55
+ },
+ {
+  "date": "2063-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 40616981.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 27077987.42
+   }
+  ],
+  "closingBalance": 1234030353.75
+ },
+ {
+  "date": "2063-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 37713126.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 25142084.23
+   }
+  ],
+  "closingBalance": 1234606193.27
+ },
+ {
+  "date": "2063-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 35089331.43
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 23392887.62
+   }
+  ],
+  "closingBalance": 1235261618.59
+ },
+ {
+  "date": "2063-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 32830991.11
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 21887327.4
+   }
+  ],
+  "closingBalance": 1236176295.57
+ },
+ {
+  "date": "2063-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31012944.59
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 20675296.39
+   }
+  ],
+  "closingBalance": 1237523683.52
+ },
+ {
+  "date": "2063-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29697247.21
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19798164.81
+   }
+  ],
+  "closingBalance": 1239465913.83
+ },
+ {
+  "date": "2063-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 28931429.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19287619.36
+   }
+  ],
+  "closingBalance": 1242149183.19
+ },
+ {
+  "date": "2063-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 28747279.82
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19164853.21
+   }
+  ],
+  "closingBalance": 1245699791.68
+ },
+ {
+  "date": "2063-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 29160169.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 19440112.79
+   }
+  ],
+  "closingBalance": 1250220911.26
+ },
+ {
+  "date": "2064-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 30168884.32
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 20112589.55
+   }
+  ],
+  "closingBalance": 1255790125.72
+ },
+ {
+  "date": "2064-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 31755945.29
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 21170630.19
+   }
+  ],
+  "closingBalance": 1262457745.24
+ },
+ {
+  "date": "2064-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 33888342.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 22592228.56
+   }
+  ],
+  "closingBalance": 1270245867.19
+ },
+ {
+  "date": "2064-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 36518635.8
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24345757.2
+   }
+  ],
+  "closingBalance": 1279148134.5
+ },
+ {
+  "date": "2064-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 39586343.2
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 26390895.47
+   }
+  ],
+  "closingBalance": 1289130131.61
+ },
+ {
+  "date": "2064-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 43019570.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28679713.9
+   }
+  ],
+  "closingBalance": 1300130356.78
+ },
+ {
+  "date": "2064-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 46736820.32
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 31157880.21
+   }
+  ],
+  "closingBalance": 1312061715.36
+ },
+ {
+  "date": "2064-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 50648939.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33765959.42
+   }
+  ],
+  "closingBalance": 1324813489.42
+ },
+ {
+  "date": "2064-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 54661181.72
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 36440787.81
+   }
+  ],
+  "closingBalance": 1338253752.28
+ },
+ {
+  "date": "2064-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 58675360.77
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 39116907.18
+   }
+  ],
+  "closingBalance": 1352232208.26
+ },
+ {
+  "date": "2064-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 62592074.78
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 41728049.86
+   }
+  ],
+  "closingBalance": 1366583446.39
+ },
+ {
+  "date": "2064-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 66313000.69
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 44208667.13
+   }
+  ],
+  "closingBalance": 1381130599.53
+ },
+ {
+  "date": "2065-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 69743237.93
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 46495491.95
+   }
+  ],
+  "closingBalance": 1395689395.02
+ },
+ {
+  "date": "2065-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 72793684.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 48529122.7
+   }
+  ],
+  "closingBalance": 1410072570.28
+ },
+ {
+  "date": "2065-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 75383410.67
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 50255607.11
+   }
+  ],
+  "closingBalance": 1424094605.86
+ },
+ {
+  "date": "2065-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 77441994.92
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 51627996.62
+   }
+  ],
+  "closingBalance": 1437576701.04
+ },
+ {
+  "date": "2065-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 78911745.89
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 52607830.59
+   }
+  ],
+  "closingBalance": 1450351885.29
+ },
+ {
+  "date": "2065-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 79749750.67
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 53166500.45
+   }
+  ],
+  "closingBalance": 1462270126.06
+ },
+ {
+  "date": "2065-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 79929652.39
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 53286434.93
+   }
+  ],
+  "closingBalance": 1473203262.35
+ },
+ {
+  "date": "2065-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 79443064.59
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 52962043.06
+   }
+  ],
+  "closingBalance": 1483049569.66
+ },
+ {
+  "date": "2065-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 78300525.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 52200350.63
+   }
+  ],
+  "closingBalance": 1491737747.19
+ },
+ {
+  "date": "2065-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 76531906.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 51021270.81
+   }
+  ],
+  "closingBalance": 1499230117.78
+ },
+ {
+  "date": "2065-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 74186190.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 49457460.39
+   }
+  ],
+  "closingBalance": 1505524845.88
+ },
+ {
+  "date": "2065-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 71330594.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 47553729.36
+   }
+  ],
+  "closingBalance": 1510657010.38
+ },
+ {
+  "date": "2066-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 68048989.97
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 45365993.31
+   }
+  ],
+  "closingBalance": 1514698416.14
+ },
+ {
+  "date": "2066-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 64439674.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42959782.68
+   }
+  ],
+  "closingBalance": 1517756088.23
+ },
+ {
+  "date": "2066-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 60612524.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 40408349.41
+   }
+  ],
+  "closingBalance": 1519969461.59
+ },
+ {
+  "date": "2066-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 56685655.57
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 37790437.04
+   }
+  ],
+  "closingBalance": 1521506350.55
+ },
+ {
+  "date": "2066-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 52781703.54
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 35187802.36
+   }
+  ],
+  "closingBalance": 1522557851.25
+ },
+ {
+  "date": "2066-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 49023890.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 32682593.42
+   }
+  ],
+  "closingBalance": 1523332389.38
+ },
+ {
+  "date": "2066-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 45532047.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 30354698.26
+   }
+  ],
+  "closingBalance": 1524049170.14
+ },
+ {
+  "date": "2066-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 42418769.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28279179.75
+   }
+  ],
+  "closingBalance": 1524931313.54
+ },
+ {
+  "date": "2066-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 39785858.21
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 26523905.47
+   }
+  ],
+  "closingBalance": 1526198963.79
+ },
+ {
+  "date": "2066-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 37721199.85
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 25147466.57
+   }
+  ],
+  "closingBalance": 1528062647.63
+ },
+ {
+  "date": "2066-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 36296189.75
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24197459.84
+   }
+  ],
+  "closingBalance": 1530717124.1
+ },
+ {
+  "date": "2066-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 35563774.36
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 23709182.91
+   }
+  ],
+  "closingBalance": 1534335923.75
+ },
+ {
+  "date": "2067-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 35557150.92
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 23704767.28
+   }
+  ],
+  "closingBalance": 1539066721.26
+ },
+ {
+  "date": "2067-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 36289124.31
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 24192749.54
+   }
+  ],
+  "closingBalance": 1545027630.37
+ },
+ {
+  "date": "2067-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 37752090.26
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 25168060.17
+   }
+  ],
+  "closingBalance": 1552304456.87
+ },
+ {
+  "date": "2067-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 39918589.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 26612392.78
+   }
+  ],
+  "closingBalance": 1560948900.43
+ },
+ {
+  "date": "2067-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 42742358.82
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 28494905.88
+   }
+  ],
+  "closingBalance": 1570977661.72
+ },
+ {
+  "date": "2067-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 46159806.46
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 30773204.3
+   }
+  ],
+  "closingBalance": 1582372388.96
+ },
+ {
+  "date": "2067-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 50091821.65
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33394547.77
+   }
+  ],
+  "closingBalance": 1595080388.48
+ },
+ {
+  "date": "2067-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 54445857.8
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 36297238.53
+   }
+  ],
+  "closingBalance": 1609016024.94
+ },
+ {
+  "date": "2067-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 59118222.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 39412148.02
+   }
+  ],
+  "closingBalance": 1624062746.37
+ },
+ {
+  "date": "2067-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 63996526.75
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42664351.17
+   }
+  ],
+  "closingBalance": 1640075683.84
+ },
+ {
+  "date": "2067-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 68962269.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 45974846.12
+   }
+  ],
+  "closingBalance": 1656884791.45
+ },
+ {
+  "date": "2067-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 73893516.51
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 49262344.34
+   }
+  ],
+  "closingBalance": 1674298506.22
+ },
+ {
+  "date": "2068-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 78667680.97
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 52445120.64
+   }
+  ],
+  "closingBalance": 1692107915.86
+ },
+ {
+  "date": "2068-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 83164370.59
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 55442913.73
+   }
+  ],
+  "closingBalance": 1710091422.7
+ },
+ {
+  "date": "2068-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 87268297.31
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 58178864.87
+   }
+  ],
+  "closingBalance": 1728019883.31
+ },
+ {
+  "date": "2068-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 90872213.9
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 60581475.93
+   }
+  ],
+  "closingBalance": 1745662183.93
+ },
+ {
+  "date": "2068-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 93879836.73
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 62586557.82
+   }
+  ],
+  "closingBalance": 1762791183.84
+ },
+ {
+  "date": "2068-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 96208693.09
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 64139128.73
+   }
+  ],
+  "closingBalance": 1779189922.66
+ },
+ {
+  "date": "2068-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 97792812.77
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 65195208.52
+   }
+  ],
+  "closingBalance": 1794657947.88
+ },
+ {
+  "date": "2068-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 98585165.89
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 65723443.92
+   }
+  ],
+  "closingBalance": 1809017578.1
+ },
+ {
+  "date": "2068-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 98559734.9
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 65706489.93
+   }
+  ],
+  "closingBalance": 1822119881.92
+ },
+ {
+  "date": "2068-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 97713102.02
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 65142068.01
+   }
+  ],
+  "closingBalance": 1833850125.09
+ },
+ {
+  "date": "2068-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 96065434.57
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 64043623.05
+   }
+  ],
+  "closingBalance": 1844132426.28
+ },
+ {
+  "date": "2068-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 93660763.5
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 62440509.0
+   }
+  ],
+  "closingBalance": 1852933365.77
+ },
+ {
+  "date": "2069-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 90566472.96
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 60377648.64
+   }
+  ],
+  "closingBalance": 1860264316.67
+ },
+ {
+  "date": "2069-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 86871952.66
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 57914635.1
+   }
+  ],
+  "closingBalance": 1866182312.56
+ },
+ {
+  "date": "2069-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 82686406.47
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 55124270.98
+   }
+  ],
+  "closingBalance": 1870789329.28
+ },
+ {
+  "date": "2069-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 78135858.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 52090572.08
+   }
+  ],
+  "closingBalance": 1874229936.22
+ },
+ {
+  "date": "2069-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 73359443.45
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 48906295.63
+   }
+  ],
+  "closingBalance": 1876687359.52
+ },
+ {
+  "date": "2069-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 68505124.86
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 45670083.24
+   }
+  ],
+  "closingBalance": 1878378087.66
+ },
+ {
+  "date": "2069-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 63725001.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42483334.23
+   }
+  ],
+  "closingBalance": 1879545231.79
+ },
+ {
+  "date": "2069-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 59170415.24
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 39446943.49
+   }
+  ],
+  "closingBalance": 1880450921.79
+ },
+ {
+  "date": "2069-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 54987069.39
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 36658046.26
+   }
+  ],
+  "closingBalance": 1881368067.41
+ },
+ {
+  "date": "2069-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 51310366.57
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 34206911.05
+   }
+  ],
+  "closingBalance": 1882571838.62
+ },
+ {
+  "date": "2069-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 48261165.52
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 32174110.34
+   }
+  ],
+  "closingBalance": 1884331219.08
+ },
+ {
+  "date": "2069-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 45942117.87
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 30628078.58
+   }
+  ],
+  "closingBalance": 1886900961.74
+ },
+ {
+  "date": "2070-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 44434710.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 29623140.09
+   }
+  ],
+  "closingBalance": 1890514231.22
+ },
+ {
+  "date": "2070-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 43797089.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 29198059.42
+   }
+  ],
+  "closingBalance": 1895376157.57
+ },
+ {
+  "date": "2070-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 44062702.91
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 29375135.27
+   }
+  ],
+  "closingBalance": 1901658459.08
+ },
+ {
+  "date": "2070-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 45239745.11
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 30159830.07
+   }
+  ],
+  "closingBalance": 1909495223.14
+ },
+ {
+  "date": "2070-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 47311354.48
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 31540902.99
+   }
+  ],
+  "closingBalance": 1918979871.45
+ },
+ {
+  "date": "2070-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 50236493.71
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 33490995.81
+   }
+  ],
+  "closingBalance": 1930163284.09
+ },
+ {
+  "date": "2070-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 53951414.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 35967609.92
+   }
+  ],
+  "closingBalance": 1943053018.54
+ },
+ {
+  "date": "2070-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 58371613.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 38914408.69
+   }
+  ],
+  "closingBalance": 1957613537.44
+ },
+ {
+  "date": "2070-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 63394172.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42262781.42
+   }
+  ],
+  "closingBalance": 1973767351.0
+ },
+ {
+  "date": "2070-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 68900418.73
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 45933612.49
+   }
+  ],
+  "closingBalance": 1991396984.96
+ },
+ {
+  "date": "2070-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 74758813.68
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 49839209.12
+   }
+  ],
+  "closingBalance": 2010347699.03
+ },
+ {
+  "date": "2070-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 80828029.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 53885352.7
+   }
+  ],
+  "closingBalance": 2030430899.8
+ },
+ {
+  "date": "2071-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 86960173.68
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 57973449.12
+   }
+  ],
+  "closingBalance": 2051428211.4
+ },
+ {
+  "date": "2071-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 93004142.59
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 62002761.73
+   }
+  ],
+  "closingBalance": 2073096182.74
+ },
+ {
+  "date": "2071-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 98809072.09
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 65872714.73
+   }
+  ],
+  "closingBalance": 2095171617.59
+ },
+ {
+  "date": "2071-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 104227882.58
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 69485255.05
+   }
+  ],
+  "closingBalance": 2117377511.34
+ },
+ {
+  "date": "2071-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 109120882.95
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 72747255.3
+   }
+  ],
+  "closingBalance": 2139429562.97
+ },
+ {
+  "date": "2071-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 113359396.91
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 75572931.27
+   }
+  ],
+  "closingBalance": 2161043203.96
+ },
+ {
+  "date": "2071-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 116829351.35
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 77886234.23
+   }
+  ],
+  "closingBalance": 2181941047.62
+ },
+ {
+  "date": "2071-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 119434744.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 79623162.92
+   }
+  ],
+  "closingBalance": 2201860616.18
+ },
+ {
+  "date": "2071-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 121100886.82
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 80733924.55
+   }
+  ],
+  "closingBalance": 2220562152.84
+ },
+ {
+  "date": "2071-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 121777290.4
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 81184860.27
+   }
+  ],
+  "closingBalance": 2237836277.05
+ },
+ {
+  "date": "2071-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 121440060.76
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 80960040.51
+   }
+  ],
+  "closingBalance": 2253511199.7
+ },
+ {
+  "date": "2071-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 120093647.91
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 80062431.94
+   }
+  ],
+  "closingBalance": 2267459186.39
+ },
+ {
+  "date": "2072-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 117771812.57
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 78514541.71
+   }
+  ],
+  "closingBalance": 2279601947.21
+ },
+ {
+  "date": "2072-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 114537685.85
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 76358457.24
+   }
+  ],
+  "closingBalance": 2289914644.35
+ },
+ {
+  "date": "2072-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 110482832.49
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 73655221.66
+   }
+  ],
+  "closingBalance": 2298428246.85
+ },
+ {
+  "date": "2072-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 105725272.37
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 70483514.91
+   }
+  ],
+  "closingBalance": 2305230024.33
+ },
+ {
+  "date": "2072-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 100406469.6
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 66937646.4
+   }
+  ],
+  "closingBalance": 2310462056.02
+ },
+ {
+  "date": "2072-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 94687357.39
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 63124904.93
+   }
+  ],
+  "closingBalance": 2314317731.62
+ },
+ {
+  "date": "2072-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 88743527.28
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 59162351.52
+   }
+  ],
+  "closingBalance": 2317036329.09
+ },
+ {
+  "date": "2072-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 82759765.0
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 55173176.67
+   }
+  ],
+  "closingBalance": 2318895862.26
+ },
+ {
+  "date": "2072-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 76924159.22
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 51282772.81
+   }
+  ],
+  "closingBalance": 2320204487.96
+ },
+ {
+  "date": "2072-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 71422037.81
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 47614691.87
+   }
+  ],
+  "closingBalance": 2321290840.18
+ },
+ {
+  "date": "2072-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 66429996.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 44286664.59
+   }
+  ],
+  "closingBalance": 2322493710.34
+ },
+ {
+  "date": "2072-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 62110279.27
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 41406852.85
+   }
+  ],
+  "closingBalance": 2324151513.9
+ },
+ {
+  "date": "2073-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 58605732.88
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 39070488.58
+   }
+  ],
+  "closingBalance": 2326591973.81
+ },
+ {
+  "date": "2073-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 56035537.67
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 37357025.11
+   }
+  ],
+  "closingBalance": 2330122412.85
+ },
+ {
+  "date": "2073-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 54491838.14
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 36327892.09
+   }
+  ],
+  "closingBalance": 2335020985.33
+ },
+ {
+  "date": "2073-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 54037360.65
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 36024907.1
+   }
+  ],
+  "closingBalance": 2341529101.26
+ },
+ {
+  "date": "2073-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 54704038.07
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 36469358.71
+   }
+  ],
+  "closingBalance": 2349845211.72
+ },
+ {
+  "date": "2073-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 56492612.56
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 37661741.71
+   }
+  ],
+  "closingBalance": 2360120040.94
+ },
+ {
+  "date": "2073-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 59373145.11
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 39582096.74
+   }
+  ],
+  "closingBalance": 2372453276.87
+ },
+ {
+  "date": "2073-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 63286330.75
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 42190887.17
+   }
+  ],
+  "closingBalance": 2386891672.28
+ },
+ {
+  "date": "2073-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 68145501.38
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 45430334.26
+   }
+  ],
+  "closingBalance": 2403428467.43
+ },
+ {
+  "date": "2073-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 73839194.68
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 49226129.79
+   }
+  ],
+  "closingBalance": 2422004023.11
+ },
+ {
+  "date": "2073-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 80234174.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 53489449.42
+   }
+  ],
+  "closingBalance": 2442507548.15
+ },
+ {
+  "date": "2073-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 87178800.84
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 58119200.56
+   }
+  ],
+  "closingBalance": 2464779815.89
+ },
+ {
+  "date": "2074-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 94506677.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 63004451.55
+   }
+  ],
+  "closingBalance": 2488616783.48
+ },
+ {
+  "date": "2074-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 102040504.45
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 68027002.97
+   }
+  ],
+  "closingBalance": 2513774052.33
+ },
+ {
+  "date": "2074-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 109596111.23
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 73064074.15
+   }
+  ],
+  "closingBalance": 2539972130.89
+ },
+ {
+  "date": "2074-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 116986630.33
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 77991086.88
+   }
+  ],
+  "closingBalance": 2566902477.55
+ },
+ {
+  "date": "2074-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 124026797.77
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 82684531.85
+   }
+  ],
+  "closingBalance": 2594234307.33
+ },
+ {
+  "date": "2074-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 130537352.55
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 87024901.7
+   }
+  ],
+  "closingBalance": 2621622138.33
+ },
+ {
+  "date": "2074-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 136349499.71
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 90899666.48
+   }
+  ],
+  "closingBalance": 2648714030.61
+ },
+ {
+  "date": "2074-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 141309381.08
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 94206254.06
+   }
+  ],
+  "closingBalance": 2675160432.86
+ },
+ {
+  "date": "2074-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 145282471.63
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 96854981.09
+   }
+  ],
+  "closingBalance": 2700623501.24
+ },
+ {
+  "date": "2074-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 148157790.8
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 98771860.54
+   }
+  ],
+  "closingBalance": 2724786696.08
+ },
+ {
+  "date": "2074-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 149851789.71
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 99901193.14
+   }
+  ],
+  "closingBalance": 2747364399.71
+ },
+ {
+  "date": "2074-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 150311750.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 100207833.96
+   }
+  ],
+  "closingBalance": 2768111240.38
+ },
+ {
+  "date": "2075-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 149518522.64
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 99679015.09
+   }
+  ],
+  "closingBalance": 2786830760.0
+ },
+ {
+  "date": "2075-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 147488405.5
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 98325603.67
+   }
+  ],
+  "closingBalance": 2803383034.46
+ },
+ {
+  "date": "2075-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 144274023.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 96182682.08
+   }
+  ],
+  "closingBalance": 2817690851.22
+ },
+ {
+  "date": "2075-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 139964034.99
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 93309356.66
+   }
+  ],
+  "closingBalance": 2829744074.1
+ },
+ {
+  "date": "2075-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 134681596.5
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 89787731.0
+   }
+  ],
+  "closingBalance": 2839601881.27
+ },
+ {
+  "date": "2075-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 128581529.03
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 85721019.35
+   }
+  ],
+  "closingBalance": 2847392648.36
+ },
+ {
+  "date": "2075-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 121846233.3
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 81230822.2
+   }
+  ],
+  "closingBalance": 2853311359.35
+ },
+ {
+  "date": "2075-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 114680452.85
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 76453635.23
+   }
+  ],
+  "closingBalance": 2857614556.37
+ },
+ {
+  "date": "2075-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 107305067.13
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 71536711.42
+   }
+  ],
+  "closingBalance": 2860612973.89
+ },
+ {
+  "date": "2075-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 99950157.39
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 66633438.26
+   }
+  ],
+  "closingBalance": 2862662133.26
+ },
+ {
+  "date": "2075-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 92847637.12
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 61898424.75
+   }
+  ],
+  "closingBalance": 2864151287.13
+ },
+ {
+  "date": "2075-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 86223767.94
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 57482511.96
+   }
+  ],
+  "closingBalance": 2865491190.12
+ },
+ {
+  "date": "2076-01-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 80291887.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 53527924.89
+   }
+  ],
+  "closingBalance": 2867101224.84
+ },
+ {
+  "date": "2076-02-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 75245657.73
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 50163771.82
+   }
+  ],
+  "closingBalance": 2869396427.14
+ },
+ {
+  "date": "2076-03-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 71253107.44
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 47502071.63
+   }
+  ],
+  "closingBalance": 2872774931.02
+ },
+ {
+  "date": "2076-04-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 68451678.34
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 45634452.23
+   }
+  ],
+  "closingBalance": 2877606296.85
+ },
+ {
+  "date": "2076-05-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 66944428.18
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 44629618.79
+   }
+  ],
+  "closingBalance": 2884221103.69
+ },
+ {
+  "date": "2076-06-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 66797464.01
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 44531642.67
+   }
+  ],
+  "closingBalance": 2892902087.16
+ },
+ {
+  "date": "2076-07-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 68038614.31
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 45359076.2
+   }
+  ],
+  "closingBalance": 2903876999.52
+ },
+ {
+  "date": "2076-08-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 70657286.72
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 47104857.81
+   }
+  ],
+  "closingBalance": 2917313268.79
+ },
+ {
+  "date": "2076-09-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 74605410.57
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 49736940.38
+   }
+  ],
+  "closingBalance": 2933314446.77
+ },
+ {
+  "date": "2076-10-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 79799331.32
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 53199554.21
+   }
+  ],
+  "closingBalance": 2951918369.42
+ },
+ {
+  "date": "2076-11-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 86122508.48
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 57415005.66
+   }
+  ],
+  "closingBalance": 2973096908.87
+ },
+ {
+  "date": "2076-12-21",
+  "trades": [
+   {
+    "time": "09:35",
+    "symbol": "ES",
+    "period": "5m",
+    "pnl": 93428868.05
+   },
+   {
+    "time": "11:20",
+    "symbol": "NQ",
+    "period": "5m",
+    "pnl": 62285912.03
+   }
+  ],
+  "closingBalance": 2996757175.95
+ }
 ]
