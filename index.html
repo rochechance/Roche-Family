@@ -2733,14 +2733,31 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             overviewView.after(detailView);
             const back = document.getElementById('ov-detail-back');
             if (back) back.style.display = 'none';
-            // Treemap above, table below, both shown
-            if (detailViewToggle) detailViewToggle.style.display = 'none';
-            if (treemapWrapEl && tableWrapEl) {
-                tableWrapEl.before(treemapWrapEl);
-                treemapWrapEl.hidden = false;
-                tableWrapEl.hidden = false;
-                treemapWrapEl.style.marginBottom = '28px';
+            // Click toggle, treemap first and shown by default
+            if (detailViewToggle) {
+                const tmBtn = detailViewToggle.querySelector('[data-detail-mode="treemap"]');
+                const tbBtn = detailViewToggle.querySelector('[data-detail-mode="table"]');
+                if (tmBtn && tbBtn) detailViewToggle.insertBefore(tmBtn, tbBtn);
             }
+            detailDisplayMode = 'treemap';
+            if (detailViewToggle) detailViewToggle.querySelectorAll('.ov-mini-toggle-btn').forEach(b => {
+                const active = b.getAttribute('data-detail-mode') === 'treemap';
+                b.classList.toggle('is-active', active);
+                b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            if (tableWrapEl) tableWrapEl.hidden = true;
+            if (treemapWrapEl) treemapWrapEl.hidden = false;
+            const cont = document.querySelector('.ov-container');
+            if (cont) { cont.style.display = 'block'; cont.style.height = 'auto'; cont.style.flex = 'none'; }
+            overviewView.style.flex = 'none';
+            overviewView.style.height = 'auto';
+            const stage = document.getElementById('chart-stage');
+            if (stage) { stage.style.height = '440px'; stage.style.flex = 'none'; }
+            const wrap = document.querySelector('.ov-chart-stage-wrap');
+            if (wrap) { wrap.style.height = '440px'; wrap.style.flex = 'none'; wrap.style.minHeight = '440px'; }
+            if (typeof resize === 'function') setTimeout(resize, 50);
+            detailView.style.position = 'static';
+            detailView.style.clear = 'both';
             detailView.style.marginTop = '8px';
         } else {
             overviewView.hidden = true;
