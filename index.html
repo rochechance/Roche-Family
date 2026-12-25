@@ -973,10 +973,6 @@
         <div class="header-right">
             <button type="button" class="header-action-btn" data-home="short"><span>Short-Term</span></button>
             <button type="button" class="header-action-btn" data-home="long"><span>Long-Term</span></button>
-            <button type="button" class="header-action-btn" id="ov-letter-btn" aria-haspopup="dialog" aria-controls="ov-letter-drawer">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><polyline points="4,7 12,13 20,7"></polyline></svg>
-                <span>Partner Letter</span>
-            </button>
         </div>
     </div>
 </header>
@@ -1100,24 +1096,7 @@
     <div class="ov-letter-body" id="ov-trace-body"></div>
 </aside>
 
-<!-- Feature 2: Partner Letter Slide-Over Drawer -->
-<div class="ov-drawer-backdrop" id="ov-letter-backdrop"></div>
-<aside class="ov-letter-drawer" id="ov-letter-drawer" role="dialog" aria-modal="true" aria-labelledby="ov-letter-title" aria-hidden="true">
-    <div class="ov-letter-head">
-        <span class="ov-letter-kicker" id="ov-letter-kicker">Partner Memorandum &middot; Private Circulation</span>
-        <button type="button" class="ov-letter-close" id="ov-letter-close" aria-label="Close partner letter">&times;</button>
-    </div>
-    <div class="ov-letter-tabs" id="ov-letter-tabs" role="tablist" aria-label="Partner Memorandum Sections">
-        <button type="button" class="ov-letter-tab is-active" role="tab" data-letter-tab="letter" aria-selected="true">Letter</button>
-        <button type="button" class="ov-letter-tab" role="tab" data-letter-tab="governance" aria-selected="false">Governance &amp; Risk</button>
-        <button type="button" class="ov-letter-tab" role="tab" data-letter-tab="ledger" aria-selected="false">Ledger</button>
-    </div>
-    <div class="ov-letter-body">
-        <div class="ov-letter-panel" id="ov-letter-panel-letter"></div>
-        <div class="ov-letter-panel" id="ov-letter-panel-governance" hidden></div>
-        <div class="ov-letter-panel" id="ov-letter-panel-ledger" hidden></div>
-    </div>
-</aside>
+
 
 <script>
 // =========================================================================
@@ -1171,43 +1150,7 @@ const DEFAULT_PORTFOLIO_META = {
     ]
 };
 
-const DEFAULT_PARTNER_MEMORANDUM = {
-    kicker: "Partner Memorandum · Private Ledger",
-    tabs: { letter: "Letter", governance: "Governance & Risk" },
-    letter: {
-        date: "2026 Annual Letter",
-        title: "Compounding Permanent Capital.",
-        salutation: "Dear Partners,",
-        intro: "Chance Roche & Family operates on a simple permanent-capital discipline: channel monthly surplus cash flow into irreplaceable productive businesses and hold through cycles without forced selling.",
-        quote: "“Volatility is not the enemy of permanent capital; permanent impairment is. Our discipline is measured in decades, audited every second.”",
-        pillars: [
-            { heading: "I. Monthly Capital Deployment", body: "Monthly surplus cash is transferred into the brokerage account and deployed into high-conviction productive assets." },
-            { heading: "II. Buy-and-Hold Compounding", body: "Positions are underwritten for multi-year ownership, minimizing turnover, friction, and emotional trading." },
-            { heading: "III. Cash-Flow & Return Separation", body: "New monthly principal is separated from market appreciation so true compounding skill remains transparent." }
-        ],
-        closing: "Holdings, geographic exposure, and deposit-adjusted returns are aggregated automatically from a single minimal ledger.",
-        signoffName: "Managing Partners",
-        signoffRole: "Chance Roche & Family · Investment Committee"
-    },
-    governance: {
-        date: "Institutional Charter · Risk Framework",
-        title: "Governance & Capital Safeguards",
-        intro: "Operating rules designed to protect permanent capital, avoid forced liquidation, and keep portfolio accounting effortless.",
-        metrics: [
-            { key: "Turnover Policy", value: "Buy & Hold", note: "Long-term compounding horizon" },
-            { key: "Net Portfolio Leverage", value: "0.00x", note: "Unencumbered capital base" },
-            { key: "Return Basis", value: "TWR (Dietz)", note: "Deposits excluded from returns" },
-            { key: "Reporting Currency", value: CURRENCY_CODE, note: "Unified base currency" },
-            { key: "Update Cadence", value: "Monthly", note: "Actual + next-month target" },
-            { key: "Asset Classes", value: "4 Buckets", note: "Equities, Bonds, RE, Infra" }
-        ],
-        pillars: [
-            { heading: "Zero Margin Debt", body: "All positions are funded strictly from earned cash flow and reinvested dividends with zero margin borrowing." },
-            { heading: "Principal vs. Gain Clarity", body: "Monthly deposits are logged explicitly so cumulative principal and net market gains are never conflated." },
-            { heading: "Single Source of Truth", body: "Asset-class cards, country exposure maps, and position weights are derived automatically from HOLDINGS_LIST." }
-        ]
-    }
-};
+
 
 function parseData() {
     const rawCsv = typeof NAV_HISTORY !== 'undefined' ? NAV_HISTORY : '';
@@ -2870,23 +2813,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     // ---------------------------------------------------------------------
     // Feature 2: Partner Letter Slide-Over Drawer
     // ---------------------------------------------------------------------
-    const letterBtn = document.getElementById('ov-letter-btn');
-    const letterDrawer = document.getElementById('ov-letter-drawer');
-    const letterBackdrop = document.getElementById('ov-letter-backdrop');
-    const letterClose = document.getElementById('ov-letter-close');
-
-    function openLetterDrawer() {
-        if (!letterDrawer || !letterBackdrop) return;
-        letterDrawer.classList.add('open');
-        letterBackdrop.classList.add('open');
-        letterDrawer.setAttribute('aria-hidden', 'false');
-    }
-    function closeLetterDrawer() {
-        if (!letterDrawer || !letterBackdrop) return;
-        letterDrawer.classList.remove('open');
-        letterBackdrop.classList.remove('open');
-        letterDrawer.setAttribute('aria-hidden', 'true');
-    }
+    function closeLetterDrawer() {}
     const brandHome = document.getElementById('ov-brand-home');
 
     // ---------------------------------------------------------------------
@@ -2959,167 +2886,6 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     // Initial sync immediately
     const liveInitialTotal = typeof getTargetPriceAt === 'function' ? getTargetPriceAt(simNow()) : cfg.totalMarketValue;
     window.__syncLivePortfolioValues(liveInitialTotal, computeCurrentRate());
-
-    // ---------------------------------------------------------------------
-    // Feature 1 (New): Partner Letter Tabs (Letter | Governance & Risk)
-    // ---------------------------------------------------------------------
-    const letterTabs = document.getElementById('ov-letter-tabs');
-    const letterPanelLetter = document.getElementById('ov-letter-panel-letter');
-    const letterPanelGov = document.getElementById('ov-letter-panel-governance');
-    const letterPanelLedger = document.getElementById('ov-letter-panel-ledger');
-    const letterKickerEl = document.getElementById('ov-letter-kicker');
-    (function renderPartnerMemorandum() {
-        const memo = typeof PARTNER_MEMORANDUM_CONTENT !== 'undefined' ? PARTNER_MEMORANDUM_CONTENT : DEFAULT_PARTNER_MEMORANDUM;
-        if (!memo) return;
-        if (letterKickerEl && memo.kicker) letterKickerEl.textContent = memo.kicker;
-        if (letterTabs && memo.tabs) {
-            const tabL = letterTabs.querySelector('[data-letter-tab="letter"]');
-            const tabG = letterTabs.querySelector('[data-letter-tab="governance"]');
-            if (tabL && memo.tabs.letter) tabL.textContent = memo.tabs.letter;
-            if (tabG && memo.tabs.governance) tabG.textContent = memo.tabs.governance;
-        }
-        if (letterPanelLetter && memo.letter) {
-            const L = memo.letter;
-            const pillarsHtml = (L.pillars || []).map(p =>
-                `<div class="ov-letter-pillar"><strong>${escapeHtml(p.heading)}</strong> &mdash; ${escapeHtml(p.body)}</div>`
-            ).join('');
-            letterPanelLetter.innerHTML = `
-                <div class="ov-letter-date">${escapeHtml(L.date)}</div>
-                <h2 class="ov-letter-title font-display" id="ov-letter-title">${escapeHtml(L.title)}</h2>
-                <p>${escapeHtml(L.salutation)}</p>
-                <p>${escapeHtml(L.intro)}</p>
-                <blockquote class="ov-letter-quote">${escapeHtml(L.quote)}</blockquote>
-                <div class="ov-letter-pillars">${pillarsHtml}</div>
-                <p>${escapeHtml(L.closing)}</p>
-                <div class="ov-letter-sign">
-                    ${escapeHtml(L.signoffName)}
-                    <span>${escapeHtml(L.signoffRole)}</span>
-                </div>
-            `;
-        }
-        if (letterPanelGov && memo.governance) {
-            const G = memo.governance;
-            const metricsHtml = (G.metrics || []).map(m => `
-                <div class="ov-gov-item">
-                    <span class="ov-gov-k">${escapeHtml(m.key)}</span>
-                    <span class="ov-gov-v font-mono">${escapeHtml(m.value)}</span>
-                    <span class="ov-gov-note">${escapeHtml(m.note)}</span>
-                </div>
-            `).join('');
-            const pillarsHtml = (G.pillars || []).map(p =>
-                `<div class="ov-letter-pillar"><strong>${escapeHtml(p.heading)}</strong> &mdash; ${escapeHtml(p.body)}</div>`
-            ).join('');
-            letterPanelGov.innerHTML = `
-                <div class="ov-letter-date">${escapeHtml(G.date)}</div>
-                <h2 class="ov-letter-title font-display">${escapeHtml(G.title)}</h2>
-                <p>${escapeHtml(G.intro)}</p>
-                <div class="ov-gov-grid">${metricsHtml}</div>
-                <div class="ov-letter-pillars">${pillarsHtml}</div>
-            `;
-        }
-    })();
-
-    (function renderGlobalLedgerPanel() {
-        if (!letterPanelLedger) return;
-        const txs = (typeof ALL_TRANSACTIONS !== 'undefined' && Array.isArray(ALL_TRANSACTIONS)) ? ALL_TRANSACTIONS : [];
-        if (txs.length === 0) {
-            letterPanelLedger.innerHTML = '<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>No transactions recorded in ledger.js yet.</p>';
-            return;
-        }
-        const totalDeposits = txs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
-        const totalBuys = txs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
-        const rowsHtml = [...txs].reverse().map(t => {
-            const badgeCls = t.type === 'buy' ? 'is-buy' : (t.type === 'deposit' ? 'is-deposit' : (t.type === 'sell' ? 'is-sell' : ''));
-            const shStr = t.shares > 0 ? t.shares.toLocaleString('en-US', { maximumFractionDigits: 4 }) : '&mdash;';
-            return `
-                <tr>
-                    <td class="font-mono">${escapeHtml(t.date)}</td>
-                    <td><span class="ov-tx-badge ${badgeCls}">${escapeHtml(t.rawType)}</span></td>
-                    <td class="font-mono">${escapeHtml(t.ticker)}</td>
-                    <td class="is-num font-mono">${fmtMoney(t.amount)}</td>
-                    <td class="is-num font-mono">${shStr}</td>
-                    <td>${escapeHtml(t.note || '—')}</td>
-                </tr>
-            `;
-        }).join('');
-        letterPanelLedger.innerHTML = `
-            <div class="ov-letter-date">Append-Only Event Ledger &middot; ${txs.length} Entries</div>
-            <h2 class="ov-letter-title font-display">Full Capital &amp; Trade History</h2>
-            <div class="ov-gov-grid" style="margin-bottom:14px;">
-                <div class="ov-gov-item">
-                    <span class="ov-gov-k">Cumulative Deposits</span>
-                    <span class="ov-gov-v font-mono">${fmtMoney(totalDeposits)}</span>
-                    <span class="ov-gov-note">Total cash transferred in</span>
-                </div>
-                <div class="ov-gov-item">
-                    <span class="ov-gov-k">Total Deployed</span>
-                    <span class="ov-gov-v font-mono">${fmtMoney(totalBuys)}</span>
-                    <span class="ov-gov-note">Gross capital invested</span>
-                </div>
-            </div>
-            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Yearly Summary</h3>
-            <table class="ov-ledger-table" style="margin-top:0;margin-bottom:18px;">
-                <thead>
-                    <tr>
-                        <th>Year</th>
-                        <th class="is-num">Deposits</th>
-                        <th class="is-num">Deployed</th>
-                        <th class="is-num">Dividends</th>
-                        <th class="is-num">Year-End NAV</th>
-                        <th class="is-num">Annual TWR</th>
-                    </tr>
-                </thead>
-                <tbody>${(() => {
-                    const yearsSet = new Set();
-                    txs.forEach(t => yearsSet.add(t.date.slice(0, 4)));
-                    if (typeof FULL_DATA !== 'undefined') FULL_DATA.forEach(d => yearsSet.add(String(d.year)));
-                    const years = Array.from(yearsSet).filter(y => y.length === 4).sort().reverse();
-                    const nowTs = simNow();
-                    const dataStart = (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0) ? FULL_DATA[0].timestamp : 0;
-                    return years.map(yrStr => {
-                        const yNum = parseInt(yrStr, 10);
-                        const yTxs = txs.filter(t => t.date.startsWith(yrStr));
-                        const yDep = yTxs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
-                        const yBuy = yTxs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
-                        const yDiv = yTxs.filter(t => t.type === 'dividend').reduce((s, t) => s + t.amount, 0);
-                        const yStart = Math.max(dataStart, new Date(yNum, 0, 1).getTime());
-                        const yEnd = Math.min(nowTs, new Date(yNum + 1, 0, 1).getTime());
-                        let navStr = '&mdash;', twrStr = '&mdash;', twrCls = '';
-                        if (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0 && yEnd > yStart) {
-                            const endVal = getTargetPriceAt(yEnd);
-                            const yrRet = getDepositAdjustedReturn(yStart, yEnd);
-                            const pct = yrRet.twr * 100;
-                            navStr = fmtMoney(endVal);
-                            twrStr = `${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%`;
-                            twrCls = pct >= 0 ? 'ov-ret-pos' : 'ov-ret-neg';
-                        }
-                        return `<tr>
-                            <td class="font-mono">${escapeHtml(yrStr)}</td>
-                            <td class="is-num font-mono">${fmtMoney(yDep)}</td>
-                            <td class="is-num font-mono">${fmtMoney(yBuy)}</td>
-                            <td class="is-num font-mono">${fmtMoney(yDiv)}</td>
-                            <td class="is-num font-mono">${navStr}</td>
-                            <td class="is-num font-mono ${twrCls}">${twrStr}</td>
-                        </tr>`;
-                    }).join('');
-                })()}</tbody>
-            </table>
-            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Chronological Transactions</h3>
-            <table class="ov-ledger-table" style="margin-top:0;">
-                <thead>
-                    <tr>
-                        <th>Date</th>
-                        <th>Type</th>
-                        <th>Asset</th>
-                        <th class="is-num">Amount (${escapeHtml(cfg.currency)})</th>
-                        <th class="is-num">Shares</th>
-                        <th>Note</th>
-                    </tr>
-                </thead>
-                <tbody>${rowsHtml}</tbody>
-            </table>
-        `;
-    })();
 
     const traceDrawer = document.getElementById('ov-trace-drawer');
     const traceBackdrop = document.getElementById('ov-trace-backdrop');
@@ -3225,31 +2991,6 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
         traceBackdrop.classList.add('open');
         traceDrawer.setAttribute('aria-hidden', 'false');
     };
-    let activeLetterTab = 'letter';
-
-    function setLetterTab(tabName, updateHash) {
-        activeLetterTab = (tabName === 'governance' || tabName === 'ledger') ? tabName : 'letter';
-        if (letterTabs) {
-            letterTabs.querySelectorAll('.ov-letter-tab[data-letter-tab]').forEach(t => {
-                const active = t.getAttribute('data-letter-tab') === activeLetterTab;
-                t.classList.toggle('is-active', active);
-                t.setAttribute('aria-selected', active ? 'true' : 'false');
-            });
-        }
-        if (letterPanelLetter) letterPanelLetter.hidden = (activeLetterTab !== 'letter');
-        if (letterPanelGov) letterPanelGov.hidden = (activeLetterTab !== 'governance');
-        if (letterPanelLedger) letterPanelLedger.hidden = (activeLetterTab !== 'ledger');
-        if (updateHash && letterDrawer && letterDrawer.classList.contains('open')) {
-            setRouteHash(activeLetterTab === 'governance' ? '#/letter/governance' : '#/letter');
-        }
-    }
-    if (letterTabs) {
-        letterTabs.querySelectorAll('.ov-letter-tab[data-letter-tab]').forEach(tab => {
-            tab.addEventListener('click', () => setLetterTab(tab.getAttribute('data-letter-tab'), true));
-        });
-    }
-
-    // ---------------------------------------------------------------------
     // Feature 6 (New): Shareable Hash Routing & Browser Back/Forward Support
     // Routes: #/ (overview), #/nav, #/equities, #/fixed_income, #/real_estate, #/infrastructure, #/letter, #/letter/governance
     // ---------------------------------------------------------------------
@@ -3268,18 +3009,6 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             setRouteHash('#/');
         });
     }
-    if (letterBtn) {
-        letterBtn.addEventListener('click', () => {
-            openLetterDrawer();
-            setRouteHash(activeLetterTab === 'governance' ? '#/letter/governance' : '#/letter');
-        });
-    }
-    const handleCloseLetter = () => {
-        closeLetterDrawer();
-        if (window.location.hash.startsWith('#/letter')) setRouteHash('#/');
-    };
-    if (letterClose) letterClose.addEventListener('click', handleCloseLetter);
-    if (letterBackdrop) letterBackdrop.addEventListener('click', handleCloseLetter);
     if (brandHome) {
         brandHome.addEventListener('click', () => {
             closeLetterDrawer();
@@ -3398,7 +3127,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
         .flatMap(r=>(r.trades&&r.trades.length?r.trades:[{symbol:'Initial funding',pnl:r.closingBalance}])
           .map((t,i,a)=>`<tr><td>${esc(r.date)} ${esc(t.time||'')}</td><td>${esc(t.symbol)} ${esc(t.period||'')}</td>
             <td class="is-num ${cls(t.pnl)}">${sg(t.pnl)}</td>
-            <td class="is-num">${mo(r.closingBalance-a.slice(i+1).reduce((s,x)=>s+(+x.pnl||0),0))}</td></tr>`)).join('')
+            <td class="is-num">${mo((r.retainedPrincipal||r.closingBalance)-a.slice(i+1).reduce((s,x)=>s+(+x.pnl||0),0))}</td></tr>`)).join('')
         ||'<tr><td colspan="4">No records yet.</td></tr>')],
     '#/short-term/monthly-report':['short','SHORT-TERM INVESTMENT','Monthly Report',S=>
       tbl(['','!USD'],[...S.monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(r=>
@@ -3431,13 +3160,16 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
       let inflow=0,bought=0;const shares={};
       for(const r of S.cash){inflow+=+r.cashInflow||0;
         for(const i of r.items||[]){shares[i.ticker]=(shares[i.ticker]||0)+(+i.shares||0);bought+=+i.amount||0;}}
-      const cash=inflow-bought;
-      const total=cash+Object.entries(shares).reduce((s,[t,q])=>s+q*(+S.prices[t]||0),0);
-      const un=total-cash-bought;
+      const hs=(typeof PORTFOLIO_HOLDINGS!=='undefined'?PORTFOLIO_HOLDINGS:[]);
+      const cashH=hs.find(h=>/Cash/.test(h.name||''));
+      const cash=cashH?+cashH.value:inflow-bought;
+      const inv=hs.filter(h=>h!==cashH).reduce((a,h)=>a+(+h.value||0),0);
+      const total=cash+inv;
+      const un=total-cash-(hs.filter(h=>h!==cashH).reduce((a,h)=>a+(+h.cost||0),0)||bought);
       return tbl(['','!USD'],
         `<tr><td><strong>Balance Sheet — Assets</strong></td><td class="is-num"></td></tr>
          <tr><td>Cash and Cash Equivalents</td><td class="is-num">${mo(cash)}</td></tr>
-         <tr><td>Investments, at Cost</td><td class="is-num">${mo(bought)}</td></tr>
+         <tr><td>Investments, at Cost</td><td class="is-num">${mo(hs.filter(h=>h!==cashH).reduce((a,h)=>a+(+h.cost||0),0)||bought)}</td></tr>
          <tr><td>Unrealized Appreciation / (Depreciation)</td><td class="is-num ${cls(un)}">${sg(un)}</td></tr>
          <tr><td><strong>Total Assets</strong></td><td class="is-num"><strong>${mo(total)}</strong></td></tr>
          <tr><td><strong>Liabilities and Equity</strong></td><td class="is-num"></td></tr>
@@ -3464,7 +3196,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
       const cont=document.querySelector('.ov-container');if(cont)cont.style.display='none';
       document.getElementById('ov-detail-view').hidden=true;
       if(top)top.classList.add('is-detail-open');
-      document.getElementById('splice-eyebrow').textContent=p[1];
+      document.getElementById('splice-eyebrow').style.display='none';
       document.getElementById('splice-title').innerHTML=p[2];
       document.getElementById('splice-nav').innerHTML=SUB[p[0]]
         .map(([l,h])=>`<button type="button" class="ov-mini-toggle-btn${h===location.hash?' is-active':''}" data-go="${h}">${l}</button>`)
