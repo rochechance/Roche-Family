@@ -190,7 +190,7 @@ function home(kind){
     total:{route:'#/',eye:'Total Market Value',fn:totalAt,base:2e8,
       kpis:()=>[['Since Inception',sg(totalAt(now)-2e8),((totalAt(now)/2e8-1)*100).toFixed(2)+'%',pc(totalAt(now)-2e8)],
                 ['Short-Term',mo(shortAt(now)),'doubling cycle',''],['Long-Term',mo(longAt(now)),'VT 50% · six companies 50%','']],
-      from:start,to:cycleEnd,note:'Short-term retained principal compounds through the calendar-month cycle; long-term is marked to daily closing prices.'},
+      from:start,to:cycleEnd,note:''},
     short:{route:'#/short-term',eye:'Short-Term Investment',fn:shortAt,base:+m.retainedPrincipal,
       kpis:()=>[['Since Inception',sg(shortAt(now)-m.retainedPrincipal),((shortAt(now)/m.retainedPrincipal-1)*100).toFixed(2)+'%',pc(shortAt(now)-m.retainedPrincipal)],
                 ['Cycle Target',mo(m.retainedPrincipal*2),new Date(cycleEnd).toISOString().slice(0,10),''],
@@ -209,7 +209,7 @@ function home(kind){
       <div class="kpis">${cfg.kpis().map(([k,val,sub,cls])=>`<div class="kpi"><span class="kpi-k">${k}</span>
         <div class="kpi-vrow"><span class="kpi-v ${cls}">${val}</span><span class="kpi-sub">${sub}</span></div></div>`).join('')}</div></div>
     <div class="chart-wrap"><canvas id="chart"></canvas><div class="tip" id="tip"></div></div>
-    <div class="note">${cfg.note}</div>`;
+    ${cfg.note?`<div class="note">${cfg.note}</div>`:''}`;
   const tick=()=>{$('big').textContent=mo(cfg.fn(Date.now()));};
   tick();clearInterval(timer);timer=setInterval(tick,100);
   const N=140;chartPts=Array.from({length:N+1},(_,i)=>{const t=cfg.from+(cfg.to-cfg.from)*i/N;return[t,cfg.fn(t)];});
