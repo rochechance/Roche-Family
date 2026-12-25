@@ -2754,13 +2754,13 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             overviewView.style.flex = 'none';
             overviewView.style.height = 'auto';
             const stage = document.getElementById('chart-stage');
-            const chartH = 'max(380px, calc(100dvh - 300px))';
+            const chartH = 'max(380px, calc(100dvh - 210px))';
             if (stage) { stage.style.height = chartH; stage.style.flex = 'none'; }
             const wrap = document.querySelector('.ov-chart-stage-wrap');
             if (wrap) { wrap.style.height = chartH; wrap.style.flex = 'none'; wrap.style.minHeight = '380px'; }
             // toggle on the right, no rule under it; holdings start on second screen
             const nav = detailView.querySelector('.ov-detail-nav');
-            if (nav) { nav.style.justifyContent = 'flex-end'; nav.style.margin = '28px 0 14px'; }
+            if (nav) { nav.style.justifyContent = 'flex-end'; nav.style.margin = '40px 0 14px'; }
             if (treemapWrapEl) { treemapWrapEl.style.borderTop = 'none'; treemapWrapEl.style.paddingTop = '0'; }
             if (tableWrapEl) tableWrapEl.style.borderTop = 'none';
             if (typeof resize === 'function') setTimeout(resize, 50);
