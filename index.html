@@ -2733,11 +2733,20 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             overviewView.after(detailView);
             const back = document.getElementById('ov-detail-back');
             if (back) back.style.display = 'none';
+            // Treemap above, table below, both shown
+            if (detailViewToggle) detailViewToggle.style.display = 'none';
+            if (treemapWrapEl && tableWrapEl) {
+                tableWrapEl.before(treemapWrapEl);
+                treemapWrapEl.hidden = false;
+                tableWrapEl.hidden = false;
+                treemapWrapEl.style.marginBottom = '28px';
+            }
             detailView.style.marginTop = '8px';
         } else {
             overviewView.hidden = true;
         }
         detailView.hidden = false;
+        if (embedded) renderTreemap();
         if (topScreenEl) topScreenEl.classList.add('is-detail-open');
         document.body.classList.add('is-detail-open');
         if (!embedded) window.scrollTo({ top: 0, behavior: 'smooth' });
