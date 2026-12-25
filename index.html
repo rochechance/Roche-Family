@@ -971,13 +971,8 @@
     <div class="header-inner">
         <div class="brand font-display" id="ov-brand-home" title="Return to Portfolio Overview">Chance Roche &amp; Family</div>
         <div class="header-right">
-            <button type="button" class="header-action-btn" data-home="total"><span>Overview</span></button>
             <button type="button" class="header-action-btn" data-home="short"><span>Short-Term</span></button>
             <button type="button" class="header-action-btn" data-home="long"><span>Long-Term</span></button>
-            <button type="button" class="header-action-btn" id="ov-equities-btn" aria-label="View Equities holdings">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-                <span>Equities</span>
-            </button>
             <button type="button" class="header-action-btn" id="ov-letter-btn" aria-haspopup="dialog" aria-controls="ov-letter-drawer">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><polyline points="4,7 12,13 20,7"></polyline></svg>
                 <span>Partner Letter</span>
@@ -2609,20 +2604,17 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
         const hasLedgerData = rawRows.some(r => r.costBasis > 0 || r.buyCount > 0);
         const columns = hasLedgerData ? [
             { key: 'name', label: holdingsGroup.entityColLabel || 'Holding', isNum: false },
-            { key: 'ticker', label: 'Ticker', isNum: false },
             { key: 'value', label: `Value (${cfg.currency})`, isNum: true },
             { key: 'costBasis', label: `Cost (${cfg.currency})`, isNum: true },
             { key: 'avgCost', label: 'Avg Cost', isNum: true },
             { key: 'buyCount', label: 'Buys', isNum: true },
             { key: 'returnPct', label: 'Return', isNum: true },
             { key: 'weightPct', label: holdingsGroup.weightColLabel || 'Weight', isNum: true },
-            { key: 'country', label: `Country (${distinctCountries})`, isNum: false }
         ] : [
             { key: 'name', label: holdingsGroup.entityColLabel || 'Holding', isNum: false },
             { key: 'value', label: `Value (${cfg.currency})`, isNum: true },
             { key: 'sector', label: `${holdingsGroup.categoryColLabel || 'Sector'} (${distinctSectors})`, isNum: false },
             { key: 'weightPct', label: holdingsGroup.weightColLabel || 'Weight', isNum: true },
-            { key: 'country', label: `Country (${distinctCountries})`, isNum: false }
         ];
 
         tableHead.innerHTML = `<tr>${columns.map(col => {
@@ -2673,14 +2665,12 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                 return `
                     <tr${clickableCls}>
                         <td class="ov-td-name">${escapeHtml(row.name)}${hint}</td>
-                        <td class="font-mono" style="color:var(--ink-muted);font-size:12px;">${escapeHtml(row.ticker || '—')}</td>
                         <td class="ov-td-val is-num font-mono">${fmtMoney(row.value)}</td>
                         <td class="is-num font-mono">${row.costBasis > 0 ? fmtMoney(row.costBasis) : '&mdash;'}</td>
                         <td class="is-num font-mono">${avgStr}</td>
                         <td class="is-num font-mono">${row.buyCount > 0 ? row.buyCount : '&mdash;'}</td>
                         <td class="is-num font-mono">${retStr}</td>
                         <td class="ov-td-weight is-num font-mono">${Number(row.weightPct).toFixed(2)}%</td>
-                        <td class="ov-td-country">${escapeHtml(row.country)}</td>
                     </tr>
                 `;
             }
@@ -2690,7 +2680,6 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                     <td class="ov-td-val is-num font-mono">${fmtMoney(row.value)}</td>
                     <td class="ov-td-sector">${escapeHtml(row.sector)}</td>
                     <td class="ov-td-weight is-num font-mono">${Number(row.weightPct).toFixed(2)}%</td>
-                    <td class="ov-td-country">${escapeHtml(row.country)}</td>
                 </tr>
             `;
         }).join('');
