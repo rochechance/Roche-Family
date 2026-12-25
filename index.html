@@ -3363,6 +3363,10 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     const fit=()=>{const hh=(document.querySelector('header')||{}).offsetHeight||44;
       ov.style.display='flex';ov.style.flexDirection='column';
       ov.style.height=(window.innerHeight-hh-56)+'px';
+      const sec=document.querySelector('.portfolio-section');
+      if(sec){sec.style.height=(window.innerHeight-hh)+'px';sec.style.flex='none';}
+      const cont=document.querySelector('.ov-container');
+      if(cont){cont.style.height='100%';}
       const wrap=document.querySelector('.ov-chart-stage-wrap');
       if(wrap){wrap.style.flex='1';wrap.style.minHeight='0';}
       const stage=document.getElementById('chart-stage');
@@ -3370,7 +3374,9 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
       if(typeof resize==='function')resize();};
     fit();addEventListener('resize',fit);
     row.style.cssText='display:flex;justify-content:flex-end;gap:14px;margin:24px 0 14px;min-height:calc(100dvh - 80px);align-items:flex-start';
-    ov.after(row);
+    const top=document.querySelector('.top-screen');
+    if(top){top.style.height='auto';top.style.overflow='visible';top.after(row);}else ov.after(row);
+    row.style.padding='0 24px';
     row.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{ location.hash=b.dataset.go; }));
   }
   const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
