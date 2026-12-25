@@ -1178,7 +1178,7 @@ const DEFAULT_PARTNER_MEMORANDUM = {
         date: "2026 Annual Letter",
         title: "Compounding Permanent Capital.",
         salutation: "Dear Partners,",
-        intro: "Chance Roche &amp; Family operates on a simple permanent-capital discipline: channel monthly surplus cash flow into irreplaceable productive businesses and hold through cycles without forced selling.",
+        intro: "Chance Roche & Family operates on a simple permanent-capital discipline: channel monthly surplus cash flow into irreplaceable productive businesses and hold through cycles without forced selling.",
         quote: "“Volatility is not the enemy of permanent capital; permanent impairment is. Our discipline is measured in decades, audited every second.”",
         pillars: [
             { heading: "I. Monthly Capital Deployment", body: "Monthly surplus cash is transferred into the brokerage account and deployed into high-conviction productive assets." },
@@ -1187,7 +1187,7 @@ const DEFAULT_PARTNER_MEMORANDUM = {
         ],
         closing: "Holdings, geographic exposure, and deposit-adjusted returns are aggregated automatically from a single minimal ledger.",
         signoffName: "Managing Partners",
-        signoffRole: "Chance Roche &amp; Family · Investment Committee"
+        signoffRole: "Chance Roche & Family · Investment Committee"
     },
     governance: {
         date: "Institutional Charter · Risk Framework",
@@ -2021,6 +2021,7 @@ function draw() {
     const labelStep = Math.max(1, densityStep, widthStep);
     const startOffset = Math.min(Math.floor(labelStep / 2), Math.ceil(Math.max(0, (sampleDateW - candleW) / 2) / candleSpace));
     let lastLabelRight = -Infinity;
+    let lastLabelText = '';
     
     visibleCandles.forEach((c, i) => {
         if ((i - startOffset) < 0 || (i - startOffset) % labelStep !== 0) return;
@@ -2048,6 +2049,8 @@ function draw() {
         }
 
         if (leftEdge < lastLabelRight + 16) return;
+        if (dateStr === lastLabelText) return;
+        lastLabelText = dateStr;
         lastLabelRight = rightEdge;
 
         ctx.beginPath();
@@ -2118,67 +2121,6 @@ function draw() {
             ctx.lineJoin = 'round';
             ctx.lineCap = 'round';
             ctx.stroke();
-
-            // Stepped dashed Cumulative Principal line (本金线)
-            if (principalSeries && principalSeries.length === visibleCandles.length) {
-                const pPts = [];
-                const p0Val = getCumulativePrincipalAt(visibleCandles[0].time);
-                const p0Y = margin.top + chartH - (p0Val - yMin) / (yMax - yMin) * chartH;
-                pPts.push({ x: margin.left, y: p0Y, val: p0Val });
-                visibleCandles.forEach((c, i) => {
-                    const x = i === visibleCandles.length - 1
-                        ? margin.left + plotW
-                        : margin.left + (i + 1) * candleSpace;
-                    const pVal = principalSeries[i];
-                    const y = margin.top + chartH - (pVal - yMin) / (yMax - yMin) * chartH;
-                    pPts.push({ x, y, val: pVal });
-                });
-
-                ctx.save();
-                ctx.beginPath();
-                ctx.moveTo(pPts[0].x, pPts[0].y);
-                for (let i = 1; i < pPts.length; i++) {
-                    // Horizontal step then vertical jump for discrete deposits
-                    ctx.lineTo(pPts[i].x, pPts[i - 1].y);
-                    ctx.lineTo(pPts[i].x, pPts[i].y);
-                }
-                ctx.strokeStyle = 'rgba(154, 125, 63, 0.88)';
-                ctx.lineWidth = 1.6;
-                ctx.setLineDash([]);
-                ctx.stroke();
-                ctx.setLineDash([]);
-
-                // Subtle inline legend at top-left of curve plot
-                const legX = margin.left + 8;
-                const legY = margin.top + 10;
-                ctx.font = '11px "Roboto", sans-serif';
-                ctx.textAlign = 'left';
-                ctx.textBaseline = 'middle';
-                // Total Assets legend
-                ctx.strokeStyle = '#2c3a30';
-                ctx.lineWidth = 2;
-                ctx.beginPath();
-                ctx.moveTo(legX, legY);
-                ctx.lineTo(legX + 16, legY);
-                ctx.stroke();
-                ctx.fillStyle = 'rgba(44, 58, 48, 0.85)';
-                ctx.fillText('Total Assets', legX + 22, legY);
-                // Principal legend
-                const leg2X = legX + 98;
-                ctx.strokeStyle = 'rgba(154, 125, 63, 0.9)';
-                ctx.lineWidth = 1.6;
-                ctx.setLineDash([]);
-                ctx.beginPath();
-                ctx.moveTo(leg2X, legY);
-                ctx.lineTo(leg2X + 16, legY);
-                ctx.stroke();
-                ctx.setLineDash([]);
-                ctx.fillStyle = 'rgba(111, 88, 38, 0.9)';
-                const lastPVal = pPts[pPts.length - 1].val;
-                ctx.fillText(`Principal (${formatAxisValue(lastPVal, yScale.step, true)})`, leg2X + 22, legY);
-                ctx.restore();
-            }
-
 
         }
     } else {
