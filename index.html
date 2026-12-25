@@ -2759,7 +2759,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                 const hh = header ? header.offsetHeight : 44;
                 overviewView.style.display = 'flex';
                 overviewView.style.flexDirection = 'column';
-                overviewView.style.height = (window.innerHeight - hh) + 'px';
+                overviewView.style.height = (window.innerHeight - hh - 56) + 'px';
                 const wrap = document.querySelector('.ov-chart-stage-wrap');
                 if (wrap) { wrap.style.flex = '1'; wrap.style.minHeight = '0'; wrap.style.height = 'auto'; }
                 const stage = document.getElementById('chart-stage');
