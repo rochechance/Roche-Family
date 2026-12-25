@@ -56,7 +56,7 @@ tbody td:first-child{padding-left:0}tbody td:last-child{padding-right:0}
 tbody tr.click{cursor:pointer}tbody tr:hover{background:rgba(44,58,48,.025)}
 tr.tt td{font-weight:600;border-bottom:none;padding-top:18px}
 tr.sh td{font-weight:600;padding-top:28px;border-bottom:none;letter-spacing:.06em;text-transform:uppercase;font-size:11px;color:var(--deep)}
-.wt{color:var(--gold-t);font-weight:500}.dim{color:var(--deep-m)}
+.wt{color:var(--gold-t);font-weight:500}.th-btn{font-size:10.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:inherit;padding:2px 0;white-space:nowrap}.th-btn:hover{color:var(--ink)}.th-btn.sorted{color:var(--gold-t);font-weight:600}.sort-ic{opacity:.4;font-size:9px}.dim{color:var(--deep-m)}
 .treemap{position:relative;height:min(56vh,520px);min-height:340px;border-top:1px solid var(--deep);padding-top:14px}
 .tm-canvas{position:relative;width:100%;height:100%;background:rgba(44,58,48,.04)}
 .tile{position:absolute;border:1.5px solid var(--bg);padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;color:#f5f3ee}
@@ -195,12 +195,12 @@ function home(kind){
       kpis:()=>[['Since Inception',sg(shortAt(now)-m.retainedPrincipal),((shortAt(now)/m.retainedPrincipal-1)*100).toFixed(2)+'%',pc(shortAt(now)-m.retainedPrincipal)],
                 ['Cycle Target',mo(m.retainedPrincipal*2),new Date(cycleEnd).toISOString().slice(0,10),''],
                 ['Retained Principal',mo(m.retainedPrincipal),'from '+ (m.cycleStart||m.date),'']],
-      from:start,to:cycleEnd,note:'Rolling projection between statements: retained principal doubles over the calendar-month cycle.'},
+      from:start,to:cycleEnd,note:''},
     long:{route:'#/long-term',eye:'Long-Term Investment',fn:longAt,base:H.inflow,
       kpis:()=>[['Since Inception',sg(longAt(now)-H.inflow),((longAt(now)/H.inflow-1)*100).toFixed(2)+'%',pc(longAt(now)-H.inflow)],
                 ['Cash Reserve',mo(H.cash),(H.total?H.cash/H.total*100:0).toFixed(2)+'% held for OpenAI · ByteDance',''],
                 ['Prices As Of',esc(S.prices.date||'—'),'daily close, updated automatically','']],
-      from:start,to:Math.max(now+864e5,Date.UTC(2026,11,31)),note:'VT 50%, six companies split 50% equally. OpenAI and ByteDance are reserved placeholders; their share is held in cash.'}
+      from:start,to:Math.max(now+864e5,Date.UTC(2026,11,31)),note:''}
   }[kind];
   renderNav(cfg.route);
   app.innerHTML=(kind==='total'?'':subnav(kind,cfg.route))+`
@@ -327,13 +327,23 @@ function cashPurchases(){
   app.innerHTML=pageHead('long','#/long-term/cash-and-purchases','Long-Term Investment','Cash &amp; Purchases')
     +tbl(['Date','Description','!Shares','!Price','!Amount','!Balance'],j.reverse().join(''));
 }
-let eqMode='table';
+let eqMode='table',eqSort={k:'value',dir:-1};
 function equities(){
   renderNav('#/long-term/equity-holdings');
   const H=holdings();
   const cashRow={ticker:'CASH',name:'Long-Term Cash Reserve',sector:'Cash',country:'—',value:H.cash,
     weight:H.total?H.cash/H.total*100:0,cost:H.cash,shares:0,price:0,pnl:0,ret:null,hist:[]};
-  const all=[...H.rows,cashRow];
+  const all=[...H.rows,cashRow].map(h=>({...h,
+    buys:(h.hist||[]).filter(t=>t.amount).length,
+    avg:h.shares>0?h.cost/h.shares:null,
+    label:h.name.includes('('+h.ticker+')')||h.ticker==='CASH'||h.shares===0&&h.cost===0?h.name:h.name+' ('+h.ticker+')'}));
+  const countries=new Set(all.map(h=>h.country).filter(c=>c&&c!=='—')).size;
+  const cols=[['label','Holding',0],['ticker','Ticker',0],['value','Value (USD)',1],['cost','Cost (USD)',1],
+    ['avg','Avg Cost',1],['buys','Buys',1],['ret','Return',1],['weight','Weight',1],['country','Country ('+countries+')',0]];
+  const sorted=[...all].sort((a,b)=>{
+    const x=a[eqSort.k],y=b[eqSort.k];
+    if(x===null||x===undefined)return 1;if(y===null||y===undefined)return -1;
+    return (typeof x==='string'?x.localeCompare(y):x-y)*eqSort.dir;});
   const head=`<div class="detail-nav"><a class="back" href="#/long-term">‹ Back to Overview</a>
     <div class="toggle"><button data-m="table" class="${eqMode==='table'?'on':''}">Table</button><span class="sep"></span>
     <button data-m="treemap" class="${eqMode==='treemap'?'on':''}">Treemap</button></div></div>
@@ -341,20 +351,23 @@ function equities(){
     <div class="total-row"><span class="total">${mo(H.total)}</span><span class="unit">USD</span></div></div></div>`;
   let body='';
   if(eqMode==='table'){
-    body=tbl(['Asset','Sector','Country','!Weight','!Market Value','!Return'],
-      all.map((h,i)=>`<tr class="click" data-i="${i}"><td>${esc(h.name)}</td><td class="dim">${esc(h.sector)}</td>
-        <td class="dim">${esc(h.country)}</td><td class="n wt">${h.weight.toFixed(2)}%</td>
-        <td class="n">${mo(h.value)}</td>
-        <td class="n ${h.ret===null?'dim':pc(h.ret)}">${h.ret===null?'—':(h.ret>=0?'+':'')+h.ret.toFixed(2)+'%'}</td></tr>`).join('')
-      +`<tr class="tt"><td>Total Net Equity</td><td></td><td></td><td class="n">100.00%</td><td class="n">${mo(H.total)}</td><td></td></tr>`)
-      +`<div class="note">Prices as of ${esc(S.prices.date||'—')}, updated automatically each trading day. OpenAI and ByteDance are reserved placeholders at $0; their share is held in the cash reserve. Click a row for its cost ledger.</div>`;
+    body=`<div class="tbl-wrap"><table><thead><tr>${cols.map(([k,l,n])=>
+      `<th class="${n?'n':''}"><button class="th-btn${eqSort.k===k?' sorted':''}" data-k="${k}">${eqSort.k===k?'◆ ':''}${l} <span class="sort-ic">⇕</span></button></th>`).join('')}</tr></thead>
+      <tbody>${sorted.map(h=>`<tr class="click" data-tk="${esc(h.ticker)}"><td>${esc(h.label)} <span class="dim">↗</span></td>
+        <td class="dim">${esc(h.ticker)}</td><td class="n">${mo(h.value)}</td><td class="n">${mo(h.cost)}</td>
+        <td class="n">${h.avg?mo(h.avg):'—'}</td><td class="n">${h.buys||'—'}</td>
+        <td class="n ${h.ret===null?'dim':pc(h.ret)}">${h.ret===null?'—':(h.ret>=0?'+':'')+h.ret.toFixed(2)+'%'}</td>
+        <td class="n wt">${h.weight.toFixed(2)}%</td><td class="dim">${esc(h.country)}</td></tr>`).join('')}</tbody></table></div>`;
   }else{
-    body=`<div class="treemap"><div class="tm-canvas" id="tm"></div></div>
-      <div class="note">Area is weight. OpenAI and ByteDance hold $0 and have no area; their reserved share is the cash block.</div>`;
+    body=`<div class="treemap"><div class="tm-canvas" id="tm"></div></div>`;
   }
-  app.innerHTML=subnav('long','#/long-term/equity-holdings')+head+body;
+  app.innerHTML=head+body;
   app.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{eqMode=b.dataset.m;equities();});
-  app.querySelectorAll('tr.click').forEach(tr=>tr.onclick=()=>openTrace(all[+tr.dataset.i],H));
+  app.querySelectorAll('.th-btn').forEach(b=>b.onclick=()=>{
+    const k=b.dataset.k;
+    if(eqSort.k===k)eqSort.dir*=-1;else eqSort={k,dir:k==='label'||k==='ticker'||k==='country'?1:-1};
+    equities();});
+  app.querySelectorAll('tr.click').forEach(tr=>tr.onclick=()=>openTrace(all.find(h=>h.ticker===tr.dataset.tk),H));
   if(eqMode==='treemap')renderTreemap(all.filter(h=>h.value>0));
 }
 function renderTreemap(items){
