@@ -404,12 +404,7 @@
                 text-align: right;
                 font-size: 11.5px;
             }
-            .ov-holdings-table tbody td.ov-td-country {
-                grid-column: 1 / -1;
-                grid-row: 3;
-                font-size: 11.5px;
-                color: var(--deep-muted);
-            }
+            .ov-holdings-table tbody td
         }
 
         /* ===== Footer: Dark Green Top Line + Two Colors ===== */
@@ -799,35 +794,6 @@
             color: #312f2a;
             margin: 0 0 16px;
         }
-        .ov-letter-quote {
-            border-left: 2px solid var(--gold);
-            padding: 4px 0 4px 16px;
-            margin: 22px 0;
-            font-family: 'Roboto', sans-serif;
-            font-style: italic;
-            font-size: 16.5px;
-            line-height: 1.6;
-            color: var(--deep);
-        }
-        .ov-letter-pillars {
-            border-top: 1px solid rgba(44, 58, 48, 0.14);
-            border-bottom: 1px solid rgba(44, 58, 48, 0.14);
-            padding: 16px 0;
-            margin: 22px 0;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-        .ov-letter-pillar {
-            font-size: 13px;
-            line-height: 1.6;
-            color: var(--deep);
-        }
-        .ov-letter-pillar strong {
-            color: var(--ink);
-            font-weight: 600;
-            letter-spacing: 0.04em;
-        }
         .ov-letter-sign {
             margin-top: 26px;
             font-family: 'Roboto', sans-serif;
@@ -854,33 +820,6 @@
 
         /* ===== 6 New Enhancements: Letter Tabs, Monthly Matrix, Privacy & Vault Dark, Drawdown ===== */
         /* Feature 1: Partner Letter Tabs */
-        .ov-letter-tabs {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            padding: 0 32px;
-            border-bottom: 1px solid rgba(44, 58, 48, 0.12);
-            flex-shrink: 0;
-        }
-        .ov-letter-tab {
-            background: transparent;
-            border: none;
-            border-bottom: 1.5px solid transparent;
-            padding: 12px 0 10px;
-            font-family: 'Roboto', sans-serif;
-            font-size: 10.5px;
-            font-weight: 500;
-            letter-spacing: 0.18em;
-            text-transform: uppercase;
-            color: var(--deep-muted);
-            cursor: pointer;
-            transition: color 0.16s ease, border-color 0.16s ease;
-        }
-        .ov-letter-tab:hover { color: var(--ink); }
-        .ov-letter-tab.is-active {
-            color: var(--ink);
-            border-bottom-color: var(--gold);
-        }
         .ov-letter-panel[hidden] { display: none; }
         .ov-gov-grid {
             display: grid;
@@ -1150,43 +1089,7 @@ if (typeof simNow !== 'function') {
     window.simNow = function() { return window.__FUTURE_NOW || Date.now(); };
 }
 
-const DEFAULT_PARTNER_MEMORANDUM = {
-    kicker: "Partner Memorandum · Private Ledger",
-    tabs: { letter: "Letter", governance: "Governance & Risk" },
-    letter: {
-        date: "2026 Annual Letter",
-        title: "Compounding Permanent Capital.",
-        salutation: "Dear Partners,",
-        intro: "Chance Roche & Family operates on a simple permanent-capital discipline: channel monthly surplus cash flow into irreplaceable productive businesses and hold through cycles without forced selling.",
-        quote: "“Volatility is not the enemy of permanent capital; permanent impairment is. Our discipline is measured in decades, audited every second.”",
-        pillars: [
-            { heading: "I. Monthly Capital Deployment", body: "Monthly surplus cash is transferred into the brokerage account and deployed into high-conviction productive assets." },
-            { heading: "II. Buy-and-Hold Compounding", body: "Positions are underwritten for multi-year ownership, minimizing turnover, friction, and emotional trading." },
-            { heading: "III. Cash-Flow & Return Separation", body: "New monthly principal is separated from market appreciation so true compounding skill remains transparent." }
-        ],
-        closing: "Holdings, geographic exposure, and deposit-adjusted returns are aggregated automatically from a single minimal ledger.",
-        signoffName: "Managing Partners",
-        signoffRole: "Chance Roche & Family · Investment Committee"
-    },
-    governance: {
-        date: "Institutional Charter · Risk Framework",
-        title: "Governance & Capital Safeguards",
-        intro: "Operating rules designed to protect permanent capital, avoid forced liquidation, and keep portfolio accounting effortless.",
-        metrics: [
-            { key: "Turnover Policy", value: "Buy & Hold", note: "Long-term compounding horizon" },
-            { key: "Net Portfolio Leverage", value: "0.00x", note: "Unencumbered capital base" },
-            { key: "Return Basis", value: "TWR (Dietz)", note: "Deposits excluded from returns" },
-            { key: "Reporting Currency", value: CURRENCY_CODE, note: "Unified base currency" },
-            { key: "Update Cadence", value: "Monthly", note: "Actual + next-month target" },
-            { key: "Asset Classes", value: "4 Buckets", note: "Equities, Bonds, RE, Infra" }
-        ],
-        pillars: [
-            { heading: "Zero Margin Debt", body: "All positions are funded strictly from earned cash flow and reinvested dividends with zero margin borrowing." },
-            { heading: "Principal vs. Gain Clarity", body: "Monthly deposits are logged explicitly so cumulative principal and net market gains are never conflated." },
-            { heading: "Single Source of Truth", body: "Asset-class cards, country exposure maps, and position weights are derived automatically from HOLDINGS_LIST." }
-        ]
-    }
-};
+
 
 const DEFAULT_PORTFOLIO_META = {
     currency: CURRENCY_CODE,
@@ -1195,9 +1098,6 @@ const DEFAULT_PORTFOLIO_META = {
     infoDescription: "Total assets reflect mark-to-market holdings in USD aggregated automatically from portfolio-data.js. Live ticking interpolates smoothly toward your next monthly target, while returns use deposit-adjusted TWR.",
     assetClassDefs: [
         { id: "equities", label: "EQUITIES", unitSingular: "company", unitPlural: "companies" },
-        { id: "fixed_income", label: "FIXED INCOME", unitSingular: "bond", unitPlural: "bonds" },
-        { id: "real_estate", label: "REAL ESTATE", unitSingular: "property", unitPlural: "properties" },
-        { id: "infrastructure", label: "RENEWABLE INFRASTRUCTURE", unitSingular: "project", unitPlural: "projects" }
     ]
 };
 
@@ -2945,106 +2845,8 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     window.__syncLivePortfolioValues(liveInitialTotal, computeCurrentRate());
 
     (function renderLedger(){
-        const letterPanelLedger=document.getElementById('ov-letter-panel-ledger');
-        if (!letterPanelLedger) return;
-        const txs = []; // ledger records cleared by owner; framework kept
-        if (txs.length === 0) {
-            letterPanelLedger.innerHTML = '<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>No transactions recorded in ledger.js yet.</p>';
-            return;
-        }
-        const totalDeposits = txs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
-        const totalBuys = txs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
-        const rowsHtml = [...txs].reverse().map(t => {
-            const badgeCls = t.type === 'buy' ? 'is-buy' : (t.type === 'deposit' ? 'is-deposit' : (t.type === 'sell' ? 'is-sell' : ''));
-            const shStr = t.shares > 0 ? t.shares.toLocaleString('en-US', { maximumFractionDigits: 4 }) : '&mdash;';
-            return `
-                <tr>
-                    <td class="font-mono">${escapeHtml(t.date)}</td>
-                    <td><span class="ov-tx-badge ${badgeCls}">${escapeHtml(t.rawType)}</span></td>
-                    <td class="font-mono">${escapeHtml(t.ticker)}</td>
-                    <td class="is-num font-mono">${fmtMoney(t.amount)}</td>
-                    <td class="is-num font-mono">${shStr}</td>
-                    <td>${escapeHtml(t.note || '—')}</td>
-                </tr>
-            `;
-        }).join('');
-        letterPanelLedger.innerHTML = `
-            <div class="ov-letter-date">Append-Only Event Ledger &middot; ${txs.length} Entries</div>
-            <h2 class="ov-letter-title font-display">Full Capital &amp; Trade History</h2>
-            <div class="ov-gov-grid" style="margin-bottom:14px;">
-                <div class="ov-gov-item">
-                    <span class="ov-gov-k">Cumulative Deposits</span>
-                    <span class="ov-gov-v font-mono">${fmtMoney(totalDeposits)}</span>
-                    <span class="ov-gov-note">Total cash transferred in</span>
-                </div>
-                <div class="ov-gov-item">
-                    <span class="ov-gov-k">Total Deployed</span>
-                    <span class="ov-gov-v font-mono">${fmtMoney(totalBuys)}</span>
-                    <span class="ov-gov-note">Gross capital invested</span>
-                </div>
-            </div>
-            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Yearly Summary</h3>
-            <table class="ov-ledger-table" style="margin-top:0;margin-bottom:18px;">
-                <thead>
-                    <tr>
-                        <th>Year</th>
-                        <th class="is-num">Deposits</th>
-                        <th class="is-num">Deployed</th>
-                        <th class="is-num">Dividends</th>
-                        <th class="is-num">Year-End NAV</th>
-                        <th class="is-num">Annual TWR</th>
-                    </tr>
-                </thead>
-                <tbody>${(() => {
-                    const yearsSet = new Set();
-                    txs.forEach(t => yearsSet.add(t.date.slice(0, 4)));
-                    if (typeof FULL_DATA !== 'undefined') FULL_DATA.forEach(d => yearsSet.add(String(d.year)));
-                    const years = Array.from(yearsSet).filter(y => y.length === 4).sort().reverse();
-                    const nowTs = simNow();
-                    const dataStart = (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0) ? FULL_DATA[0].timestamp : 0;
-                    return years.map(yrStr => {
-                        const yNum = parseInt(yrStr, 10);
-                        const yTxs = txs.filter(t => t.date.startsWith(yrStr));
-                        const yDep = yTxs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
-                        const yBuy = yTxs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
-                        const yDiv = yTxs.filter(t => t.type === 'dividend').reduce((s, t) => s + t.amount, 0);
-                        const yStart = Math.max(dataStart, new Date(yNum, 0, 1).getTime());
-                        const yEnd = Math.min(nowTs, new Date(yNum + 1, 0, 1).getTime());
-                        let navStr = '&mdash;', twrStr = '&mdash;', twrCls = '';
-                        if (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0 && yEnd > yStart) {
-                            const endVal = getTargetPriceAt(yEnd);
-                            const yrRet = getDepositAdjustedReturn(yStart, yEnd);
-                            const pct = yrRet.twr * 100;
-                            navStr = fmtMoney(endVal);
-                            twrStr = `${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%`;
-                            twrCls = pct >= 0 ? 'ov-ret-pos' : 'ov-ret-neg';
-                        }
-                        return `<tr>
-                            <td class="font-mono">${escapeHtml(yrStr)}</td>
-                            <td class="is-num font-mono">${fmtMoney(yDep)}</td>
-                            <td class="is-num font-mono">${fmtMoney(yBuy)}</td>
-                            <td class="is-num font-mono">${fmtMoney(yDiv)}</td>
-                            <td class="is-num font-mono">${navStr}</td>
-                            <td class="is-num font-mono ${twrCls}">${twrStr}</td>
-                        </tr>`;
-                    }).join('');
-                })()}</tbody>
-            </table>
-            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Chronological Transactions</h3>
-            <table class="ov-ledger-table" style="margin-top:0;">
-                <thead>
-                    <tr>
-                        <th>Date</th>
-                        <th>Type</th>
-                        <th>Asset</th>
-                        <th class="is-num">Amount (${escapeHtml(cfg.currency)})</th>
-                        <th class="is-num">Shares</th>
-                        <th>Note</th>
-                    </tr>
-                </thead>
-                <tbody>${rowsHtml}</tbody>
-            </table>
-        `;
+        const el=document.getElementById('ov-letter-panel-ledger'); if(!el)return;
+        el.innerHTML='<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>No transactions recorded in ledger.js yet.</p>';
     })();
     const traceDrawer = document.getElementById('ov-trace-drawer');
     const traceBackdrop = document.getElementById('ov-trace-backdrop');
@@ -3188,7 +2990,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                     openAssetDetail(raw);
                     if (detailDisplayMode === 'treemap') renderTreemap();
                 }
-            } else if (raw === 'letter' || raw === 'letter/governance') {
+            } else if (raw === 'letter') {
                 if (detailView && !detailView.hidden) closeAssetDetail();
                 openLetterDrawer();
             } else {
@@ -3244,7 +3046,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
   if (kind==='short') {
     const ov = document.getElementById('ov-overview-view');
     const row = document.createElement('div');
-    row.className = 'ov-mini-toggle';
+    row.className = 'ov-mini-toggle'; row.id='short-second-screen';
     row.innerHTML = SUB[kind].map(([l,h])=>`<button type="button" class="ov-mini-toggle-btn" data-go="${h}">${l}</button>`).join('<span class="ov-mini-sep"></span>');
     // second screen: chart fills first screen, entries below
     const fit=()=>{const hh=(document.querySelector('header')||{}).offsetHeight||44;
@@ -3348,7 +3150,10 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
   function apply(){
     const p=PAGES[location.hash];
     const top=document.querySelector('.top-screen');
-    if(!p){view.hidden=true;const c=document.querySelector('.ov-container');if(c)c.style.display='';return;}
+    const row2=document.getElementById('short-second-screen');
+    if(!p){view.hidden=true;const c=document.querySelector('.ov-container');if(c)c.style.display='';
+      if(row2)row2.style.display='flex';if(top)top.classList.remove('is-detail-open');return;}
+    if(row2)row2.style.display='none';
     load().then(S=>{
       if(!PAGES[location.hash])return;
       const cont=document.querySelector('.ov-container');if(cont)cont.style.display='none';
