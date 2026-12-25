@@ -2754,9 +2754,15 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             overviewView.style.flex = 'none';
             overviewView.style.height = 'auto';
             const stage = document.getElementById('chart-stage');
-            if (stage) { stage.style.height = '440px'; stage.style.flex = 'none'; }
+            const chartH = 'max(380px, calc(100dvh - 300px))';
+            if (stage) { stage.style.height = chartH; stage.style.flex = 'none'; }
             const wrap = document.querySelector('.ov-chart-stage-wrap');
-            if (wrap) { wrap.style.height = '440px'; wrap.style.flex = 'none'; wrap.style.minHeight = '440px'; }
+            if (wrap) { wrap.style.height = chartH; wrap.style.flex = 'none'; wrap.style.minHeight = '380px'; }
+            // toggle on the right, no rule under it; holdings start on second screen
+            const nav = detailView.querySelector('.ov-detail-nav');
+            if (nav) { nav.style.justifyContent = 'flex-end'; nav.style.margin = '28px 0 14px'; }
+            if (treemapWrapEl) { treemapWrapEl.style.borderTop = 'none'; treemapWrapEl.style.paddingTop = '0'; }
+            if (tableWrapEl) tableWrapEl.style.borderTop = 'none';
             if (typeof resize === 'function') setTimeout(resize, 50);
             detailView.style.position = 'static';
             const dh = detailView.querySelector('.ov-detail-header');
@@ -3386,7 +3392,8 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
   const kind = window.__HOME_KIND || 'total';
   const eye = document.getElementById('ov-eyebrow-text');
   if (eye) eye.textContent = kind==='short' ? 'SHORT-TERM INVESTMENT'
-    : kind==='long' ? 'LONG-TERM INVESTMENT' : 'TOTAL MARKET VALUE';
+    : kind==='long' ? '' : 'TOTAL MARKET VALUE';
+  if (kind==='long' && eye) eye.style.display='none';
   const HASH = {total:'#/', short:'#/short-term', long:'#/long-term'};
   document.querySelectorAll('[data-home]').forEach(b=>{
     if (b.dataset.home===kind) b.classList.add('is-active');
@@ -3398,9 +3405,9 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
   });
   const SUB = {
     short:[['Capital Activity','#/short-term/daily-log'],['Monthly Report','#/short-term/monthly-report'],['Financial Statements','#/short-term/financial-statements']],
-    long:[['Equity Holdings','#/long-term'],['Financial Statements','#/long-term/financial-statements']]
+    long:[]
   };
-  if (kind!=='total') {
+  if (kind==='short') {
     const ov = document.getElementById('ov-overview-view');
     const row = document.createElement('div');
     row.className = 'ov-mini-toggle'; row.style.marginBottom = '18px';
