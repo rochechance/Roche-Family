@@ -1,502 +1,3488 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Roche Family Trust</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap">
-<style>
-:root{--bg:#f5f3ee;--ink:#211f1a;--muted:rgba(33,31,26,.5);--gold:#9a7d3f;--gold-t:#6f5826;--deep:#2c3a30;--deep-l:#3e5343;--deep-m:rgba(44,58,48,.45);--line:rgba(44,58,48,.14);--pos:#3e6b4e;--neg:#a64234}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}button{font-family:Roboto,sans-serif;cursor:pointer;background:none;border:none;color:inherit}
-.num{font-variant-numeric:tabular-nums}
-header{padding:16px 24px;border-bottom:1px solid rgba(44,58,48,.12);display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.brand{font-size:20px;font-weight:500;letter-spacing:-.01em;white-space:nowrap;cursor:pointer}
-.brand .ba{font-style:italic;font-weight:400}
-.hnav{display:inline-flex;align-items:center;gap:18px;flex-wrap:wrap}
-.hbtn{font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--deep-l);padding:2px 0;border-bottom:1px solid transparent;display:inline-flex;align-items:center;gap:6px}
-.hbtn:hover,.hbtn.on{color:var(--gold-t);border-bottom-color:var(--gold)}
-.hbtn svg{width:13px;height:13px}
-main{padding:clamp(18px,2.8vh,34px) 24px clamp(16px,2.4vh,28px);min-height:calc(100dvh - 115px);display:flex;flex-direction:column}
-.subnav{display:flex;gap:20px;flex-wrap:wrap;margin-bottom:18px}
-.subnav a{font-size:10.5px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--deep-m);padding-bottom:3px;border-bottom:1.5px solid transparent}
-.subnav a:hover,.subnav a.on{color:var(--ink);border-bottom-color:var(--gold)}
-.ov-head{display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:14px 36px;padding-bottom:clamp(16px,2.4vh,28px);border-bottom:1px solid rgba(44,58,48,.18)}
-.eyebrow{font-size:10px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--deep-m);margin-bottom:10px}
-.total-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-.total{font-size:clamp(34px,4.2vw,62px);font-weight:400;line-height:1;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
-.unit{font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-t)}
-.kpis{display:inline-flex;align-items:flex-end;padding-bottom:4px}
-.kpi{padding:0 24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:5px}
-.kpi:first-child{padding-left:0}.kpi:last-child{border-right:none;padding-right:0}
-.kpi-k{font-size:9.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--deep-m);white-space:nowrap}
-.kpi-vrow{display:flex;align-items:baseline;gap:7px;white-space:nowrap}
-.kpi-v{font-size:16px;font-weight:500;font-variant-numeric:tabular-nums}
-.kpi-sub{font-size:11px;color:var(--gold-t);font-variant-numeric:tabular-nums}
-.pos{color:var(--pos)}.neg{color:var(--neg)}
-.chart-wrap{position:relative;flex:1;min-height:340px;margin-top:clamp(14px,2.2vh,26px)}
-#chart{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;display:block}
-.tip{position:absolute;pointer-events:none;background:var(--deep);color:var(--bg);border:1px solid var(--gold);padding:7px 10px;font-size:11.5px;line-height:1.45;white-space:nowrap;opacity:0;transition:opacity .12s;z-index:5}
-.note{font-size:11px;color:var(--muted);margin-top:10px;letter-spacing:.04em}
-footer{min-height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;border-top:1px solid rgba(44,58,48,.2);color:var(--deep-l);font-size:10px;letter-spacing:.14em}
-footer .accent{color:var(--gold-t)}
-.back{display:inline-flex;align-items:center;gap:7px;border-bottom:1px solid rgba(44,58,48,.24);padding:4px 0;font-size:10.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--deep)}
-.back:hover{border-bottom-color:var(--gold);color:var(--gold-t)}
-.detail-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
-.toggle{display:inline-flex;align-items:center;gap:8px}
-.toggle button{font-size:10px;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--deep-m);padding:2px 0;border-bottom:1.5px solid transparent}
-.toggle button.on{color:var(--ink);border-bottom-color:var(--gold)}
-.toggle .sep{width:1px;height:10px;background:rgba(44,58,48,.2)}
-.tbl-wrap{border-top:1px solid var(--deep);overflow-x:auto}
-table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums}
-thead th{padding:14px;font-size:10.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--deep-m);border-bottom:1px solid rgba(44,58,48,.22);white-space:nowrap}
-thead th:first-child{padding-left:0}thead th:last-child{padding-right:0}
-th.n,td.n{text-align:right}
-tbody td{padding:15px 14px;font-size:13.5px;border-bottom:1px solid rgba(44,58,48,.09);vertical-align:middle;white-space:nowrap}
-tbody td:first-child{padding-left:0}tbody td:last-child{padding-right:0}
-tbody tr.click{cursor:pointer}tbody tr:hover{background:rgba(44,58,48,.025)}
-tr.tt td{font-weight:600;border-bottom:none;padding-top:18px}
-tr.sh td{font-weight:600;padding-top:28px;border-bottom:none;letter-spacing:.06em;text-transform:uppercase;font-size:11px;color:var(--deep)}
-.wt{color:var(--gold-t);font-weight:500}.th-btn{font-size:10.5px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:inherit;padding:2px 0;white-space:nowrap}.th-btn:hover{color:var(--ink)}.th-btn.sorted{color:var(--gold-t);font-weight:600}.sort-ic{opacity:.4;font-size:9px}.dim{color:var(--deep-m)}
-.treemap{position:relative;height:min(56vh,520px);min-height:340px;border-top:1px solid var(--deep);padding-top:14px}
-.tm-canvas{position:relative;width:100%;height:100%;background:rgba(44,58,48,.04)}
-.tile{position:absolute;border:1.5px solid var(--bg);padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;color:#f5f3ee}
-.tile:hover{filter:brightness(1.08);border-color:var(--gold);z-index:4}
-.tile .tn2{font-size:12px;font-weight:500;line-height:1.25}
-.tile .tm2{display:flex;justify-content:space-between;gap:8px;font-size:11px;margin-top:4px}
-.backdrop{position:fixed;inset:0;background:rgba(33,31,26,.34);z-index:90;opacity:0;pointer-events:none;transition:opacity .25s}
-.backdrop.open{opacity:1;pointer-events:auto}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(540px,100vw);background:#faf8f4;border-left:1px solid rgba(44,58,48,.2);box-shadow:-20px 0 48px rgba(33,31,26,.12);z-index:100;transform:translateX(100%);transition:transform .3s cubic-bezier(.16,1,.3,1);display:flex;flex-direction:column}
-.drawer.open{transform:translateX(0)}
-.d-head{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;border-bottom:1px solid var(--line)}
-.d-kicker{font-size:10px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-t)}
-.d-close{border:1px solid rgba(44,58,48,.2);width:28px;height:28px;font-size:16px;color:var(--deep)}
-.d-close:hover{border-color:var(--gold);color:var(--gold-t)}
-.d-tabs{display:flex;gap:20px;padding:0 32px;border-bottom:1px solid rgba(44,58,48,.12)}
-.d-tabs button{font-size:10.5px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--deep-m);padding:12px 0 10px;border-bottom:1.5px solid transparent}
-.d-tabs button.on{color:var(--ink);border-bottom-color:var(--gold)}
-.d-body{flex:1;overflow-y:auto;padding:32px 36px 44px}
-.d-date{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--deep-m);margin-bottom:10px}
-.d-title{font-size:28px;font-weight:500;line-height:1.2;margin:0 0 22px}
-.d-body p{font-size:14px;line-height:1.8;color:#312f2a;margin:0 0 16px}
-.quote{border-left:2px solid var(--gold);padding:4px 0 4px 16px;margin:22px 0;font-style:italic;font-size:16.5px;line-height:1.6;color:var(--deep)}
-.pillars{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin:22px 0;display:flex;flex-direction:column;gap:10px}
-.pillar{font-size:13px;line-height:1.6;color:var(--deep)}.pillar strong{color:var(--ink);font-weight:600}
-.gov{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 20px;margin:18px 0 24px;padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.gov-i{display:flex;flex-direction:column;gap:4px}
-.gov-k{font-size:9.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--deep-m)}
-.gov-v{font-size:15px;font-weight:500;font-variant-numeric:tabular-nums}
-.gov-n{font-size:11px;color:var(--gold-t)}
-.ledger td,.ledger th{padding:8px 6px;font-size:12px}
-.badge{display:inline-block;padding:1px 6px;border-radius:3px;font-size:10px;background:rgba(44,58,48,.08)}
-.badge.buy{background:rgba(62,107,78,.14);color:#2d533b}.badge.dep{background:rgba(140,122,75,.16);color:#68572d}
-@media(min-width:768px){header{padding:18px 48px}.brand{font-size:24px}main{padding-left:48px;padding-right:48px}footer{padding:0 48px;font-size:12px}}
-@media(max-width:900px){.kpis{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-top:14px;border-top:1px solid rgba(44,58,48,.1)}.kpi{padding:0 10px;min-width:0}.kpi-v{font-size:13px}.kpi-vrow{flex-wrap:wrap;gap:2px 5px;white-space:normal}.kpi-sub{font-size:10px}.kpi-k{white-space:normal}}
-@media(max-width:640px){header{padding:14px 16px}main{padding:24px 16px 40px}.brand{font-size:17px}footer{padding:0 14px;font-size:9.5px}.chart-wrap{min-height:280px}}
-</style></head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roche Family Trust</title>
+
+    <!-- Decoupled Data Files (works via file:// and static hosting) -->
+    <script src="./ledger.js"></script>
+    <script src="./portfolio-data.js"></script>
+
+    <meta name="description" content="Chance Roche &amp; Family — disciplined capital, compounding conviction.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Chance Roche &amp; Family">
+    <meta property="og:description" content="Disciplined capital. Compounding conviction.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Chance Roche &amp; Family">
+    <meta name="twitter:description" content="Disciplined capital. Compounding conviction.">
+    
+    <style>
+        /* ===== Typography (Roboto Sans) ===== */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
+
+        :root {
+            --bg: #f5f3ee;
+            --ink: #211f1a;
+            --ink-muted: rgba(33, 31, 26, 0.5);
+            --gold: #9a7d3f;
+            --gold-light: #c4a866;
+            --gold-text: #6f5826;
+            --deep: #2c3a30;
+            --deep-light: #3e5343;
+            --deep-muted: rgba(44, 58, 48, 0.45);
+            
+            /* Canvas & vignette specific variables */
+            --chart-grid: rgba(44, 58, 48, 0.06);
+            --chart-grid-text: rgba(111, 88, 38, 0.85);
+            --chart-badge-bg: #2c3a30;
+            --chart-badge-text: #f5f3ee;
+            --chart-crosshair: rgba(33, 31, 26, 0.15);
+            --chart-price-line: rgba(154, 125, 63, 0.45);
+        }
+
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+            background: var(--bg);
+            color: #2b2b2b;
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+            overflow-y: auto;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            -ms-user-select: none;
+            user-select: none;
+        }
+
+        /* Editorial serif display voice paired with crisp tabular Roboto */
+        .font-display { font-family: 'Roboto', sans-serif; }
+        .font-mono {
+            font-family: 'Roboto', sans-serif;
+            font-variant-numeric: tabular-nums;
+            font-feature-settings: 'tnum' 1;
+        }
+
+        /* ===== Layout Skeleton ===== */
+        .stage {
+            position: relative;
+            width: 100%;
+            flex: 1;
+            min-height: 0;
+        }
+        .layer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+        .z0  { z-index: 0; }
+        .z50 { z-index: 50; }
+
+        /* ===== Background Layers ===== */
+        #chart-canvas { cursor: crosshair; display: block; }
+
+        /* ===== Top Screen Full-Viewport Wrapper (Single-Screen Layout) ===== */
+        .top-screen {
+            position: relative;
+            width: 100%;
+            height: calc(100vh - 44px);
+            height: calc(100dvh - 44px);
+            display: flex;
+            flex-direction: column;
+            background: var(--bg);
+            overflow: hidden;
+        }
+        .top-screen.is-detail-open {
+            height: auto;
+            min-height: calc(100vh - 44px);
+            min-height: calc(100dvh - 44px);
+            overflow: visible;
+        }
+
+        /* ===== Header (Clean Editorial Masthead) ===== */
+        header {
+            position: relative;
+            width: 100%;
+            padding: 16px 24px;
+            background: var(--bg);
+            border-bottom: 1px solid rgba(44, 58, 48, 0.12);
+            flex-shrink: 0;
+        }
+        .header-inner {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+        }
+        .brand {
+            font-size: 20px; font-weight: 500;
+            letter-spacing: -0.01em; white-space: nowrap;
+            color: var(--ink);
+        }
+
+
+        /* ===== Portfolio Overview Section (Top Section — Pure Paper & Ink Editorial) ===== */
+        .portfolio-section {
+            position: relative;
+            width: 100%;
+            flex: 1;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+            background: var(--bg);
+            color: var(--ink);
+            padding: clamp(18px, 2.8vh, 34px) 24px clamp(16px, 2.4vh, 28px);
+        }
+        .ov-container {
+            width: 100%;
+            flex: 1;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+        }
+        .ov-overview-view {
+            flex: 1;
+            min-height: 0;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Overview Header — Balanced Two-Column Editorial Split */
+        .ov-header {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 14px 36px;
+            padding-bottom: clamp(16px, 2.4vh, 28px);
+            border-bottom: 1px solid rgba(44, 58, 48, 0.18);
+            flex-shrink: 0;
+        }
+        .ov-hero-left {
+            display: flex;
+            flex-direction: column;
+        }
+        .ov-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+            margin-bottom: 10px;
+            transition: color 0.2s ease;
+        }
+        .ov-total-row {
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 10px 14px;
+            margin-bottom: 0;
+        }
+        .ov-total-value {
+            font-family: 'Roboto', sans-serif;
+            font-size: clamp(34px, 4.2vw, 62px);
+            font-weight: 400;
+            line-height: 1.0;
+            letter-spacing: -0.025em;
+            color: var(--ink);
+            font-variant-numeric: lining-nums tabular-nums;
+            font-feature-settings: 'lnum' 1, 'tnum' 1;
+        }
+        .ov-total-unit {
+            font-size: 11px;
+            font-weight: 500;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold-text);
+        }
+
+        /* ===== Drill-Down Detail View ===== */
+        .ov-detail-view[hidden],
+        .ov-overview-view[hidden] {
+            display: none;
+        }
+        .ov-chart-stage-wrap {
+            position: relative;
+            flex: 1;
+            min-height: 0;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            padding-top: 6px;
+        }
+        .ov-perf-card {
+            position: relative;
+            background: transparent;
+            border: none;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            min-height: 0;
+            margin-top: clamp(14px, 2.2vh, 26px);
+        }
+        @media (max-width: 1024px) {
+            .ov-perf-card { flex: none; }
+            .ov-perf-card .ov-chart-stage-wrap { min-height: 300px; }
+        }
+
+        .ov-detail-nav {
+            margin-bottom: 24px;
+        }
+        .ov-back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid rgba(44, 58, 48, 0.24);
+            padding: 4px 0;
+            font-family: 'Roboto', sans-serif;
+            font-size: 10.5px;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--deep);
+            cursor: pointer;
+            transition: border-color 0.15s ease, color 0.15s ease;
+        }
+        .ov-back-btn:hover {
+            border-color: var(--gold);
+            color: var(--gold-text);
+        }
+        .ov-back-btn svg {
+            width: 12px;
+            height: 12px;
+        }
+        .ov-detail-header {
+            margin-bottom: 36px;
+        }
+        .ov-table-wrap {
+            width: 100%;
+            border-top: 1px solid var(--deep);
+        }
+        .ov-holdings-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+        }
+        .ov-holdings-table thead th {
+            padding: 14px 14px;
+            border-bottom: 1px solid rgba(44, 58, 48, 0.22);
+            font-size: 10.5px;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+            white-space: nowrap;
+        }
+        .ov-holdings-table thead th:first-child { padding-left: 0; }
+        .ov-holdings-table thead th:last-child { padding-right: 0; }
+        .ov-holdings-table thead th.is-num,
+        .ov-holdings-table tbody td.is-num {
+            text-align: right;
+        }
+        .ov-th-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: transparent;
+            border: none;
+            padding: 2px 0;
+            font-family: 'Roboto', sans-serif;
+            font-size: 10.5px;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: inherit;
+            cursor: pointer;
+            transition: color 0.15s ease;
+        }
+        .ov-holdings-table thead th.is-num .ov-th-btn {
+            flex-direction: row-reverse;
+        }
+        .ov-th-btn:hover { color: var(--ink); }
+        .ov-th-btn.is-sorted {
+            color: var(--gold-text);
+            font-weight: 600;
+        }
+        .ov-sort-icon {
+            display: inline-flex;
+            flex-direction: column;
+            gap: 1.5px;
+            opacity: 0.45;
+            transition: opacity 0.15s ease;
+        }
+        .ov-th-btn:hover .ov-sort-icon,
+        .ov-th-btn.is-sorted .ov-sort-icon {
+            opacity: 1;
+        }
+        .ov-sort-icon svg {
+            width: 8px;
+            height: 5px;
+            display: block;
+        }
+        .ov-sort-up,
+        .ov-sort-down {
+            opacity: 0.35;
+        }
+        .ov-th-btn.is-sorted[data-dir="asc"] .ov-sort-up,
+        .ov-th-btn.is-sorted[data-dir="desc"] .ov-sort-down {
+            opacity: 1;
+            color: var(--gold-text);
+        }
+        .ov-holdings-table tbody tr {
+            border-bottom: 1px solid rgba(44, 58, 48, 0.09);
+            transition: background 0.12s ease;
+        }
+        .ov-holdings-table tbody tr:hover {
+            background: rgba(44, 58, 48, 0.025);
+        }
+        .ov-holdings-table tbody td {
+            padding: 17px 14px;
+            font-size: 13.5px;
+            color: var(--ink);
+            vertical-align: middle;
+        }
+        .ov-holdings-table tbody td:first-child { padding-left: 0; font-weight: 400; }
+        .ov-holdings-table tbody td:last-child { padding-right: 0; color: var(--deep-muted); }
+        .ov-holdings-table tbody td.ov-td-sector { color: var(--deep-light); }
+        .ov-holdings-table tbody td.ov-td-val {
+            font-weight: 400;
+            color: var(--ink);
+        }
+        .ov-holdings-table tbody td.ov-td-weight {
+            color: var(--gold-text);
+            font-weight: 500;
+        }
+
+        @media (max-width: 720px) {
+            .ov-holdings-table thead { display: none; }
+            .ov-holdings-table,
+            .ov-holdings-table tbody,
+            .ov-holdings-table tr,
+            .ov-holdings-table td {
+                display: block;
+                width: 100%;
+            }
+            .ov-holdings-table tbody tr {
+                display: grid;
+                grid-template-columns: minmax(0, 1fr) auto;
+                gap: 4px 12px;
+                padding: 12px 2px;
+            }
+            .ov-holdings-table tbody td,
+            .ov-holdings-table tbody td:first-child,
+            .ov-holdings-table tbody td:last-child {
+                padding: 0;
+            }
+            .ov-holdings-table tbody td.ov-td-name {
+                grid-column: 1;
+                font-size: 13.5px;
+                font-weight: 600;
+            }
+            .ov-holdings-table tbody td.ov-td-val {
+                grid-column: 2;
+                grid-row: 1;
+                text-align: right;
+                font-size: 13px;
+            }
+            .ov-holdings-table tbody td.ov-td-sector {
+                grid-column: 1;
+                grid-row: 2;
+                font-size: 11.5px;
+                color: var(--deep-light);
+            }
+            .ov-holdings-table tbody td.ov-td-weight {
+                grid-column: 2;
+                grid-row: 2;
+                text-align: right;
+                font-size: 11.5px;
+            }
+            .ov-holdings-table tbody td.ov-td-country {
+                grid-column: 1 / -1;
+                grid-row: 3;
+                font-size: 11.5px;
+                color: var(--deep-muted);
+            }
+        }
+
+        /* ===== Footer: Dark Green Top Line + Two Colors ===== */
+        footer {
+            position: relative;
+            width: 100%;
+            min-height: 44px;
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 0 24px;
+            border-top: 1px solid rgba(44,58,48,0.2);
+            color: var(--deep-light);
+            font-size: 10px; font-weight: 400;
+            letter-spacing: 0.14em;
+            background: var(--bg);
+        }
+        footer .accent { color: var(--gold-text); }
+        .footer-time {
+            margin-left: auto;
+            font-size: inherit;
+            font-weight: 400;
+            color: var(--deep-light);
+            letter-spacing: 0.12em;
+            font-variant-numeric: tabular-nums;
+            font-feature-settings: 'tnum' 1;
+        }
+
+        /* ===== Responsive Layouts ===== */
+        @media (min-width: 768px) {
+            header { padding: 18px 48px; }
+            .brand { font-size: 24px; }
+            .portfolio-section { padding: clamp(18px, 2.8vh, 34px) 48px clamp(16px, 2.4vh, 28px); }
+            footer { padding: 0 48px; font-size: 12px; }
+        }
+        @media (max-width: 1080px) {
+            .top-screen {
+                height: auto;
+                min-height: calc(100vh - 44px);
+                min-height: calc(100dvh - 44px);
+                overflow: visible;
+            }
+        }
+        @media (max-width: 768px) {
+            header { padding: 14px 16px; }
+            .portfolio-section {
+                padding: 24px 16px 48px;
+            }
+        }
+        @media (max-width: 580px) {
+            header { padding: 12px 14px; }
+            .brand {
+                font-size: 17px;
+                letter-spacing: 0;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+
+            .portfolio-section {
+                padding: 28px 14px 48px;
+            }
+            .ov-header,
+            .ov-detail-header {
+                margin-bottom: 0;
+                padding-bottom: 24px;
+            }
+            .ov-detail-header {
+                padding-bottom: 0;
+                margin-bottom: 24px;
+            }
+            footer {
+                flex-direction: row;
+                height: 34px;
+                min-height: 34px;
+                padding: 0 14px;
+                justify-content: center;
+                align-items: center;
+                font-size: 9.5px;
+            }
+            .footer-time {
+                display: none; /* Hide UTC on narrow screens to guarantee single-line slim footer */
+            }
+        }
+
+        /* ===== Feature Additions (11 Institutional Enhancements) ===== */
+        .brand { cursor: pointer; }
+        .header-right {
+            display: inline-flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .header-action-btn {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid transparent;
+            padding: 2px 0;
+            font-family: 'Roboto', sans-serif;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--deep-light);
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+            white-space: nowrap;
+            transition: color 0.18s ease, border-color 0.18s ease;
+        }
+        .header-action-btn:hover {
+            color: var(--gold-text);
+            border-bottom-color: var(--gold);
+        }
+        .header-action-btn.is-active {
+            color: var(--gold-text);
+            border-bottom-color: var(--gold);
+        }
+        .header-action-btn svg {
+            width: 13px;
+            height: 13px;
+            flex-shrink: 0;
+        }
+
+
+        /* Mini Toggle (Detail View Table | Treemap) */
+        .ov-mini-toggle {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .ov-mini-toggle-btn {
+            background: transparent;
+            border: none;
+            border-bottom: 1.5px solid transparent;
+            padding: 2px 0;
+            font-family: 'Roboto', sans-serif;
+            font-size: 10px;
+            font-weight: 500;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+            cursor: pointer;
+            transition: color 0.16s ease, border-color 0.16s ease;
+        }
+        .ov-mini-toggle-btn:hover { color: var(--ink); }
+        .ov-mini-toggle-btn.is-active {
+            color: var(--ink);
+            border-bottom-color: var(--gold);
+        }
+        .ov-mini-sep {
+            width: 1px;
+            height: 10px;
+            background: rgba(44, 58, 48, 0.2);
+        }
+
+        /* Feature 11: Detail View Table | Treemap Toggle & Treemap Layout */
+        .ov-detail-nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .ov-treemap-wrap {
+            position: relative;
+            width: 100%;
+            height: min(56vh, 520px);
+            min-height: 340px;
+            border-top: 1px solid var(--deep);
+            padding-top: 14px;
+        }
+        .ov-treemap-wrap[hidden],
+        .ov-table-wrap[hidden] { display: none; }
+        .ov-treemap-canvas {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            background: rgba(44, 58, 48, 0.04);
+        }
+        .ov-tm-tile {
+            position: absolute;
+            box-sizing: border-box;
+            border: 1.5px solid var(--bg);
+            padding: 10px 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+            cursor: default;
+            transition: filter 0.16s ease, border-color 0.16s ease;
+        }
+        .ov-tm-tile:hover {
+            filter: brightness(1.07);
+            border-color: var(--gold);
+            z-index: 4;
+        }
+        .ov-tm-name {
+            font-size: 12px;
+            font-weight: 500;
+            line-height: 1.25;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+        .ov-tm-meta {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 8px;
+            margin-top: 4px;
+            font-size: 11px;
+        }
+        .ov-tm-val { opacity: 0.9; white-space: nowrap; }
+        .ov-tm-pct { font-weight: 600; white-space: nowrap; }
+        .ov-tm-tooltip {
+            position: absolute;
+            pointer-events: none;
+            z-index: 30;
+            background: var(--chart-badge-bg);
+            color: var(--chart-badge-text);
+            border: 1px solid var(--gold);
+            padding: 8px 11px;
+            font-size: 11.5px;
+            line-height: 1.45;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.12s ease;
+        }
+        .ov-tm-tooltip.visible { opacity: 1; }
+        /* Editorial Header KPI Group (Right-aligned opposite Total Market Value) */
+        .ov-header-kpis {
+            display: inline-flex;
+            align-items: flex-end;
+            gap: 0;
+            flex-shrink: 0;
+            padding-bottom: 4px;
+        }
+        .ov-kpi-cell {
+            padding: 0 24px;
+            border-right: 1px solid rgba(44, 58, 48, 0.14);
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .ov-kpi-cell:first-child { padding-left: 0; }
+        .ov-kpi-cell:last-child { border-right: none; padding-right: 0; }
+        .ov-kpi-k {
+            font-size: 9.5px;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+            white-space: nowrap;
+        }
+        .ov-kpi-v-row {
+            display: flex;
+            align-items: baseline;
+            gap: 7px;
+            white-space: nowrap;
+        }
+        .ov-kpi-v {
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--ink);
+            letter-spacing: -0.01em;
+        }
+        .ov-kpi-v.is-pos { color: #3e6b4e; }
+        .ov-kpi-v.is-neg { color: #a64234; }
+        .ov-kpi-sub {
+            font-size: 11px;
+            color: var(--gold-text);
+        }
+        @media (max-width: 900px) {
+            .ov-header-kpis {
+                width: 100%;
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                padding-top: 14px;
+                padding-bottom: 0;
+                border-top: 1px solid rgba(44, 58, 48, 0.1);
+            }
+            .ov-kpi-cell {
+                padding: 0 12px;
+            }
+            .ov-kpi-v { font-size: 14px; }
+            .ov-kpi-v-row { flex-wrap: wrap; gap: 3px 6px; }
+        }
+        @media (max-width: 520px) {
+            .ov-header-kpis {
+                grid-template-columns: 1fr 1fr;
+                gap: 12px 0;
+            }
+            .ov-kpi-cell:nth-child(2) { border-right: none; padding-right: 0; }
+            .ov-kpi-cell:nth-child(3) { padding-left: 0; border-right: none; grid-column: 1 / -1; }
+        }
+
+
+        /* Feature 2: Partner Letter Slide-Over Drawer */
+        .ov-drawer-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(33, 31, 26, 0.34);
+            z-index: 90;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.25s ease;
+        }
+        .ov-drawer-backdrop.open {
+            opacity: 1;
+            pointer-events: auto;
+        }
+        .ov-letter-drawer {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            width: min(540px, 100vw);
+            background: #faf8f4;
+            border-left: 1px solid rgba(44, 58, 48, 0.2);
+            box-shadow: -20px 0 48px rgba(33, 31, 26, 0.12);
+            z-index: 100;
+            transform: translateX(100%);
+            transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            user-select: text;
+        }
+        .ov-letter-drawer.open {
+            transform: translateX(0);
+        }
+        .ov-letter-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 32px;
+            border-bottom: 1px solid rgba(44, 58, 48, 0.14);
+        }
+        .ov-letter-kicker {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            color: var(--gold-text);
+        }
+        .ov-letter-close {
+            background: transparent;
+            border: 1px solid rgba(44, 58, 48, 0.2);
+            width: 28px;
+            height: 28px;
+            font-size: 16px;
+            line-height: 1;
+            color: var(--deep);
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            transition: border-color 0.15s, color 0.15s;
+        }
+        .ov-letter-close:hover {
+            border-color: var(--gold);
+            color: var(--gold-text);
+        }
+        .ov-letter-body {
+            flex: 1;
+            overflow-y: auto;
+            padding: 32px 36px 44px;
+            color: var(--ink);
+        }
+        .ov-letter-date {
+            font-size: 11px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+            margin-bottom: 10px;
+        }
+        .ov-letter-title {
+            font-size: 28px;
+            font-weight: 500;
+            line-height: 1.2;
+            margin: 0 0 22px;
+            color: var(--ink);
+        }
+        .ov-letter-body p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: #312f2a;
+            margin: 0 0 16px;
+        }
+        .ov-letter-quote {
+            border-left: 2px solid var(--gold);
+            padding: 4px 0 4px 16px;
+            margin: 22px 0;
+            font-family: 'Roboto', sans-serif;
+            font-style: italic;
+            font-size: 16.5px;
+            line-height: 1.6;
+            color: var(--deep);
+        }
+        .ov-letter-pillars {
+            border-top: 1px solid rgba(44, 58, 48, 0.14);
+            border-bottom: 1px solid rgba(44, 58, 48, 0.14);
+            padding: 16px 0;
+            margin: 22px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .ov-letter-pillar {
+            font-size: 13px;
+            line-height: 1.6;
+            color: var(--deep);
+        }
+        .ov-letter-pillar strong {
+            color: var(--ink);
+            font-weight: 600;
+            letter-spacing: 0.04em;
+        }
+        .ov-letter-sign {
+            margin-top: 26px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 17px;
+            color: var(--ink);
+        }
+        .ov-letter-sign span {
+            display: block;
+            font-family: 'Roboto', sans-serif;
+            font-size: 10.5px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+            margin-top: 4px;
+        }
+
+        @media (max-width: 900px) {
+            .ov-chart-kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .ov-kpi-cell:nth-child(2) { border-right: none; }
+            .ov-kpi-cell:nth-child(1), .ov-kpi-cell:nth-child(2) { border-bottom: 1px solid rgba(44, 58, 48, 0.1); }
+            .ov-kpi-cell:nth-child(3) { padding-left: 0; }
+        }
+
+
+        /* ===== 6 New Enhancements: Letter Tabs, Monthly Matrix, Privacy & Vault Dark, Drawdown ===== */
+        /* Feature 1: Partner Letter Tabs */
+        .ov-letter-tabs {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 0 32px;
+            border-bottom: 1px solid rgba(44, 58, 48, 0.12);
+            flex-shrink: 0;
+        }
+        .ov-letter-tab {
+            background: transparent;
+            border: none;
+            border-bottom: 1.5px solid transparent;
+            padding: 12px 0 10px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 10.5px;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+            cursor: pointer;
+            transition: color 0.16s ease, border-color 0.16s ease;
+        }
+        .ov-letter-tab:hover { color: var(--ink); }
+        .ov-letter-tab.is-active {
+            color: var(--ink);
+            border-bottom-color: var(--gold);
+        }
+        .ov-letter-panel[hidden] { display: none; }
+        .ov-gov-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px 20px;
+            margin: 18px 0 24px;
+            padding: 16px 0;
+            border-top: 1px solid rgba(44, 58, 48, 0.14);
+            border-bottom: 1px solid rgba(44, 58, 48, 0.14);
+        }
+        .ov-gov-item {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+        .ov-gov-k {
+            font-size: 9.5px;
+            font-weight: 500;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: var(--deep-muted);
+        }
+        .ov-gov-v {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--ink);
+        }
+        .ov-gov-note {
+            font-size: 11px;
+            color: var(--gold-text);
+        }
+
+
+
+        /* ===== Traceability & Ledger Enhancements ===== */
+        .ov-holdings-table tbody tr.is-clickable {
+            cursor: pointer;
+            transition: background-color 0.15s ease;
+        }
+        .ov-holdings-table tbody tr.is-clickable:hover {
+            background: rgba(44, 58, 48, 0.045);
+        }
+        .ov-ret-pos { color: #3e6b4e; font-weight: 500; }
+        .ov-ret-neg { color: #a64234; font-weight: 500; }
+        .ov-trace-hint {
+            font-size: 11px;
+            color: var(--ink-muted);
+            margin-left: 6px;
+            opacity: 0.7;
+        }
+        .ov-ledger-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 12px;
+            margin-top: 12px;
+        }
+        .ov-ledger-table th, .ov-ledger-table td {
+            padding: 8px 6px;
+            border-bottom: 1px solid rgba(44, 58, 48, 0.1);
+            text-align: left;
+            vertical-align: top;
+        }
+        .ov-ledger-table th {
+            font-size: 10px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--ink-muted);
+        }
+        .ov-ledger-table td.is-num, .ov-ledger-table th.is-num { text-align: right; }
+        .ov-tx-badge {
+            display: inline-block;
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            letter-spacing: 0.04em;
+            background: rgba(44, 58, 48, 0.08);
+            color: var(--ink);
+        }
+        .ov-tx-badge.is-buy { background: rgba(62, 107, 78, 0.14); color: #2d533b; }
+        .ov-tx-badge.is-deposit { background: rgba(140, 122, 75, 0.16); color: #68572d; }
+        .ov-tx-badge.is-sell { background: rgba(166, 66, 52, 0.14); color: #8c3125; }
+    </style>
+</head>
 <body>
-<header>
-  <div class="brand" id="brand" title="Return to Portfolio Overview">Chance Roche <span class="ba">&amp;</span> Family</div>
-  <nav class="hnav" id="hnav"></nav>
+<div class="top-screen">
+<!-- Header -->
+<header class="z50">
+    <div class="header-inner">
+        <div class="brand font-display" id="ov-brand-home" title="Return to Portfolio Overview">Chance Roche &amp; Family</div>
+        <div class="header-right">
+            <button type="button" class="header-action-btn" data-home="total"><span>Overview</span></button>
+            <button type="button" class="header-action-btn" data-home="short"><span>Short-Term</span></button>
+            <button type="button" class="header-action-btn" data-home="long"><span>Long-Term</span></button>
+            <button type="button" class="header-action-btn" id="ov-equities-btn" aria-label="View Equities holdings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                <span>Equities</span>
+            </button>
+            <button type="button" class="header-action-btn" id="ov-letter-btn" aria-haspopup="dialog" aria-controls="ov-letter-drawer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"></path><polyline points="4,7 12,13 20,7"></polyline></svg>
+                <span>Partner Letter</span>
+            </button>
+        </div>
+    </div>
 </header>
-<main id="app"></main>
-<footer><span>&copy; <span id="yr">2026</span> <span class="accent">Chance Roche &amp; Family</span>. All rights reserved.</span><span id="foot-r"></span></footer>
-<div class="backdrop" id="backdrop"></div>
-<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-hidden="true">
-  <div class="d-head"><span class="d-kicker" id="d-kicker"></span><button class="d-close" id="d-close" aria-label="Close">&times;</button></div>
-  <div class="d-tabs" id="d-tabs" hidden></div>
-  <div class="d-body" id="d-body"></div>
+
+<!-- Section 1: Global Portfolio Overview -->
+<section class="portfolio-section" id="portfolio-overview" aria-label="Portfolio Overview">
+    <div class="ov-container">
+        <div class="ov-overview-view" id="ov-overview-view">
+            <div class="ov-header">
+                <div class="ov-hero-left" id="ov-market-cap-trigger">
+                    <div class="ov-eyebrow">
+                        <span id="ov-eyebrow-text">TOTAL MARKET VALUE</span>
+                    </div>
+                    <div class="ov-total-row">
+                        <span class="ov-total-value" id="market-cap-ticker">$0.00</span>
+                        <span class="ov-total-unit" id="ov-total-unit">CNY</span>
+                    </div>
+                </div>
+                <div class="ov-header-kpis" id="ov-chart-kpi-strip" aria-label="Portfolio performance metrics">
+                    <div class="ov-kpi-cell">
+                        <span class="ov-kpi-k">Since Inception</span>
+                        <div class="ov-kpi-v-row">
+                            <span class="ov-kpi-v is-pos font-mono" id="ov-kpi-inception-pct">+0.00%</span>
+                            <span class="ov-kpi-sub font-mono" id="ov-kpi-inception-abs">+¥0.00</span>
+                        </div>
+                    </div>
+                    <div class="ov-kpi-cell">
+                        <span class="ov-kpi-k">Annualized (TWR)</span>
+                        <div class="ov-kpi-v-row">
+                            <span class="ov-kpi-v font-mono" id="ov-kpi-cagr">+0.00%</span>
+                            <span class="ov-kpi-sub font-mono" id="ov-kpi-proj-target">Since 2026</span>
+                        </div>
+                    </div>
+                    <div class="ov-kpi-cell">
+                        <span class="ov-kpi-k">Max Drawdown</span>
+                        <div class="ov-kpi-v-row">
+                            <span class="ov-kpi-v is-neg font-mono" id="ov-kpi-mdd">-0.00%</span>
+                            <span class="ov-kpi-sub font-mono">Peak-to-Trough</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Full-Width Live Performance & NAV Chart -->
+            <div class="ov-perf-card" id="ov-perf-card">
+                    <div class="ov-chart-stage-wrap">
+                        <div class="stage" id="chart-stage">
+                            <div class="layer z0">
+                                <canvas id="chart-canvas" role="img"
+                                        aria-label="Chance Roche &amp; Family Total Assets USD performance chart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+        </div>
+
+        <!-- Asset Class Drill-Down View -->
+        <div class="ov-detail-view" id="ov-detail-view" hidden>
+            <div class="ov-detail-nav">
+                <button type="button" class="ov-back-btn" id="ov-detail-back">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    <span>Back to Overview</span>
+                </button>
+                <div class="ov-mini-toggle" id="ov-detail-view-toggle" role="group" aria-label="Holdings view mode">
+                    <button type="button" class="ov-mini-toggle-btn is-active" data-detail-mode="table" aria-pressed="true">Table</button>
+                    <span class="ov-mini-sep" aria-hidden="true"></span>
+                    <button type="button" class="ov-mini-toggle-btn" data-detail-mode="treemap" aria-pressed="false">Treemap</button>
+                </div>
+            </div>
+            <div class="ov-detail-header">
+                <div class="ov-eyebrow" id="ov-detail-eyebrow">EQUITIES</div>
+                <div class="ov-total-row">
+                    <span class="ov-total-value font-mono" id="ov-detail-value">$0</span>
+                    <span class="ov-total-unit" id="ov-detail-unit">CNY</span>
+                </div>
+            </div>
+            <div class="ov-table-wrap" id="ov-table-wrap">
+                <table class="ov-holdings-table" id="ov-holdings-table">
+                    <thead id="ov-holdings-thead"></thead>
+                    <tbody id="ov-holdings-tbody"></tbody>
+                </table>
+            </div>
+            <div class="ov-treemap-wrap" id="ov-treemap-wrap" hidden>
+                <div class="ov-treemap-canvas" id="ov-treemap-canvas"></div>
+                <div class="ov-tm-tooltip" id="ov-tm-tooltip" role="status"></div>
+            </div>
+        </div>
+    </div>
+<div class="ov-detail-view" id="splice-view" hidden>
+            <div class="ov-detail-nav">
+                <button type="button" class="ov-back-btn" id="splice-back">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                    <span>Back to Overview</span>
+                </button>
+                <div class="ov-mini-toggle" id="splice-nav"></div>
+            </div>
+            <div class="ov-detail-header">
+                <div class="ov-eyebrow" id="splice-eyebrow"></div>
+                <div class="ov-total-row"><span class="ov-total-value" id="splice-title"></span></div>
+            </div>
+            <div id="splice-body"></div>
+        </div>
+    </div>
+</section>
+</div>
+
+<!-- Footer -->
+<footer class="z50">
+    <span>&copy; <span id="footer-year">2026</span> <span class="accent">Chance Roche &amp; Family</span>. All rights reserved.</span>
+</footer>
+
+
+<!-- Asset Traceability Slide-Over Drawer -->
+<div class="ov-drawer-backdrop" id="ov-trace-backdrop"></div>
+<aside class="ov-letter-drawer" id="ov-trace-drawer" role="dialog" aria-modal="true" aria-labelledby="ov-trace-title" aria-hidden="true">
+    <div class="ov-letter-head">
+        <span class="ov-letter-kicker" id="ov-trace-kicker">Position Traceability &middot; Cost Ledger</span>
+        <button type="button" class="ov-letter-close" id="ov-trace-close" aria-label="Close position traceability">&times;</button>
+    </div>
+    <div class="ov-letter-body" id="ov-trace-body"></div>
 </aside>
+
+<!-- Feature 2: Partner Letter Slide-Over Drawer -->
+<div class="ov-drawer-backdrop" id="ov-letter-backdrop"></div>
+<aside class="ov-letter-drawer" id="ov-letter-drawer" role="dialog" aria-modal="true" aria-labelledby="ov-letter-title" aria-hidden="true">
+    <div class="ov-letter-head">
+        <span class="ov-letter-kicker" id="ov-letter-kicker">Partner Memorandum &middot; Private Circulation</span>
+        <button type="button" class="ov-letter-close" id="ov-letter-close" aria-label="Close partner letter">&times;</button>
+    </div>
+    <div class="ov-letter-tabs" id="ov-letter-tabs" role="tablist" aria-label="Partner Memorandum Sections">
+        <button type="button" class="ov-letter-tab is-active" role="tab" data-letter-tab="letter" aria-selected="true">Letter</button>
+        <button type="button" class="ov-letter-tab" role="tab" data-letter-tab="governance" aria-selected="false">Governance &amp; Risk</button>
+        <button type="button" class="ov-letter-tab" role="tab" data-letter-tab="ledger" aria-selected="false">Ledger</button>
+    </div>
+    <div class="ov-letter-body">
+        <div class="ov-letter-panel" id="ov-letter-panel-letter"></div>
+        <div class="ov-letter-panel" id="ov-letter-panel-governance" hidden></div>
+        <div class="ov-letter-panel" id="ov-letter-panel-ledger" hidden></div>
+    </div>
+</aside>
+
 <script>
-const $=id=>document.getElementById(id),app=$('app');
-const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fmt=v=>(+v||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
-const mo=v=>'$'+fmt(v),sg=v=>((+v||0)<0?'-$':'+$')+fmt(Math.abs(+v||0));
-const sh=v=>(+v||0).toLocaleString('en-US',{maximumFractionDigits:4});
-const pc=v=>(+v||0)>=0?'pos':'neg';
-let S={daily:[],monthly:[],cash:[],vals:[],prices:{}};
-let timer=null,chartPts=[],hoverI=-1;
+// =========================================================================
+// [Security Component] - Disable F12, Right-click, and Copying
+// =========================================================================
+document.addEventListener('contextmenu', e => e.preventDefault());
+document.addEventListener('selectstart', e => e.preventDefault());
+document.addEventListener('copy', e => e.preventDefault());
+document.addEventListener('cut', e => e.preventDefault());
 
-/* ---- our data model (unchanged): JSON + daily GitHub Actions prices ---- */
-function holdings(){
-  const hs={};let inflow=0,bought=0;
-  for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
-    inflow+=+r.cashInflow||0;
-    for(const i of r.items||[]){
-      const tk=String(i.ticker||'').toUpperCase();if(!tk)continue;
-      const h=hs[tk]??={ticker:tk,asset:i.asset||tk,shares:0,cost:0,hist:[]};
-      h.shares+=+i.shares||0;h.cost+=+i.amount||0;bought+=+i.amount||0;
-      h.hist.push({date:r.date,shares:+i.shares||0,amount:+i.amount||0});
+document.addEventListener('keydown', e => {
+    // Disable F12
+    if (e.key === 'F12' || e.keyCode === 123) {
+        e.preventDefault();
+        return false;
     }
-  }
-  const META={VT:['Vanguard Total World Stock ETF','Global Equity','Global'],ANT:['Anthropic (ANT)','Artificial Intelligence','United States'],
-    GOOGL:['Alphabet (GOOGL)','Internet','United States'],META:['Meta Platforms (META)','Social Media','United States'],
-    AAPL:['Apple (AAPL)','Consumer Electronics','United States'],OPENAI:['OpenAI','Artificial Intelligence','United States'],
-    BYTEDANCE:['ByteDance','Internet','China']};
-  const rows=Object.values(hs).map(h=>{
-    const px=+S.prices[h.ticker]||0,m= META[h.ticker]||[h.asset,'—','—'];
-    const value=h.shares>0&&px>0?h.shares*px:0;
-    return {...h,name:m[0],sector:m[1],country:m[2],price:px,value,
-      pnl:value-h.cost,ret:h.cost>0?(value-h.cost)/h.cost*100:null};
-  }).sort((a,b)=>b.value-a.value||b.cost-a.cost);
-  const cash=Math.max(0,inflow-bought);
-  const total=rows.reduce((s,h)=>s+h.value,0)+cash;
-  rows.forEach(h=>h.weight=total>0?h.value/total*100:0);
-  return {rows,cash,total,inflow,bought};
-}
-const latestMonthly=()=>[...S.monthly].sort((a,b)=>String(b.cycleStart||b.date).localeCompare(String(a.cycleStart||a.date)))[0];
-const latestVal=()=>[...S.vals].sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0];
-function shortAt(t){
-  const m=latestMonthly();if(!m)return 0;
-  const start=new Date((m.cycleStart||m.date)+'T00:00:00Z').getTime();
-  const end=Date.UTC(new Date(start).getUTCFullYear(),new Date(start).getUTCMonth()+1,1);
-  const raw=Math.min(1,Math.max(0,(t-start)/(end-start)));
-  return (+m.retainedPrincipal||0)*Math.pow(2,raw);
-}
-function longAt(t){
-  const v=latestVal();if(!v)return holdings().total;
-  const pts=[...S.vals].sort((a,b)=>String(a.date).localeCompare(String(b.date)))
-    .map(x=>[new Date(x.date+'T00:00:00Z').getTime(),+x.valuation]);
-  const pxT=new Date((S.prices.date||v.date)+'T00:00:00Z').getTime(),pxV=holdings().total;
-  const ex=pts.find(p=>p[0]===pxT);if(ex)ex[1]=pxV;else pts.push([pxT,pxV]);
-  pts.sort((a,b)=>a[0]-b[0]);
-  const vt=pts[pts.length-1][0],vv=pts[pts.length-1][1];
-  if(t<=vt){
-    if(t<=pts[0][0])return pts[0][1];
-    for(let i=1;i<pts.length;i++)if(t<=pts[i][0]){
-      const [t0,v0]=pts[i-1],[t1,v1]=pts[i];return v0+(v1-v0)*(t-t0)/(t1-t0);}
-    return pts[pts.length-1][1];
-  }
-  return vv*Math.pow(1.10,(t-vt)/(365*864e5));
-}
-const totalAt=t=>shortAt(t)+longAt(t);
-
-/* ---- header / subnav ---- */
-const NAV=[['Overview','#/'],['Short-Term','#/short-term'],['Long-Term','#/long-term'],['Equities','#/long-term/equity-holdings']];
-function renderNav(route){
-  $('hnav').innerHTML=NAV.map(([l,h])=>`<a class="hbtn${route===h?' on':''}" href="${h}">${l}</a>`).join('')
-    +`<button class="hbtn" id="letter-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4h16v16H4z"/><polyline points="4,7 12,13 20,7"/></svg><span>Partner Letter</span></button>`;
-  $('letter-btn').onclick=()=>openLetter('letter');
-}
-const SUB={short:[['Capital Activity','#/short-term/daily-log'],['Monthly Report','#/short-term/monthly-report'],['Financial Statements','#/short-term/financial-statements']],
-  long:[['Equity Holdings','#/long-term/equity-holdings'],['Cash & Purchases','#/long-term/cash-and-purchases'],['Financial Statements','#/long-term/financial-statements']]};
-const subnav=(k,cur)=>`<div class="subnav">${SUB[k].map(([l,h])=>`<a href="${h}" class="${cur===h?'on':''}">${l}</a>`).join('')}</div>`;
-
-/* ---- three homepages on the base layout ---- */
-function home(kind){
-  const now=Date.now(),m=latestMonthly(),v=latestVal(),H=holdings();
-  const start=new Date((m.cycleStart||m.date)+'T00:00:00Z').getTime();
-  const cycleEnd=Date.UTC(new Date(start).getUTCFullYear(),new Date(start).getUTCMonth()+1,1);
-  const cfg={
-    total:{route:'#/',eye:'Total Market Value',fn:totalAt,base:2e8,
-      kpis:()=>[['Since Inception',sg(totalAt(now)-2e8),((totalAt(now)/2e8-1)*100).toFixed(2)+'%',pc(totalAt(now)-2e8)],
-                ['Short-Term',mo(shortAt(now)),'doubling cycle',''],['Long-Term',mo(longAt(now)),'VT 50% · six companies 50%','']],
-      from:start,to:cycleEnd,note:''},
-    short:{route:'#/short-term',eye:'Short-Term Investment',fn:shortAt,base:+m.retainedPrincipal,
-      kpis:()=>[['Since Inception',sg(shortAt(now)-m.retainedPrincipal),((shortAt(now)/m.retainedPrincipal-1)*100).toFixed(2)+'%',pc(shortAt(now)-m.retainedPrincipal)],
-                ['Cycle Target',mo(m.retainedPrincipal*2),new Date(cycleEnd).toISOString().slice(0,10),''],
-                ['Retained Principal',mo(m.retainedPrincipal),'from '+ (m.cycleStart||m.date),'']],
-      from:start,to:cycleEnd,note:''},
-    long:{route:'#/long-term',eye:'Long-Term Investment',fn:longAt,base:H.inflow,
-      kpis:()=>[['Since Inception',sg(longAt(now)-H.inflow),((longAt(now)/H.inflow-1)*100).toFixed(2)+'%',pc(longAt(now)-H.inflow)],
-                ['Cash Reserve',mo(H.cash),(H.total?H.cash/H.total*100:0).toFixed(2)+'% held for OpenAI · ByteDance',''],
-                ['Prices As Of',esc(S.prices.date||'—'),'daily close, updated automatically','']],
-      from:start,to:Math.max(now+864e5,Date.UTC(2026,11,31)),note:''}
-  }[kind];
-  renderNav(cfg.route);
-  app.innerHTML=(kind==='total'?'':subnav(kind,cfg.route))+`
-    <div class="ov-head"><div><div class="eyebrow">${cfg.eye}</div>
-      <div class="total-row"><span class="total" id="big">$0.00</span><span class="unit">USD</span></div></div>
-      <div class="kpis">${cfg.kpis().map(([k,val,sub,cls])=>`<div class="kpi"><span class="kpi-k">${k}</span>
-        <div class="kpi-vrow"><span class="kpi-v ${cls}">${val}</span><span class="kpi-sub">${sub}</span></div></div>`).join('')}</div></div>
-    <div class="chart-wrap"><canvas id="chart"></canvas><div class="tip" id="tip"></div></div>
-    ${cfg.note?`<div class="note">${cfg.note}</div>`:''}`;
-  const tick=()=>{$('big').textContent=mo(cfg.fn(Date.now()));};
-  tick();clearInterval(timer);timer=setInterval(tick,100);
-  const N=140;chartPts=Array.from({length:N+1},(_,i)=>{const t=cfg.from+(cfg.to-cfg.from)*i/N;return[t,cfg.fn(t)];});
-  drawChart();bindChart();
-}
-function drawChart(){
-  const c=$('chart');if(!c||!chartPts.length)return;
-  const r=c.parentElement.getBoundingClientRect(),dpr=devicePixelRatio||1;
-  c.width=r.width*dpr;c.height=r.height*dpr;
-  const x=c.getContext('2d');x.scale(dpr,dpr);
-  const W=r.width,H=r.height,L=8,R=92,T=14,B=30,pw=W-L-R,ph=H-T-B;
-  let lo=Math.min(...chartPts.map(p=>p[1])),hi=Math.max(...chartPts.map(p=>p[1]));
-  const pad=(hi-lo)*0.12||hi*0.01;lo-=pad;hi+=pad;
-  const X=t=>L+(t-chartPts[0][0])/(chartPts[chartPts.length-1][0]-chartPts[0][0])*pw;
-  const Y=v=>T+ph-(v-lo)/(hi-lo)*ph;
-  x.font='10.5px Roboto, sans-serif';x.fillStyle='rgba(111,88,38,.85)';
-  for(let i=0;i<=4;i++){const v=lo+(hi-lo)*i/4,y=Y(v);
-    x.strokeStyle='rgba(44,58,48,.06)';x.beginPath();x.moveTo(L,y);x.lineTo(L+pw,y);x.stroke();
-    x.fillText('$'+(v/1e6).toFixed(v>1.5e8?0:1)+'M',L+pw+10,y+3);}
-  const fmtD=t=>new Date(t).toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'});
-  const xn=W<600?2:4;for(let i=0;i<=xn;i++){const t=chartPts[0][0]+(chartPts[chartPts.length-1][0]-chartPts[0][0])*i/xn;
-    x.fillStyle='rgba(44,58,48,.45)';x.fillText(fmtD(t),Math.min(X(t),L+pw-44),H-8);}
-  x.beginPath();chartPts.forEach(([t,v],i)=>i?x.lineTo(X(t),Y(v)):x.moveTo(X(t),Y(v)));
-  x.strokeStyle='#2c3a30';x.lineWidth=1.6;x.stroke();
-  x.lineTo(X(chartPts[chartPts.length-1][0]),T+ph);x.lineTo(L,T+ph);x.closePath();
-  x.fillStyle='rgba(44,58,48,.05)';x.fill();
-  const now=Date.now();
-  if(now>chartPts[0][0]&&now<chartPts[chartPts.length-1][0]){
-    x.strokeStyle='rgba(154,125,63,.45)';x.setLineDash([3,3]);
-    x.beginPath();x.moveTo(X(now),T);x.lineTo(X(now),T+ph);x.stroke();x.setLineDash([]);}
-  if(hoverI>=0&&chartPts[hoverI]){const[t,v]=chartPts[hoverI];
-    x.strokeStyle='rgba(33,31,26,.15)';x.beginPath();x.moveTo(X(t),T);x.lineTo(X(t),T+ph);x.stroke();
-    x.fillStyle='#9a7d3f';x.beginPath();x.arc(X(t),Y(v),3.5,0,7);x.fill();}
-  c._geom={L,pw};
-}
-function bindChart(){
-  const c=$('chart'),tip=$('tip');if(!c)return;
-  c.onmousemove=e=>{const r=c.getBoundingClientRect(),g=c._geom;if(!g)return;
-    const ratio=Math.min(1,Math.max(0,(e.clientX-r.left-g.L)/g.pw));
-    hoverI=Math.round(ratio*(chartPts.length-1));drawChart();
-    const[t,v]=chartPts[hoverI];
-    tip.innerHTML=new Date(t).toISOString().slice(0,10)+'<br><b>'+mo(v)+'</b>';
-    tip.style.opacity=1;tip.style.left=Math.min(r.width-150,e.clientX-r.left+14)+'px';
-    tip.style.top=(e.clientY-r.top-10)+'px';};
-  c.onmouseleave=()=>{hoverI=-1;tip.style.opacity=0;drawChart();};
-}
-addEventListener('resize',()=>drawChart());
-
-/* ---- spliced existing pages, in the base layout ---- */
-const tbl=(head,rows)=>`<div class="tbl-wrap"><table><thead><tr>${head.map(h=>h[0]==='!'?`<th class="n">${h.slice(1)}</th>`:`<th>${h}</th>`).join('')}</tr></thead><tbody>${rows}</tbody></table></div>`;
-function pageHead(kind,route,eye,title){
-  renderNav(kind==='long'?'#/long-term':'#/short-term');
-  return subnav(kind,route)+`<div class="ov-head" style="margin-bottom:26px"><div>
-    <div class="eyebrow">${eye}</div><div class="total-row"><span class="total" style="font-size:clamp(26px,3vw,40px)">${title}</span></div></div></div>`;
-}
-function capitalActivity(){
-  const rows=[...S.daily].sort((a,b)=>String(b.date).localeCompare(String(a.date)))
-    .flatMap(r=>(r.trades&&r.trades.length?r.trades:[{symbol:'Initial funding',pnl:r.closingBalance}])
-      .map((t,i,a)=>`<tr><td>${esc(r.date)} ${esc(t.time||'')}</td><td>${esc(t.symbol)} ${esc(t.period||'')}</td>
-        <td class="n ${pc(t.pnl)}">${sg(t.pnl)}</td>
-        <td class="n">${mo(r.closingBalance-a.slice(i+1).reduce((s,x)=>s+(+x.pnl||0),0))}</td></tr>`)).join('');
-  app.innerHTML=pageHead('short','#/short-term/daily-log','Short-Term Investment','Capital Activity')
-    +tbl(['Date','Trade','!P&amp;L','!Closing Balance'],rows||'<tr><td colspan="4" class="dim">No records yet.</td></tr>');
-}
-function monthlyReport(){
-  const rows=[...S.monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(r=>
-    `<tr class="sh"><td colspan="2">${esc(r.title||r.date)}</td></tr>
-     <tr><td>Beginning Principal</td><td class="n">${mo(r.beginningPrincipal)}</td></tr>
-     <tr><td>Monthly P&amp;L</td><td class="n ${pc(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
-     ${r.beginningPrincipal>0?`<tr><td>Net Return</td><td class="n ${pc(r.monthlyPnl)}">${(r.monthlyPnl>=0?'+':'')+(r.monthlyPnl/r.beginningPrincipal*100).toFixed(2)}%</td></tr>`:''}
-     <tr><td>Transferred to Long-Term</td><td class="n neg">-${mo(r.transferredToLongTerm)}</td></tr>
-     <tr class="tt"><td>Retained Principal</td><td class="n">${mo(r.retainedPrincipal)}</td></tr>`).join('');
-  app.innerHTML=pageHead('short','#/short-term/monthly-report','Short-Term Investment','Monthly Report')+tbl(['','!'],rows);
-}
-function statements(kind){
-  let rows='';
-  if(kind==='short'){
-    rows=[...S.monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(r=>
-      `<tr class="sh"><td colspan="2">${esc(r.title||r.date)} — Statement of Income</td></tr>
-       <tr><td>Realized Trading Gains / (Losses)</td><td class="n ${pc(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
-       <tr class="sh"><td colspan="2">Statement of Changes in Equity</td></tr>
-       <tr><td>Beginning Principal</td><td class="n">${mo(r.beginningPrincipal)}</td></tr>
-       <tr><td>Add: Net Profit / (Loss)</td><td class="n ${pc(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
-       <tr><td>Less: Transferred to Long-Term</td><td class="n neg">-${mo(r.transferredToLongTerm)}</td></tr>
-       <tr class="tt"><td>Ending Principal (Retained)</td><td class="n">${mo(r.retainedPrincipal)}</td></tr>`).join('');
-  }else{
-    const H=holdings(),v=latestVal(),val=v?+v.valuation:H.total,un=val-H.cash-H.bought;
-    rows=`<tr class="sh"><td colspan="2">Balance Sheet — Assets</td></tr>
-      <tr><td>Cash and Cash Equivalents</td><td class="n">${mo(H.cash)}</td></tr>
-      <tr><td>Investments, at Cost</td><td class="n">${mo(H.bought)}</td></tr>
-      <tr><td>Unrealized Appreciation / (Depreciation)</td><td class="n ${pc(un)}">${sg(un)}</td></tr>
-      <tr class="tt"><td>Total Assets</td><td class="n">${mo(val)}</td></tr>
-      <tr class="sh"><td colspan="2">Liabilities and Equity</td></tr>
-      <tr><td>Total Liabilities</td><td class="n">${mo(0)}</td></tr>
-      <tr><td>Capital Contributions (Cumulative)</td><td class="n">${mo(H.inflow)}</td></tr>
-      <tr><td>Retained Earnings / Unrealized Gain</td><td class="n ${pc(val-H.inflow)}">${sg(val-H.inflow)}</td></tr>
-      <tr class="tt"><td>Total Liabilities and Equity</td><td class="n">${mo(val)}</td></tr>
-      <tr class="sh"><td colspan="2">Statement of Income</td></tr>
-      <tr><td>Dividends and Interest</td><td class="n">${mo(0)}</td></tr>
-      <tr><td>Realized Gains / (Losses)</td><td class="n">${mo(0)}</td></tr>
-      <tr><td>Unrealized Gains / (Losses)</td><td class="n ${pc(un)}">${sg(un)}</td></tr>`;
-  }
-  app.innerHTML=pageHead(kind,`#/${kind}-term/financial-statements`,kind==='short'?'Short-Term Investment':'Long-Term Investment','Financial Statements')
-    +tbl(['','!USD'],rows)+`<div class="note">All amounts in USD. Valuations are marked to daily closing prices${S.prices.date?' as of '+esc(S.prices.date):''}; the rolling homepage figure is an estimate between statements. Cost basis: FIFO.</div>`;
-}
-function cashPurchases(){
-  let bal=0;const j=[];
-  for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
-    if(+r.cashInflow){bal+=+r.cashInflow;
-      j.push(`<tr><td>${esc(r.date)}</td><td>Cash Inflow</td><td class="n"></td><td class="n"></td><td class="n">${sg(r.cashInflow)}</td><td class="n">${mo(bal)}</td></tr>`);}
-    for(const i of r.items||[]){if(!+i.amount&&!+i.shares)continue;bal-=+i.amount||0;
-      j.push(`<tr><td>${esc(r.date)}</td><td>${esc(i.ticker||i.asset)}</td><td class="n">${sh(i.shares)}</td>
-        <td class="n">${+i.shares>0?mo(i.amount/i.shares):'—'}</td><td class="n">${sg(-i.amount)}</td><td class="n">${mo(bal)}</td></tr>`);}
-  }
-  app.innerHTML=pageHead('long','#/long-term/cash-and-purchases','Long-Term Investment','Cash &amp; Purchases')
-    +tbl(['Date','Description','!Shares','!Price','!Amount','!Balance'],j.reverse().join(''));
-}
-let eqMode='table',eqSort={k:'value',dir:-1};
-function equities(){
-  renderNav('#/long-term/equity-holdings');
-  const H=holdings();
-  const cashRow={ticker:'CASH',name:'Long-Term Cash Reserve',sector:'Cash',country:'—',value:H.cash,
-    weight:H.total?H.cash/H.total*100:0,cost:H.cash,shares:0,price:0,pnl:0,ret:null,hist:[]};
-  const all=[...H.rows,cashRow].map(h=>({...h,
-    buys:(h.hist||[]).filter(t=>t.amount).length,
-    avg:h.shares>0?h.cost/h.shares:null,
-    label:h.name.includes('('+h.ticker+')')||h.ticker==='CASH'||h.shares===0&&h.cost===0?h.name:h.name+' ('+h.ticker+')'}));
-  const countries=new Set(all.map(h=>h.country).filter(c=>c&&c!=='—')).size;
-  const cols=[['label','Holding',0],['ticker','Ticker',0],['value','Value (USD)',1],['cost','Cost (USD)',1],
-    ['avg','Avg Cost',1],['buys','Buys',1],['ret','Return',1],['weight','Weight',1],['country','Country ('+countries+')',0]];
-  const sorted=[...all].sort((a,b)=>{
-    const x=a[eqSort.k],y=b[eqSort.k];
-    if(x===null||x===undefined)return 1;if(y===null||y===undefined)return -1;
-    return (typeof x==='string'?x.localeCompare(y):x-y)*eqSort.dir;});
-  const head=`<div class="detail-nav"><a class="back" href="#/long-term">‹ Back to Overview</a>
-    <div class="toggle"><button data-m="table" class="${eqMode==='table'?'on':''}">Table</button><span class="sep"></span>
-    <button data-m="treemap" class="${eqMode==='treemap'?'on':''}">Treemap</button></div></div>
-    <div class="ov-head" style="border-bottom:none;padding-bottom:18px"><div><div class="eyebrow">Equities</div>
-    <div class="total-row"><span class="total">${mo(H.total)}</span><span class="unit">USD</span></div></div></div>`;
-  let body='';
-  if(eqMode==='table'){
-    body=`<div class="tbl-wrap"><table><thead><tr>${cols.map(([k,l,n])=>
-      `<th class="${n?'n':''}"><button class="th-btn${eqSort.k===k?' sorted':''}" data-k="${k}">${eqSort.k===k?'◆ ':''}${l} <span class="sort-ic">⇕</span></button></th>`).join('')}</tr></thead>
-      <tbody>${sorted.map(h=>`<tr class="click" data-tk="${esc(h.ticker)}"><td>${esc(h.label)} <span class="dim">↗</span></td>
-        <td class="dim">${esc(h.ticker)}</td><td class="n">${mo(h.value)}</td><td class="n">${mo(h.cost)}</td>
-        <td class="n">${h.avg?mo(h.avg):'—'}</td><td class="n">${h.buys||'—'}</td>
-        <td class="n ${h.ret===null?'dim':pc(h.ret)}">${h.ret===null?'—':(h.ret>=0?'+':'')+h.ret.toFixed(2)+'%'}</td>
-        <td class="n wt">${h.weight.toFixed(2)}%</td><td class="dim">${esc(h.country)}</td></tr>`).join('')}</tbody></table></div>`;
-  }else{
-    body=`<div class="treemap"><div class="tm-canvas" id="tm"></div></div>`;
-  }
-  app.innerHTML=head+body;
-  app.querySelectorAll('.toggle button').forEach(b=>b.onclick=()=>{eqMode=b.dataset.m;equities();});
-  app.querySelectorAll('.th-btn').forEach(b=>b.onclick=()=>{
-    const k=b.dataset.k;
-    if(eqSort.k===k)eqSort.dir*=-1;else eqSort={k,dir:k==='label'||k==='ticker'||k==='country'?1:-1};
-    equities();});
-  app.querySelectorAll('tr.click').forEach(tr=>tr.onclick=()=>openTrace(all.find(h=>h.ticker===tr.dataset.tk),H));
-  if(eqMode==='treemap')renderTreemap(all.filter(h=>h.value>0));
-}
-function renderTreemap(items){
-  const el=$('tm');if(!el)return;
-  const W=el.clientWidth,Hh=el.clientHeight,total=items.reduce((s,h)=>s+h.value,0);
-  const cols=['#2c3a30','#3e5343','#556b57','#6f5826','#8a6d35','#a64234','#7d8a7a','#4a5d4e'];
-  const out=[];
-  (function layout(list,x,y,w,h){
-    if(!list.length)return;
-    if(list.length===1){out.push([list[0],x,y,w,h]);return;}
-    const sum=list.reduce((s,i)=>s+i.value,0);let acc=0,cut=1;
-    while(cut<list.length-1&&acc+list[cut-1].value<sum/2){acc+=list[cut-1].value;cut++;}
-    const a=list.slice(0,cut),b=list.slice(cut),r=a.reduce((s,i)=>s+i.value,0)/sum;
-    if(w>=h){layout(a,x,y,w*r,h);layout(b,x+w*r,y,w*(1-r),h);}
-    else{layout(a,x,y,w,h*r);layout(b,x,y+h*r,w,h*(1-r));}
-  })(items,0,0,W,Hh);
-  el.innerHTML=out.map(([h,x,y,w,hh],i)=>`<div class="tile" style="left:${x}px;top:${y}px;width:${w}px;height:${hh}px;background:${h.ticker==='CASH'?'#8b8d84':cols[i%cols.length]}">
-    <div class="tn2">${esc(h.name)}</div><div class="tm2"><span>${mo(h.value)}</span><b>${h.weight.toFixed(2)}%</b></div></div>`).join('');
-}
-
-/* ---- drawers: partner letter + position traceability ---- */
-function openDrawer(kicker,html,tabs){
-  $('d-kicker').textContent=kicker;$('d-body').innerHTML=html;
-  const t=$('d-tabs');
-  if(tabs){t.hidden=false;t.innerHTML=tabs.map(([k,l])=>`<button data-t="${k}">${l}</button>`).join('');
-    t.querySelectorAll('button').forEach(b=>b.onclick=()=>openLetter(b.dataset.t));}
-  else t.hidden=true;
-  $('drawer').classList.add('open');$('backdrop').classList.add('open');
-  $('drawer').setAttribute('aria-hidden','false');
-}
-function closeDrawer(){$('drawer').classList.remove('open');$('backdrop').classList.remove('open');
-  $('drawer').setAttribute('aria-hidden','true');}
-$('d-close').onclick=closeDrawer;$('backdrop').onclick=closeDrawer;
-addEventListener('keydown',e=>{if(e.key==='Escape')closeDrawer();});
-function ledgerRows(){
-  const out=[];
-  for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
-    if(+r.cashInflow)out.push({date:r.date,type:'入金',cls:'dep',tk:'CASH',amt:+r.cashInflow,shares:0,note:'Initial funding'});
-    for(const i of r.items||[])if(+i.amount||+i.shares)
-      out.push({date:r.date,type:'买入',cls:'buy',tk:i.ticker,amt:+i.amount,shares:+i.shares,note:i.asset||''});
-  }
-  return out;
-}
-function openLetter(tab){
-  const H=holdings();
-  let html='';
-  if(tab==='letter'){
-    html=`<div class="d-date">2026 Annual Letter</div><h2 class="d-title">Compounding Permanent Capital.</h2>
-    <p>Dear Partners,</p>
-    <p>Chance Roche &amp; Family runs two books. The long-term book holds permanent capital in irreplaceable productive businesses and holds through cycles without forced selling. The short-term book trades intraday price action and retains its principal on a monthly cycle.</p>
-    <blockquote class="quote">“Volatility is not the enemy of permanent capital; permanent impairment is. Our discipline is measured in decades, audited every second.”</blockquote>
-    <div class="pillars">
-      <div class="pillar"><strong>I. Long-Term Allocation</strong> — VT 50% for global breadth; six companies split the other 50% equally. OpenAI and ByteDance places are reserved in cash until they list.</div>
-      <div class="pillar"><strong>II. Buy-and-Hold Compounding</strong> — Positions are underwritten for multi-year ownership, minimizing turnover, friction, and emotional trading.</div>
-      <div class="pillar"><strong>III. Principal vs. Gain Clarity</strong> — Funding, purchases, and market appreciation are kept in separate columns so true compounding remains transparent.</div>
-    </div>
-    <p>Holdings are marked to daily closing prices automatically. Every position can be traced back to its purchase record.</p>
-    <div class="d-title" style="font-size:17px;margin-top:26px">Managing Partners<div class="d-date" style="margin-top:4px">Chance Roche &amp; Family · Investment Committee</div></div>`;
-  }else if(tab==='governance'){
-    html=`<div class="d-date">Institutional Charter · Risk Framework</div><h2 class="d-title">Governance &amp; Capital Safeguards</h2>
-    <p>Operating rules designed to protect permanent capital, avoid forced liquidation, and keep portfolio accounting effortless.</p>
-    <div class="gov">
-      <div class="gov-i"><span class="gov-k">Turnover Policy</span><span class="gov-v">Buy &amp; Hold</span><span class="gov-n">Long-term compounding horizon</span></div>
-      <div class="gov-i"><span class="gov-k">Net Leverage</span><span class="gov-v">0.00x</span><span class="gov-n">Unencumbered capital base</span></div>
-      <div class="gov-i"><span class="gov-k">Allocation</span><span class="gov-v">VT 50% · Six 50%</span><span class="gov-n">Equal split, placeholders in cash</span></div>
-      <div class="gov-i"><span class="gov-k">Reporting Currency</span><span class="gov-v">USD</span><span class="gov-n">Unified base currency</span></div>
-      <div class="gov-i"><span class="gov-k">Price Updates</span><span class="gov-v">Daily Close</span><span class="gov-n">Automatic, each trading day</span></div>
-      <div class="gov-i"><span class="gov-k">Cash Reserve</span><span class="gov-v">${mo(H.cash)}</span><span class="gov-n">Reserved for OpenAI · ByteDance</span></div>
-    </div>
-    <div class="pillars">
-      <div class="pillar"><strong>Zero Margin Debt</strong> — All positions are funded strictly from contributed capital with zero margin borrowing.</div>
-      <div class="pillar"><strong>Single Source of Truth</strong> — Holdings, weights, and statements are all derived from the same purchase records and daily prices.</div>
-    </div>`;
-  }else{
-    const txs=ledgerRows();
-    html=`<div class="d-date">Append-Only Event Ledger · ${txs.length} Entries</div><h2 class="d-title">Full Capital &amp; Trade History</h2>
-    <div class="gov">
-      <div class="gov-i"><span class="gov-k">Cumulative Funding</span><span class="gov-v">${mo(H.inflow)}</span><span class="gov-n">Total cash transferred in</span></div>
-      <div class="gov-i"><span class="gov-k">Total Deployed</span><span class="gov-v">${mo(H.bought)}</span><span class="gov-n">Gross capital invested</span></div>
-    </div>
-    <div class="tbl-wrap" style="border-top:none"><table class="ledger"><thead><tr><th>Date</th><th>Type</th><th>Asset</th><th class="n">Amount (USD)</th><th class="n">Shares</th></tr></thead>
-    <tbody>${[...txs].reverse().map(t=>`<tr><td>${esc(t.date)}</td><td><span class="badge ${t.cls}">${t.type}</span></td>
-      <td>${esc(t.tk)}</td><td class="n">${mo(t.amt)}</td><td class="n">${t.shares?sh(t.shares):'—'}</td></tr>`).join('')}</tbody></table></div>`;
-  }
-  openDrawer('Partner Memorandum · Private Circulation',html,
-    [['letter','Letter'],['governance','Governance & Risk'],['ledger','Ledger']]);
-  $('d-tabs').querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));
-}
-function openTrace(h,H){
-  const avg=h.shares>0?h.cost/h.shares:0;
-  const txs=(h.hist||[]).filter(t=>t.amount||t.shares).map(t=>`<tr><td>${esc(t.date)}</td>
-    <td><span class="badge buy">买入</span></td><td class="n">${sh(t.shares)}</td><td class="n">${mo(t.amount)}</td>
-    <td class="n">${t.shares>0?mo(t.amount/t.shares):'—'}</td></tr>`).join('');
-  openDrawer('Position Traceability · Cost Ledger',`
-    <div class="d-date">${esc(h.sector)} · ${esc(h.country)}</div><h2 class="d-title">${esc(h.name)}</h2>
-    <div class="gov">
-      <div class="gov-i"><span class="gov-k">Current Value</span><span class="gov-v">${mo(h.value)}</span><span class="gov-n">${h.weight.toFixed(2)}% of portfolio</span></div>
-      <div class="gov-i"><span class="gov-k">Cumulative Cost</span><span class="gov-v">${mo(h.cost)}</span><span class="gov-n">${(h.hist||[]).filter(t=>t.amount).length} buys</span></div>
-      <div class="gov-i"><span class="gov-k">Avg Cost / Share</span><span class="gov-v">${avg?mo(avg):'—'}</span><span class="gov-n">${sh(h.shares)} shares held</span></div>
-      <div class="gov-i"><span class="gov-k">Current Price</span><span class="gov-v">${h.price?mo(h.price):'—'}</span><span class="gov-n">As of ${esc(S.prices.date||'—')}</span></div>
-      <div class="gov-i"><span class="gov-k">Unrealized Return</span><span class="gov-v ${h.ret===null?'':pc(h.ret)}">${h.ret===null?'—':(h.ret>=0?'+':'')+h.ret.toFixed(2)+'%'}</span><span class="gov-n">${h.cost?sg(h.pnl):'Reserved placeholder'}</span></div>
-    </div>
-    ${txs?`<div class="tbl-wrap" style="border-top:none"><table class="ledger"><thead><tr><th>Date</th><th>Type</th><th class="n">Shares</th><th class="n">Amount</th><th class="n">Unit Price</th></tr></thead><tbody>${txs}</tbody></table></div>`
-      :'<p>No purchases recorded yet. This place is reserved; its share is held in the cash reserve.</p>'}`);
-}
-
-/* ---- router ---- */
-function route(){
-  clearInterval(timer);hoverI=-1;closeDrawer();
-  const h=location.hash||'#/';
-  if(h==='#/'||h==='#')return home('total');
-  if(h==='#/short-term')return home('short');
-  if(h==='#/long-term')return home('long');
-  if(h==='#/short-term/daily-log')return capitalActivity();
-  if(h==='#/short-term/monthly-report')return monthlyReport();
-  if(h==='#/short-term/financial-statements')return statements('short');
-  if(h==='#/long-term/financial-statements')return statements('long');
-  if(h==='#/long-term/cash-and-purchases')return cashPurchases();
-  if(h==='#/long-term/equity-holdings')return equities();
-  return home('total');
-}
-$('brand').onclick=()=>{location.hash='#/';};
-addEventListener('hashchange',route);
-const load=p=>fetch(p,{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
-Promise.all(['daily-log','monthly-reports','cash-and-purchases','long-term-valuations','prices']
-  .map(n=>load('data/'+n+'.json'))).then(([daily,monthly,cash,vals,prices])=>{
-  S={daily,monthly,cash,vals,prices:prices&&!Array.isArray(prices)?prices:{}};
-  $('yr').textContent=new Date().getFullYear();
-  $('foot-r').textContent=S.prices.date?'PRICES AS OF '+S.prices.date:'';
-  route();
+    // Disable Ctrl+Shift+I, Ctrl+Shift+J, Ctrl+Shift+C
+    if (e.ctrlKey && e.shiftKey && (e.key === 'I' || e.key === 'i' || e.key === 'J' || e.key === 'j' || e.key === 'C' || e.key === 'c' || e.keyCode === 73 || e.keyCode === 74 || e.keyCode === 67)) {
+        e.preventDefault();
+        return false;
+    }
+    // Disable Ctrl+U (View Source)
+    if (e.ctrlKey && (e.key === 'U' || e.key === 'u' || e.keyCode === 85)) {
+        e.preventDefault();
+        return false;
+    }
+    // Disable Ctrl+S (Save Page)
+    if (e.ctrlKey && (e.key === 'S' || e.key === 's' || e.keyCode === 83)) {
+        e.preventDefault();
+        return false;
+    }
 });
-</script></body></html>
+
+// Currency & Real-Time Clock Defaults (CNY)
+const CURRENCY_CODE = (typeof PORTFOLIO_CURRENCY !== 'undefined' && PORTFOLIO_CURRENCY) ? PORTFOLIO_CURRENCY : 'CNY';
+const CURRENCY_SYMBOL = CURRENCY_CODE === 'CNY' || CURRENCY_CODE === 'JPY' ? '¥' : '$';
+if (typeof simNow !== 'function') {
+    window.simNow = function() { return Date.now(); };
+}
+
+const DEFAULT_PORTFOLIO_META = {
+    currency: CURRENCY_CODE,
+    portfolioShareText: "100% of all investments",
+    infoTitle: "Valuation & Methodology",
+    infoDescription: "Total assets reflect mark-to-market holdings in USD aggregated automatically from portfolio-data.js. Live ticking interpolates smoothly toward your next monthly target, while returns use deposit-adjusted TWR.",
+    assetClassDefs: [
+        { id: "equities", label: "EQUITIES", unitSingular: "company", unitPlural: "companies" },
+        { id: "fixed_income", label: "FIXED INCOME", unitSingular: "bond", unitPlural: "bonds" },
+        { id: "real_estate", label: "REAL ESTATE", unitSingular: "property", unitPlural: "properties" },
+        { id: "infrastructure", label: "RENEWABLE INFRASTRUCTURE", unitSingular: "project", unitPlural: "projects" }
+    ]
+};
+
+const DEFAULT_PARTNER_MEMORANDUM = {
+    kicker: "Partner Memorandum · Private Ledger",
+    tabs: { letter: "Letter", governance: "Governance & Risk" },
+    letter: {
+        date: "2026 Annual Letter",
+        title: "Compounding Permanent Capital.",
+        salutation: "Dear Partners,",
+        intro: "Chance Roche &amp; Family operates on a simple permanent-capital discipline: channel monthly surplus cash flow into irreplaceable productive businesses and hold through cycles without forced selling.",
+        quote: "“Volatility is not the enemy of permanent capital; permanent impairment is. Our discipline is measured in decades, audited every second.”",
+        pillars: [
+            { heading: "I. Monthly Capital Deployment", body: "Monthly surplus cash is transferred into the brokerage account and deployed into high-conviction productive assets." },
+            { heading: "II. Buy-and-Hold Compounding", body: "Positions are underwritten for multi-year ownership, minimizing turnover, friction, and emotional trading." },
+            { heading: "III. Cash-Flow & Return Separation", body: "New monthly principal is separated from market appreciation so true compounding skill remains transparent." }
+        ],
+        closing: "Holdings, geographic exposure, and deposit-adjusted returns are aggregated automatically from a single minimal ledger.",
+        signoffName: "Managing Partners",
+        signoffRole: "Chance Roche &amp; Family · Investment Committee"
+    },
+    governance: {
+        date: "Institutional Charter · Risk Framework",
+        title: "Governance & Capital Safeguards",
+        intro: "Operating rules designed to protect permanent capital, avoid forced liquidation, and keep portfolio accounting effortless.",
+        metrics: [
+            { key: "Turnover Policy", value: "Buy & Hold", note: "Long-term compounding horizon" },
+            { key: "Net Portfolio Leverage", value: "0.00x", note: "Unencumbered capital base" },
+            { key: "Return Basis", value: "TWR (Dietz)", note: "Deposits excluded from returns" },
+            { key: "Reporting Currency", value: CURRENCY_CODE, note: "Unified base currency" },
+            { key: "Update Cadence", value: "Monthly", note: "Actual + next-month target" },
+            { key: "Asset Classes", value: "4 Buckets", note: "Equities, Bonds, RE, Infra" }
+        ],
+        pillars: [
+            { heading: "Zero Margin Debt", body: "All positions are funded strictly from earned cash flow and reinvested dividends with zero margin borrowing." },
+            { heading: "Principal vs. Gain Clarity", body: "Monthly deposits are logged explicitly so cumulative principal and net market gains are never conflated." },
+            { heading: "Single Source of Truth", body: "Asset-class cards, country exposure maps, and position weights are derived automatically from HOLDINGS_LIST." }
+        ]
+    }
+};
+
+function parseData() {
+    const rawCsv = typeof NAV_HISTORY !== 'undefined' ? NAV_HISTORY : '';
+    const lines = rawCsv.trim().split('\n')
+        .map(l => l.trim())
+        .filter(l => l.length > 0 && !l.startsWith('#') && !l.startsWith('//') && !/^date/i.test(l));
+    return lines.map(line => {
+        const parts = line.split(',').map(s => s.trim());
+        const d = parts[0].replace(/[-/]/g, '');
+        const year = parseInt(d.slice(0, 4), 10);
+        const month = parseInt(d.slice(4, 6), 10) - 1;
+        const day = parseInt(d.slice(6, 8), 10);
+        const value = parseFloat(parts[1]) || 0;
+        const deposit = parts.length >= 3 ? (parseFloat(parts[2]) || 0) : 0;
+        const hour = d.length >= 10 ? parseInt(d.slice(8, 10), 10) || 0 : 0;
+        const minute = d.length >= 12 ? parseInt(d.slice(10, 12), 10) || 0 : 0;
+        const timestamp = new Date(year, month, day, hour, minute).getTime();
+        return { dateStr: d, year, month, day, deposit, value, timestamp };
+    }).filter(d => !isNaN(d.timestamp) && d.value > 0).sort((a, b) => a.timestamp - b.timestamp);
+}
+
+const FULL_DATA = parseData();
+
+function getCumulativePrincipalAt(timestamp) {
+    if (!FULL_DATA || FULL_DATA.length === 0) return 0;
+    let principal = FULL_DATA[0].deposit > 0 ? 0 : FULL_DATA[0].value;
+    for (let i = 0; i < FULL_DATA.length; i++) {
+        if (FULL_DATA[i].timestamp <= timestamp) {
+            principal += FULL_DATA[i].deposit;
+        }
+    }
+    return principal;
+}
+
+function getDepositAdjustedReturn(startTs, endTs) {
+    if (!FULL_DATA || FULL_DATA.length === 0 || endTs <= startTs) {
+        return { twr: 0, gainUsd: 0, netDeposits: 0 };
+    }
+    const points = [startTs];
+    for (let i = 0; i < FULL_DATA.length; i++) {
+        const ts = FULL_DATA[i].timestamp;
+        if (ts > startTs && ts <= endTs) {
+            points.push(ts);
+        }
+    }
+    if (points[points.length - 1] < endTs) {
+        points.push(endTs);
+    }
+    let factor = 1;
+    let totalNetDeposits = 0;
+    for (let k = 0; k < points.length - 1; k++) {
+        const t0 = points[k];
+        const t1 = points[k + 1];
+        const v0 = getTargetPriceAt(t0);
+        const v1 = getTargetPriceAt(t1);
+        let dep = 0;
+        for (let i = 0; i < FULL_DATA.length; i++) {
+            if (FULL_DATA[i].timestamp > t0 && FULL_DATA[i].timestamp <= t1) {
+                dep += FULL_DATA[i].deposit;
+            }
+        }
+        totalNetDeposits += dep;
+        const denom = v0 + 0.5 * dep;
+        const r = denom > 0 ? (v1 - v0 - dep) / denom : 0;
+        factor *= (1 + r);
+    }
+    const vStart = getTargetPriceAt(startTs);
+    const vEnd = getTargetPriceAt(endTs);
+    return {
+        twr: factor - 1,
+        gainUsd: (vEnd - vStart) - totalNetDeposits,
+        netDeposits: totalNetDeposits
+    };
+}
+
+function parseAssetsCatalog() {
+    const map = {};
+    if (typeof ASSETS_CATALOG !== 'string' || !ASSETS_CATALOG.trim()) return map;
+    const classMap = {
+        'equities': 'equities', 'equity': 'equities', 'stock': 'equities', 'stocks': 'equities', '股票': 'equities', '权益': 'equities',
+        'fixed_income': 'fixed_income', 'bond': 'fixed_income', 'bonds': 'fixed_income', 'cash': 'fixed_income', '债券': 'fixed_income', '固收': 'fixed_income', '现金': 'fixed_income',
+        'real_estate': 'real_estate', 're': 'real_estate', 'property': 'real_estate', '房产': 'real_estate', '不动产': 'real_estate',
+        'infrastructure': 'infrastructure', 'infra': 'infrastructure', '基建': 'infrastructure', '新能源': 'infrastructure'
+    };
+    ASSETS_CATALOG.trim().split('\n')
+        .map(l => l.trim())
+        .filter(l => l.length > 0 && !l.startsWith('#') && !l.startsWith('//'))
+        .forEach(line => {
+            const parts = line.split(',').map(s => s.trim());
+            const ticker = parts[0];
+            if (!ticker) return;
+            const rawClass = (parts[4] || 'equities').toLowerCase();
+            map[ticker.toUpperCase()] = {
+                ticker,
+                name: parts[1] || ticker,
+                country: parts[2] || 'United States',
+                sector: parts[3] || '—',
+                assetClass: classMap[rawClass] || 'equities'
+            };
+        });
+    return map;
+}
+
+function parseTransactionsLog() {
+    if (typeof TRANSACTIONS_LOG !== 'string' || !TRANSACTIONS_LOG.trim()) return [];
+    const typeMap = {
+        '入金': 'deposit', 'deposit': 'deposit', '转入': 'deposit',
+        '买入': 'buy', 'buy': 'buy', '加仓': 'buy',
+        '分红': 'dividend', 'dividend': 'dividend',
+        '卖出': 'sell', 'sell': 'sell'
+    };
+    return TRANSACTIONS_LOG.trim().split('\n')
+        .map(l => l.trim())
+        .filter(l => l.length > 0 && !l.startsWith('#') && !l.startsWith('//'))
+        .map(line => {
+            const parts = line.split(',').map(s => s.trim());
+            const rawDate = (parts[0] || '').replace(/[-/]/g, '');
+            const fmtDate = rawDate.length === 8 ? `${rawDate.slice(0,4)}-${rawDate.slice(4,6)}-${rawDate.slice(6,8)}` : rawDate;
+            const rawType = (parts[1] || '').toLowerCase();
+            const type = typeMap[rawType] || rawType || 'buy';
+            const ticker = (parts[2] || 'CASH').toUpperCase();
+            const amount = parseFloat(String(parts[3] || '0').replace(/[^0-9.-]/g, '')) || 0;
+            const shares = parts[4] ? (parseFloat(String(parts[4]).replace(/[^0-9.-]/g, '')) || 0) : 0;
+            const note = parts.slice(5).join(', ');
+            return { rawDate, date: fmtDate, type, rawType: parts[1] || type, ticker, amount, shares, note };
+        })
+        .filter(tx => tx.rawDate.length >= 6)
+        .sort((a, b) => a.rawDate.localeCompare(b.rawDate));
+}
+
+function computePositionLedgers(txs) {
+    const pos = {};
+    for (let i = 0; i < txs.length; i++) {
+        const tx = txs[i];
+        if (tx.type === 'deposit' || tx.ticker === 'CASH') continue;
+        const k = tx.ticker;
+        if (!pos[k]) {
+            pos[k] = { ticker: k, totalCost: 0, totalShares: 0, buyCount: 0, firstBuyDate: null, dividends: 0, txs: [] };
+        }
+        const p = pos[k];
+        p.txs.push(tx);
+        if (tx.type === 'buy') {
+            p.totalCost += tx.amount;
+            p.totalShares += tx.shares;
+            p.buyCount += 1;
+            if (!p.firstBuyDate) p.firstBuyDate = tx.date;
+        } else if (tx.type === 'sell') {
+            if (p.totalShares > 0 && tx.shares > 0) {
+                const sellRatio = Math.min(1, tx.shares / p.totalShares);
+                p.totalCost -= p.totalCost * sellRatio;
+                p.totalShares = Math.max(0, p.totalShares - tx.shares);
+            } else {
+                p.totalCost = Math.max(0, p.totalCost - tx.amount);
+            }
+        } else if (tx.type === 'dividend') {
+            p.dividends += tx.amount;
+        }
+    }
+    Object.keys(pos).forEach(k => {
+        const p = pos[k];
+        p.avgCost = p.totalShares > 0 ? p.totalCost / p.totalShares : null;
+    });
+    return pos;
+}
+
+const ALL_TRANSACTIONS = parseTransactionsLog();
+const POSITION_LEDGERS = computePositionLedgers(ALL_TRANSACTIONS);
+
+function parseHoldingsList() {
+    const catalog = parseAssetsCatalog();
+    if (typeof LATEST_VALUATION === 'string' && LATEST_VALUATION.trim().length > 0) {
+        return LATEST_VALUATION.trim().split('\n')
+            .map(l => l.trim())
+            .filter(l => l.length > 0 && !l.startsWith('#') && !l.startsWith('//'))
+            .map(line => {
+                const parts = line.split(',').map(s => s.trim());
+                const ticker = (parts[0] || '').toUpperCase();
+                const value = parseFloat(String(parts[1] || '0').replace(/[^0-9.-]/g, '')) || 0;
+                const meta = catalog[ticker] || { ticker, name: ticker, country: 'United States', sector: '—', assetClass: 'equities' };
+                const led = POSITION_LEDGERS[ticker] || null;
+                const costBasis = led ? led.totalCost : 0;
+                const shares = led ? led.totalShares : 0;
+                const avgCost = led ? led.avgCost : null;
+                const buyCount = led ? led.buyCount : 0;
+                const firstBuyDate = led ? led.firstBuyDate : null;
+                const dividends = led ? led.dividends : 0;
+                const pnl = costBasis > 0 ? (value - costBasis) : 0;
+                const returnPct = costBasis > 0 ? (pnl / costBasis) * 100 : null;
+                return {
+                    ticker,
+                    assetClass: meta.assetClass,
+                    name: meta.name,
+                    value,
+                    sector: meta.sector,
+                    country: meta.country,
+                    costBasis,
+                    shares,
+                    avgCost,
+                    buyCount,
+                    firstBuyDate,
+                    dividends,
+                    pnl,
+                    returnPct,
+                    txs: led ? led.txs : []
+                };
+            })
+            .filter(h => h.value > 0);
+    }
+    if (typeof HOLDINGS_LIST === 'string' && HOLDINGS_LIST.trim().length > 0) {
+        const classMap = {
+            'equities': 'equities', 'equity': 'equities', 'stock': 'equities', 'stocks': 'equities', '股票': 'equities', '权益': 'equities',
+            'fixed_income': 'fixed_income', 'bond': 'fixed_income', 'bonds': 'fixed_income', 'cash': 'fixed_income', '债券': 'fixed_income', '固收': 'fixed_income', '现金': 'fixed_income',
+            'real_estate': 'real_estate', 're': 'real_estate', 'property': 'real_estate', '房产': 'real_estate', '不动产': 'real_estate',
+            'infrastructure': 'infrastructure', 'infra': 'infrastructure', '基建': 'infrastructure', '新能源': 'infrastructure'
+        };
+        return HOLDINGS_LIST.trim().split('\n')
+            .map(l => l.trim())
+            .filter(l => l.length > 0 && !l.startsWith('#') && !l.startsWith('//'))
+            .map(line => {
+                const parts = line.split(',').map(s => s.trim());
+                const name = parts[0] || 'Unnamed';
+                const value = parseFloat(String(parts[1] || '0').replace(/[^0-9.-]/g, '')) || 0;
+                const country = parts[2] || 'United States';
+                const sector = parts[3] || '—';
+                const rawClass = (parts[4] || 'equities').toLowerCase();
+                const assetClass = classMap[rawClass] || 'equities';
+                return { ticker: name, assetClass, name, value, sector, country, costBasis: 0, shares: 0, avgCost: null, buyCount: 0, firstBuyDate: null, pnl: 0, returnPct: null, txs: [] };
+            })
+            .filter(h => h.value > 0);
+    }
+    if (typeof HOLDINGS !== 'undefined' && Array.isArray(HOLDINGS)) {
+        return HOLDINGS;
+    }
+    return [];
+}
+
+const PORTFOLIO_OVERVIEW_CONFIG = (function buildPortfolioConfig() {
+    const meta = typeof PORTFOLIO_META !== 'undefined' ? PORTFOLIO_META : DEFAULT_PORTFOLIO_META;
+    const holdings = parseHoldingsList();
+    const totalFromHoldings = holdings.reduce((s, h) => s + (Number(h.value) || 0), 0);
+    const nowTs = simNow();
+    const latestActual = FULL_DATA.filter(d => d.timestamp <= nowTs).pop() || FULL_DATA[FULL_DATA.length - 1];
+    const totalMarketValue = totalFromHoldings > 0 ? totalFromHoldings : (latestActual ? latestActual.value : 0);
+
+    const countryAliases = {
+        'united states': ['840', 'United States'], 'usa': ['840', 'United States'], 'us': ['840', 'United States'], 'united states of america': ['840', 'United States'], '美国': ['840', 'United States'],
+        'japan': ['392', 'Japan'], 'jp': ['392', 'Japan'], '日本': ['392', 'Japan'],
+        'china': ['156', 'China'], 'cn': ['156', 'China'], '中国': ['156', 'China'], '中国大陆': ['156', 'China'],
+        'taiwan': ['158', 'Taiwan'], 'tw': ['158', 'Taiwan'], '台湾': ['158', 'Taiwan'], '中国台湾': ['158', 'Taiwan'],
+        'united kingdom': ['826', 'United Kingdom'], 'uk': ['826', 'United Kingdom'], '英国': ['826', 'United Kingdom'],
+        'switzerland': ['756', 'Switzerland'], 'ch': ['756', 'Switzerland'], '瑞士': ['756', 'Switzerland'],
+        'germany': ['276', 'Germany'], 'de': ['276', 'Germany'], '德国': ['276', 'Germany'],
+        'france': ['250', 'France'], 'fr': ['250', 'France'], '法国': ['250', 'France'],
+        'india': ['356', 'India'], 'in': ['356', 'India'], '印度': ['356', 'India'],
+        'canada': ['124', 'Canada'], 'ca': ['124', 'Canada'], '加拿大': ['124', 'Canada'],
+        'australia': ['036', 'Australia'], 'au': ['036', 'Australia'], '澳大利亚': ['036', 'Australia'], '澳洲': ['036', 'Australia'],
+        'netherlands': ['528', 'Netherlands'], 'nl': ['528', 'Netherlands'], '荷兰': ['528', 'Netherlands'],
+        'south korea': ['410', 'South Korea'], 'korea': ['410', 'South Korea'], 'kr': ['410', 'South Korea'], '韩国': ['410', 'South Korea'],
+        'united arab emirates': ['784', 'United Arab Emirates'], 'uae': ['784', 'United Arab Emirates'], '阿联酋': ['784', 'United Arab Emirates'],
+        'sweden': ['752', 'Sweden'], '瑞典': ['752', 'Sweden'],
+        'norway': ['578', 'Norway'], '挪威': ['578', 'Norway'],
+        'brazil': ['076', 'Brazil'], '巴西': ['076', 'Brazil'],
+        'spain': ['724', 'Spain'], '西班牙': ['724', 'Spain'],
+        'italy': ['380', 'Italy'], '意大利': ['380', 'Italy'],
+        'ireland': ['372', 'Ireland'], '爱尔兰': ['372', 'Ireland'],
+        'singapore': ['702', 'Singapore'], 'sg': ['702', 'Singapore'], '新加坡': ['702', 'Singapore'],
+        'hong kong': ['344', 'Hong Kong'], 'hk': ['344', 'Hong Kong'], '香港': ['344', 'Hong Kong'], '中国香港': ['344', 'Hong Kong']
+    };
+
+    const resolveCountry = (h) => {
+        const key = String(h.country || '').trim().toLowerCase();
+        if (countryAliases[key]) {
+            return { iso: countryAliases[key][0], name: countryAliases[key][1] };
+        }
+        if (h.countryIso) {
+            return { iso: String(h.countryIso).padStart(3, '0'), name: h.country || String(h.countryIso) };
+        }
+        return { iso: '', name: h.country || 'Other' };
+    };
+
+    const classDefs = meta.assetClassDefs || DEFAULT_PORTFOLIO_META.assetClassDefs;
+    const assetClasses = [];
+    const assetHoldings = {};
+    const countryMap = {};
+    const allCountries = new Set();
+
+    for (let c = 0; c < classDefs.length; c++) {
+        const def = classDefs[c];
+        const items = holdings.filter(h => (h.assetClass || 'equities') === def.id);
+        const classVal = items.reduce((s, h) => s + (Number(h.value) || 0), 0);
+        const sharePct = totalMarketValue > 0 ? (classVal / totalMarketValue) * 100 : 0;
+        const distinctCountries = new Set(items.map(h => resolveCountry(h).name)).size;
+        const count = items.length;
+        const unitNoun = count === 1 ? def.unitSingular : def.unitPlural;
+        const cNoun = distinctCountries === 1 ? 'country' : 'countries';
+
+        assetClasses.push({
+            id: def.id,
+            label: def.label,
+            value: classVal,
+            unitLabel: `${count} ${unitNoun}`,
+            countriesLabel: `${distinctCountries} ${cNoun}`,
+            sharePct: sharePct
+        });
+
+        assetHoldings[def.id] = {
+            title: def.label,
+            unitNoun: def.unitPlural,
+            rows: items.map(h => {
+                const rc = resolveCountry(h);
+                return {
+                    ticker: h.ticker || h.name,
+                    name: h.name,
+                    value: Number(h.value) || 0,
+                    costBasis: Number(h.costBasis) || 0,
+                    shares: Number(h.shares) || 0,
+                    avgCost: h.avgCost,
+                    buyCount: Number(h.buyCount) || 0,
+                    firstBuyDate: h.firstBuyDate || null,
+                    dividends: Number(h.dividends) || 0,
+                    pnl: Number(h.pnl) || 0,
+                    returnPct: h.returnPct,
+                    txs: Array.isArray(h.txs) ? h.txs : [],
+                    sector: h.sector || '—',
+                    weightPct: totalMarketValue > 0 ? ((Number(h.value) || 0) / totalMarketValue) * 100 : 0,
+                    country: rc.name
+                };
+            })
+        };
+    }
+
+    for (let i = 0; i < holdings.length; i++) {
+        const h = holdings[i];
+        const val = Number(h.value) || 0;
+        const rc = resolveCountry(h);
+        if (rc.name) allCountries.add(rc.name);
+        if (rc.iso) {
+            if (!countryMap[rc.iso]) {
+                countryMap[rc.iso] = { name: rc.name, value: 0, sharePct: 0 };
+            }
+            countryMap[rc.iso].value += val;
+        }
+    }
+    Object.keys(countryMap).forEach(iso => {
+        countryMap[iso].sharePct = totalMarketValue > 0 ? (countryMap[iso].value / totalMarketValue) * 100 : 0;
+    });
+
+    const asOfDate = new Date(nowTs).toLocaleDateString('en-US', {
+        month: 'long', day: 'numeric', year: 'numeric'
+    });
+
+    return {
+        asOfDate,
+        currency: meta.currency || CURRENCY_CODE,
+        totalMarketValue,
+        countriesCount: allCountries.size,
+        investmentsCount: holdings.length,
+        portfolioShareText: meta.portfolioShareText || '100% of all investments',
+        infoTitle: meta.infoTitle || 'Valuation & Methodology',
+        infoDescription: meta.infoDescription || '',
+        assetClasses,
+        countryAllocations: countryMap,
+        assetHoldings
+    };
+})();
+
+// Get target price based on linear interpolation at the current timestamp
+function getTargetPriceAt(timestamp) {
+    if (FULL_DATA.length === 0) return 100;
+    if (timestamp <= FULL_DATA[0].timestamp) {
+        return FULL_DATA[0].value;
+    }
+    if (timestamp >= FULL_DATA[FULL_DATA.length - 1].timestamp) {
+        return FULL_DATA[FULL_DATA.length - 1].value;
+    }
+    for (let i = 0; i < FULL_DATA.length - 1; i++) {
+        if (timestamp >= FULL_DATA[i].timestamp && timestamp < FULL_DATA[i + 1].timestamp) {
+            const start = FULL_DATA[i].timestamp;
+            const end = FULL_DATA[i + 1].timestamp;
+            const ratio = (timestamp - start) / (end - start);
+            return FULL_DATA[i].value + ratio * (FULL_DATA[i + 1].value - FULL_DATA[i].value);
+        }
+    }
+    return FULL_DATA[FULL_DATA.length - 1].value;
+}
+
+// ==========================================
+// 2. Deterministic Brownian-Bridge & Auto-Span Candlestick Engine
+// ==========================================
+let currentPrice = getTargetPriceAt(simNow());
+let chartCandles = [];
+let activeSpanMs = 86400000;
+let activeIntervalMs = 60000;
+let activeBarSigma = 0.003;
+let liveJitter = 0; // Live jitter offset
+
+function getAutoSpanBounds(now) {
+    if (FULL_DATA.length === 0) {
+        return { start: now - 86400000, end: now };
+    }
+    const start = FULL_DATA[0].timestamp;
+    const lastDataTs = FULL_DATA[FULL_DATA.length - 1].timestamp;
+    let end = now;
+    if (end <= start) {
+        end = lastDataTs > start ? lastDataTs : start + 86400000;
+    }
+    return { start, end };
+}
+
+function getTargetCandleCount() {
+    const w = width || window.innerWidth || 1200;
+    const chartW = Math.max(100, w - margin.left - margin.right);
+    const targetSpace = w < 768 ? 11 : 14;
+    return Math.max(20, Math.floor(chartW / targetSpace));
+}
+
+// Fast deterministic PRNG (Mulberry32) for consistent, repeatable market paths
+function createSeededRng(seed) {
+    let a = (seed >>> 0) || 1;
+    return function() {
+        a |= 0;
+        a = (a + 0x6D2B79F5) | 0;
+        let t = Math.imul(a ^ (a >>> 15), 1 | a);
+        t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+}
+
+function nextGaussian(rng) {
+    let u = 0, v = 0;
+    while (u === 0) u = rng();
+    while (v === 0) v = rng();
+    return Math.sqrt(-2.0 * Math.log(u)) * Math.cos(2.0 * Math.PI * v);
+}
+
+// Build a normalized GARCH volatility-clustered Brownian Bridge on [0, 1] with zero endpoints.
+// Produces authentic market structure: quiet consolidations, impulsive breakout legs, and real EMA20 pullbacks.
+const BRIDGE_STEPS = 256;
+let cachedBridgeKey = '';
+let cachedBridgeData = null;
+
+function getNormalizedBridge(seedKey) {
+    if (cachedBridgeData && cachedBridgeKey === seedKey) {
+        return cachedBridgeData;
+    }
+    let seedHash = 2166136261;
+    for (let i = 0; i < seedKey.length; i++) {
+        seedHash ^= seedKey.charCodeAt(i);
+        seedHash = Math.imul(seedHash, 16777619);
+    }
+    const rng = createSeededRng(seedHash);
+
+    const walk = new Array(BRIDGE_STEPS + 1);
+    const volProfile = new Array(BRIDGE_STEPS + 1);
+    walk[0] = 0;
+    volProfile[0] = 0.85;
+
+    // GARCH(1,1)-style dynamic volatility + light momentum + rare sharp pullback shocks
+    let vol = 0.85;
+    let prevShock = 0;
+    let momentum = 0;
+    for (let k = 1; k <= BRIDGE_STEPS; k++) {
+        const z = nextGaussian(rng);
+        // Volatility clustering: calm periods stay calm, active periods cluster
+        vol = Math.sqrt(0.14 + 0.68 * vol * vol + 0.24 * prevShock * prevShock);
+        vol = Math.max(0.42, Math.min(2.35, vol));
+        volProfile[k] = vol;
+
+        // Slight heavy-tail shock for authentic sudden pullback / breakout bars
+        const fatTail = rng() < 0.07 ? 1.65 : 1.0;
+        const shock = z * vol * fatTail;
+        momentum = 0.20 * momentum + 0.98 * shock;
+        walk[k] = walk[k - 1] + momentum;
+        prevShock = z * vol;
+    }
+
+    // Subtract linear drift to pin both endpoints strictly to 0 (Brownian Bridge)
+    const endVal = walk[BRIDGE_STEPS];
+    let maxAbs = 0;
+    const bridge = new Array(BRIDGE_STEPS + 1);
+    for (let k = 0; k <= BRIDGE_STEPS; k++) {
+        const val = walk[k] - (k / BRIDGE_STEPS) * endVal;
+        bridge[k] = val;
+        if (Math.abs(val) > maxAbs) maxAbs = Math.abs(val);
+    }
+
+    const norm = maxAbs > 1e-9 ? maxAbs : 1;
+    for (let k = 0; k <= BRIDGE_STEPS; k++) {
+        bridge[k] /= norm;
+    }
+
+    cachedBridgeKey = seedKey;
+    cachedBridgeData = { bridge, volProfile };
+    return cachedBridgeData;
+}
+
+function sampleSeries(arr, u) {
+    const clamped = Math.max(0, Math.min(1, u));
+    const pos = clamped * BRIDGE_STEPS;
+    const idx = Math.floor(pos);
+    if (idx >= BRIDGE_STEPS) return arr[BRIDGE_STEPS];
+    const frac = pos - idx;
+    return arr[idx] + frac * (arr[idx + 1] - arr[idx]);
+}
+
+// Real-time update of the latest candlestick (auto-refit if interval elapses)
+function updateActiveCandle(now) {
+    if (chartCandles.length === 0) {
+        buildAutoCandles(now);
+        return;
+    }
+    
+    const lastCandle = chartCandles[chartCandles.length - 1];
+    if (now >= lastCandle.endTime + activeIntervalMs) {
+        buildAutoCandles(now);
+        return;
+    }
+    
+    lastCandle.close = currentPrice;
+    if (currentPrice > lastCandle.high) lastCandle.high = currentPrice;
+    if (currentPrice < lastCandle.low) lastCandle.low = currentPrice;
+}
+
+// Real-time valuation sync: keeps chart endpoint strictly unified with top-left ticker
+function priceTick() {
+    const now = simNow();
+    liveJitter = 0;
+    currentPrice = Math.max(0.00000001, getTargetPriceAt(now));
+    updateActiveCandle(now);
+}
+
+// Use recursive setTimeout to emulate irregular and natural market ticks
+function scheduleNextPriceTick() {
+    const delay = 300 + Math.random() * 900;
+    setTimeout(() => {
+        priceTick();
+        scheduleNextPriceTick();
+    }, delay);
+}
+scheduleNextPriceTick();
+
+// ==========================================
+// 3. Candlestick Chart Rendering Engine (HTML5 Canvas)
+// ==========================================
+const canvas = document.getElementById('chart-canvas');
+const ctx = canvas.getContext('2d');
+
+let margin = { left: 48, right: 84, top: 210, bottom: 80 }; 
+let width, height, dpr;
+let hoverIndex = -1;
+let mouseX = -1;
+let mouseY = -1;
+let chartMode = 'curve';
+
+function getAnnualizedCagr() {
+    if (!FULL_DATA || FULL_DATA.length < 2) return 0;
+    const first = FULL_DATA[0];
+    const endTs = Math.min(simNow(), FULL_DATA[FULL_DATA.length - 1].timestamp);
+    if (endTs <= first.timestamp) return 0;
+    const years = Math.max(1 / 365, (endTs - first.timestamp) / (365.25 * 86400000));
+    const res = getDepositAdjustedReturn(first.timestamp, endTs);
+    if (1 + res.twr <= 0) return -1;
+    return Math.pow(1 + res.twr, 1 / years) - 1;
+}
+
+function resize() {
+    const overviewEl = document.getElementById('ov-overview-view');
+    const stageCheckEl = document.getElementById('chart-stage');
+    if ((overviewEl && overviewEl.hidden) || (stageCheckEl && stageCheckEl.hidden)) return;
+    dpr = window.devicePixelRatio || 1;
+    const stageEl = document.getElementById('chart-stage') || document.querySelector('.stage');
+    width = (stageEl && stageEl.clientWidth) || window.innerWidth || 1200;
+    height = (stageEl && stageEl.clientHeight) || 500;
+    if (width === 0 || height === 0) return;
+    
+    const mobile = width < 768;
+    const smallMobile = width < 580;
+    margin = {
+        left: mobile ? 4 : 8,
+        right: mobile ? 68 : 80,
+        top: smallMobile ? 18 : 24,
+        bottom: mobile ? 34 : 42
+    };
+    canvas.width = Math.floor(width * dpr);
+    canvas.height = Math.floor(height * dpr);
+    canvas.style.width = width + 'px';
+    canvas.style.height = height + 'px';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    
+    // Rebuild full-span auto-timeframe candles to match current viewport width
+    const targetCount = getTargetCandleCount();
+    if (chartCandles.length !== targetCount) {
+        buildAutoCandles();
+    }
+}
+
+function calculateEMA20(candles) {
+    if (candles.length === 0) return [];
+    const period = 20;
+    const k = 2 / (period + 1);
+    const emaValues = new Array(candles.length).fill(null);
+
+    const firstDataIdx = candles.findIndex(c => !c.isEmpty);
+    if (firstDataIdx === -1) return emaValues;
+
+    // Seed continuously from the opening price so EMA20 flows cleanly from the left edge without cutting off
+    let currentEma = candles[firstDataIdx].open;
+    for (let i = firstDataIdx; i < candles.length; i++) {
+        currentEma = candles[i].close * k + currentEma * (1 - k);
+        emaValues[i] = currentEma;
+    }
+    return emaValues;
+}
+
+function fmtDate(timestamp, spanMs, isHover = false) {
+    const d = new Date(timestamp);
+    const p = n => String(n).padStart(2, '0');
+    const DAY = 86400000;
+    if (spanMs <= 2 * 3600000) {
+        return `${p(d.getHours())}:${p(d.getMinutes())}:${p(d.getSeconds())}`;
+    } else if (spanMs <= 2 * DAY) {
+        return `${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+    } else if (spanMs <= 18 * 30 * DAY) {
+        return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
+    } else if (spanMs <= 6 * 365 * DAY) {
+        return isHover
+            ? `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`
+            : `${d.getFullYear()}-${p(d.getMonth() + 1)}`;
+    } else {
+        return isHover
+            ? `${d.getFullYear()}-${p(d.getMonth() + 1)}`
+            : `${d.getFullYear()}`;
+    }
+}
+
+// Compute scale anchored strictly at bottom-left origin (yMin = minVal) with generous top-right headroom
+function computeNiceScale(minVal, maxVal, targetSteps = 5) {
+    if (minVal === maxVal) {
+        maxVal = minVal * 1.01 || minVal + 1;
+    }
+    const span = maxVal - minVal;
+    const yMin = minVal;
+    const rawMax = maxVal + span * 0.15;
+    const rawRange = rawMax - yMin;
+
+    const roughStep = rawRange / targetSteps;
+    const exponent = Math.floor(Math.log10(roughStep));
+    const fraction = roughStep / Math.pow(10, exponent);
+
+    let niceFraction;
+    if (fraction <= 1.4) {
+        niceFraction = 1;
+    } else if (fraction <= 3.2) {
+        niceFraction = 2;
+    } else if (fraction <= 7.0) {
+        niceFraction = 5;
+    } else {
+        niceFraction = 10;
+    }
+
+    const step = niceFraction * Math.pow(10, exponent);
+    let yMax = Math.ceil(rawMax / step) * step;
+    if (yMax - maxVal < span * 0.08) yMax += step;
+
+    const precision = Math.min(20, Math.max(0, -exponent + 2));
+    yMax = parseFloat(yMax.toFixed(precision));
+
+    const ticks = [];
+    const firstNice = Math.ceil(yMin / step) * step;
+    for (let v = firstNice; v <= yMax + step * 1e-6; v += step) {
+        ticks.push(parseFloat(v.toFixed(precision)));
+    }
+    // Include origin baseline label if not colliding with first nice tick
+    if (ticks.length === 0 || (ticks[0] - yMin) / (yMax - yMin) > 0.09) {
+        ticks.unshift(parseFloat(yMin.toFixed(precision)));
+    }
+    return { yMin, yMax, step, ticks };
+}
+
+// Format dollar asset value using industry-standard precision and financial scale suffixes (K, M, B, T)
+function formatAxisValue(val, step, isBadge = false) {
+    const absV = Math.abs(val);
+    let divisor = 1;
+    let suffix = '';
+    if (absV >= 1e15) { divisor = 1e15; suffix = 'Q'; }
+    else if (absV >= 1e12) { divisor = 1e12; suffix = 'T'; }
+    else if (absV >= 1e9) { divisor = 1e9; suffix = 'B'; }
+    else if (absV >= 1e6) { divisor = 1e6; suffix = 'M'; }
+    else if (absV >= 1e4) { divisor = 1e3; suffix = 'K'; }
+
+    const scaledVal = val / divisor;
+    const scaledStep = step > 0 ? (step / divisor) : 1;
+    const neededDec = scaledStep > 0 ? Math.max(0, -Math.floor(Math.log10(scaledStep))) : 2;
+
+    if (divisor === 1) {
+        const dec = absV < 1000 ? Math.max(2, neededDec) : ((isBadge || step < 1) ? Math.max(2, neededDec) : 0);
+        return CURRENCY_SYMBOL + scaledVal.toLocaleString('en-US', {
+            minimumFractionDigits: dec,
+            maximumFractionDigits: dec
+        });
+    } else {
+        let dec;
+        if (isBadge) {
+            dec = Math.max(2, neededDec);
+        } else if (scaledStep < 1) {
+            dec = Math.max(2, neededDec);
+        } else {
+            const isExactInt = Math.abs(scaledVal - Math.round(scaledVal)) < 1e-9;
+            dec = isExactInt ? 0 : Math.max(1, neededDec);
+        }
+        return CURRENCY_SYMBOL + scaledVal.toFixed(dec) + suffix;
+    }
+}
+
+function draw() {
+    ctx.clearRect(0, 0, width, height);
+    if (chartCandles.length === 0) return;
+    
+    // Dynamically read theme colors from CSS variables
+    const style = getComputedStyle(document.body);
+    const gridColor = style.getPropertyValue('--chart-grid').trim() || 'rgba(44, 58, 48, 0.06)';
+    const gridTextColor = style.getPropertyValue('--chart-grid-text').trim() || 'rgba(111, 88, 38, 0.85)';
+    const badgeBgColor = style.getPropertyValue('--chart-badge-bg').trim() || '#2c3a30';
+    const badgeTextColor = style.getPropertyValue('--chart-badge-text').trim() || '#f5f3ee';
+    const crosshairColor = style.getPropertyValue('--chart-crosshair').trim() || 'rgba(33, 31, 26, 0.15)';
+    const priceLineColor = style.getPropertyValue('--chart-price-line').trim() || 'rgba(154, 125, 63, 0.45)';
+    const goldColor = style.getPropertyValue('--gold').trim() || '#9a7d3f';
+    const timelineTextColor = style.getPropertyValue('--deep-light').trim() || 'rgba(44, 58, 48, 0.5)';
+    
+    const chartW = Math.max(100, width - margin.left - margin.right);
+    const chartH = Math.max(60, height - margin.top - margin.bottom);
+    const baseY = margin.top + chartH;
+    
+    // Full-span edge-to-edge rendering: candles span from earliest date (left) to latest/live time (right)
+    const visibleCandles = chartCandles;
+    if (visibleCandles.length === 0) return;
+
+    const liveNowTs = simNow();
+    const principalSeries = (chartMode === 'curve' && typeof getCumulativePrincipalAt === 'function')
+        ? visibleCandles.map((c, idx) => getCumulativePrincipalAt(idx === visibleCandles.length - 1 ? liveNowTs : c.endTime))
+        : null;
+    const minLow = Math.min(
+        ...visibleCandles.map(c => c.low),
+        ...(principalSeries ? principalSeries.filter(v => v > 0) : [])
+    );
+    const maxHigh = Math.max(
+        ...visibleCandles.map(c => c.high),
+        ...(principalSeries ? principalSeries : [])
+    );
+    
+    // Compute strictly equidistant financial price scale and ticks
+    const targetSteps = Math.max(3, Math.min(8, Math.floor(chartH / 85)));
+    const yScale = computeNiceScale(minLow, maxHigh, targetSteps);
+    const yMin = yScale.yMin;
+    const yMax = yScale.yMax;
+    
+    const plotRightPad = width < 768 ? 10 : 16;
+    const plotW = Math.max(80, chartW - plotRightPad);
+    const maxVisibleForWidth = visibleCandles.length;
+    const candleSpace = plotW / maxVisibleForWidth;
+    const candleW = Math.max(2, Math.round(candleSpace * 0.68));
+    const rightOffset = 0;
+    
+    // Measure labels to size price badge cleanly within right margin
+    ctx.font = '11px "Roboto", sans-serif';
+    const liveBadgeText = formatAxisValue(currentPrice, yScale.step, true);
+    let maxLabelW = ctx.measureText(liveBadgeText).width;
+    yScale.ticks.forEach(val => {
+        const w = ctx.measureText(formatAxisValue(val, yScale.step, false)).width;
+        if (w > maxLabelW) maxLabelW = w;
+    });
+    const badgeW = Math.min(margin.right - 6, Math.max(58, Math.ceil(maxLabelW + 14)));
+    const badgeH = 18;
+    const axisCenterX = width - margin.right + 2 + badgeW / 2;
+    const yLive = margin.top + chartH - (currentPrice - yMin) / (yMax - yMin) * chartH;
+
+    // 1. Horizontal gridlines and Y-axis price labels (Strictly equidistant standard step)
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    
+    yScale.ticks.forEach(val => {
+        const y = Math.floor(margin.top + chartH - (val - yMin) / (yMax - yMin) * chartH) + 0.5;
+        if (y < margin.top - 1 || y > baseY + 1) return;
+        
+        ctx.strokeStyle = gridColor;
+        ctx.lineWidth = 1;
+        ctx.setLineDash([2, 4]);
+        ctx.beginPath();
+        ctx.moveTo(margin.left, y);
+        ctx.lineTo(width - margin.right, y);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        
+        // Suppress tick text when covered by the live price badge to prevent overlap
+        if (Math.abs(y - yLive) >= badgeH * 0.85) {
+            ctx.fillStyle = gridTextColor;
+            ctx.fillText(formatAxisValue(val, yScale.step, false), axisCenterX, y);
+        }
+    });
+    
+    // 2. Draw vertical timeline with width-aware spacing and pixel collision prevention
+    ctx.font = '11px "Roboto", sans-serif';
+    ctx.textBaseline = 'top';
+    ctx.fillStyle = timelineTextColor;
+    ctx.strokeStyle = gridColor;
+
+    const targetMaxLabels = width < 768 ? 4 : 8;
+    const densityStep = Math.ceil(maxVisibleForWidth / targetMaxLabels);
+    const sampleDateW = ctx.measureText(fmtDate(visibleCandles[visibleCandles.length - 1].time, activeSpanMs, false)).width;
+    const widthStep = Math.max(1, Math.ceil((sampleDateW + 24) / candleSpace));
+    const labelStep = Math.max(1, densityStep, widthStep);
+    const startOffset = Math.min(Math.floor(labelStep / 2), Math.ceil(Math.max(0, (sampleDateW - candleW) / 2) / candleSpace));
+    let lastLabelRight = -Infinity;
+    
+    visibleCandles.forEach((c, i) => {
+        if ((i - startOffset) < 0 || (i - startOffset) % labelStep !== 0) return;
+
+        const k = i + rightOffset;
+        const x = margin.left + k * candleSpace + candleW / 2;
+        const dateStr = fmtDate(c.time, activeSpanMs, false);
+        const textW = ctx.measureText(dateStr).width;
+
+        // Edge clamping: prevent leftmost and rightmost date labels from being truncated
+        let align = 'center';
+        let drawX = x;
+        let leftEdge = x - textW / 2;
+        let rightEdge = x + textW / 2;
+        if (leftEdge < margin.left) {
+            align = 'left';
+            drawX = margin.left;
+            leftEdge = margin.left;
+            rightEdge = margin.left + textW;
+        } else if (rightEdge > width - margin.right) {
+            align = 'right';
+            drawX = width - margin.right;
+            leftEdge = drawX - textW;
+            rightEdge = drawX;
+        }
+
+        if (leftEdge < lastLabelRight + 16) return;
+        lastLabelRight = rightEdge;
+
+        ctx.beginPath();
+        ctx.moveTo(x, margin.top);
+        ctx.lineTo(x, baseY);
+        ctx.stroke();
+
+        ctx.textAlign = align;
+        ctx.fillText(dateStr, drawX, baseY + 10);
+    });
+    
+    // Crisp subtle bottom baseline & left axis edge so bottom-left origin is anchored
+    ctx.strokeStyle = 'rgba(44, 58, 48, 0.16)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(margin.left, Math.floor(baseY) + 0.5);
+    ctx.lineTo(width - margin.right, Math.floor(baseY) + 0.5);
+    ctx.stroke();
+
+    let lastCurvePt = null;
+    if (chartMode === 'curve') {
+        // 3B. Draw smooth NAV performance curve anchored at bottom-left origin (margin.left, baseY)
+        const curvePts = [];
+        const firstY = margin.top + chartH - (visibleCandles[0].open - yMin) / (yMax - yMin) * chartH;
+        curvePts.push({ x: margin.left, y: firstY });
+        visibleCandles.forEach((c, i) => {
+            const x = i === visibleCandles.length - 1
+                ? margin.left + plotW
+                : margin.left + (i + 1) * candleSpace;
+            const y = margin.top + chartH - (c.close - yMin) / (yMax - yMin) * chartH;
+            curvePts.push({ x, y });
+        });
+        if (curvePts.length > 0) lastCurvePt = curvePts[curvePts.length - 1];
+
+        if (curvePts.length > 1) {
+            const grad = ctx.createLinearGradient(0, margin.top, 0, baseY);
+            grad.addColorStop(0, 'rgba(62, 107, 78, 0.22)');
+            grad.addColorStop(0.75, 'rgba(154, 125, 63, 0.06)');
+            grad.addColorStop(1, 'rgba(44, 58, 48, 0.0)');
+
+            // Area fill
+            ctx.beginPath();
+            ctx.moveTo(curvePts[0].x, baseY);
+            ctx.lineTo(curvePts[0].x, curvePts[0].y);
+            for (let i = 1; i < curvePts.length - 1; i++) {
+                const midX = (curvePts[i].x + curvePts[i + 1].x) / 2;
+                const midY = (curvePts[i].y + curvePts[i + 1].y) / 2;
+                ctx.quadraticCurveTo(curvePts[i].x, curvePts[i].y, midX, midY);
+            }
+            const lastPt = curvePts[curvePts.length - 1];
+            ctx.lineTo(lastPt.x, lastPt.y);
+            ctx.lineTo(lastPt.x, baseY);
+            ctx.closePath();
+            ctx.fillStyle = grad;
+            ctx.fill();
+
+            // Primary NAV curve stroke
+            ctx.beginPath();
+            ctx.moveTo(curvePts[0].x, curvePts[0].y);
+            for (let i = 1; i < curvePts.length - 1; i++) {
+                const midX = (curvePts[i].x + curvePts[i + 1].x) / 2;
+                const midY = (curvePts[i].y + curvePts[i + 1].y) / 2;
+                ctx.quadraticCurveTo(curvePts[i].x, curvePts[i].y, midX, midY);
+            }
+            ctx.lineTo(lastPt.x, lastPt.y);
+            ctx.strokeStyle = '#2c3a30';
+            ctx.lineWidth = 2;
+            ctx.lineJoin = 'round';
+            ctx.lineCap = 'round';
+            ctx.stroke();
+
+            // Stepped dashed Cumulative Principal line (本金线)
+            if (principalSeries && principalSeries.length === visibleCandles.length) {
+                const pPts = [];
+                const p0Val = getCumulativePrincipalAt(visibleCandles[0].time);
+                const p0Y = margin.top + chartH - (p0Val - yMin) / (yMax - yMin) * chartH;
+                pPts.push({ x: margin.left, y: p0Y, val: p0Val });
+                visibleCandles.forEach((c, i) => {
+                    const x = i === visibleCandles.length - 1
+                        ? margin.left + plotW
+                        : margin.left + (i + 1) * candleSpace;
+                    const pVal = principalSeries[i];
+                    const y = margin.top + chartH - (pVal - yMin) / (yMax - yMin) * chartH;
+                    pPts.push({ x, y, val: pVal });
+                });
+
+                ctx.save();
+                ctx.beginPath();
+                ctx.moveTo(pPts[0].x, pPts[0].y);
+                for (let i = 1; i < pPts.length; i++) {
+                    // Horizontal step then vertical jump for discrete deposits
+                    ctx.lineTo(pPts[i].x, pPts[i - 1].y);
+                    ctx.lineTo(pPts[i].x, pPts[i].y);
+                }
+                ctx.strokeStyle = 'rgba(154, 125, 63, 0.88)';
+                ctx.lineWidth = 1.6;
+                ctx.setLineDash([5, 4]);
+                ctx.stroke();
+                ctx.setLineDash([]);
+
+                // Subtle inline legend at top-left of curve plot
+                const legX = margin.left + 8;
+                const legY = margin.top + 10;
+                ctx.font = '11px "Roboto", sans-serif';
+                ctx.textAlign = 'left';
+                ctx.textBaseline = 'middle';
+                // Total Assets legend
+                ctx.strokeStyle = '#2c3a30';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.moveTo(legX, legY);
+                ctx.lineTo(legX + 16, legY);
+                ctx.stroke();
+                ctx.fillStyle = 'rgba(44, 58, 48, 0.85)';
+                ctx.fillText('Total Assets', legX + 22, legY);
+                // Principal legend
+                const leg2X = legX + 98;
+                ctx.strokeStyle = 'rgba(154, 125, 63, 0.9)';
+                ctx.lineWidth = 1.6;
+                ctx.setLineDash([4, 3]);
+                ctx.beginPath();
+                ctx.moveTo(leg2X, legY);
+                ctx.lineTo(leg2X + 16, legY);
+                ctx.stroke();
+                ctx.setLineDash([]);
+                ctx.fillStyle = 'rgba(111, 88, 38, 0.9)';
+                const lastPVal = pPts[pPts.length - 1].val;
+                ctx.fillText(`Principal (${formatAxisValue(lastPVal, yScale.step, true)})`, leg2X + 22, legY);
+                ctx.restore();
+            }
+
+
+        }
+    } else {
+        // 3A. Draw candle bodies and wicks
+        visibleCandles.forEach((c, i) => {
+            if (c.isEmpty) return;
+            const k = i + rightOffset;
+            const x = margin.left + k * candleSpace;
+            const cx = x + candleW / 2;
+            
+            const yOpen = margin.top + chartH - (c.open - yMin) / (yMax - yMin) * chartH;
+            const yClose = margin.top + chartH - (c.close - yMin) / (yMax - yMin) * chartH;
+            const yHigh = margin.top + chartH - (c.high - yMin) / (yMax - yMin) * chartH;
+            const yLow = margin.top + chartH - (c.low - yMin) / (yMax - yMin) * chartH;
+            
+            const isBullish = c.close >= c.open;
+            const color = isBullish ? '#3e6b4e' : '#a64234';
+            const fillColor = isBullish ? 'rgba(62, 107, 78, 0.25)' : 'rgba(166, 66, 52, 0.25)';
+            
+            const bodyTop = Math.min(yOpen, yClose);
+            const bodyBottom = Math.max(yOpen, yClose);
+            
+            ctx.strokeStyle = color;
+            ctx.lineWidth = 1.5;
+            
+            // Draw wicks only outside the bodies
+            ctx.beginPath();
+            ctx.moveTo(cx, yHigh);
+            ctx.lineTo(cx, bodyTop);
+            ctx.stroke();
+            
+            ctx.beginPath();
+            ctx.moveTo(cx, bodyBottom);
+            ctx.lineTo(cx, yLow);
+            ctx.stroke();
+            
+            // Candle bodies
+            ctx.fillStyle = fillColor;
+            ctx.strokeStyle = color;
+            ctx.lineWidth = 1.2;
+            const bodyH = yClose - yOpen;
+            ctx.beginPath();
+            ctx.rect(x, yOpen, candleW, bodyH || 1);
+            ctx.fill();
+            ctx.stroke();
+        });
+        
+        // 4. Draw EMA 20 line
+        const emaValues = calculateEMA20(chartCandles);
+        const emaPoints = [];
+        const fullStartIndex = chartCandles.length - visibleCandles.length;
+        
+        visibleCandles.forEach((c, i) => {
+            const fullIndex = fullStartIndex + i;
+            const k = i + rightOffset;
+            const cx = margin.left + k * candleSpace + candleW / 2;
+            const emaVal = emaValues[fullIndex];
+            
+            if (emaVal !== null && emaVal !== undefined) {
+                const y = margin.top + chartH - (emaVal - yMin) / (yMax - yMin) * chartH;
+                emaPoints.push({ x: cx, y });
+            }
+        });
+        
+        if (emaPoints.length > 1) {
+            ctx.strokeStyle = goldColor; 
+            ctx.lineWidth = 1.2;
+            ctx.beginPath();
+            ctx.moveTo(emaPoints[0].x, emaPoints[0].y);
+            for (let i = 1; i < emaPoints.length; i++) {
+                ctx.lineTo(emaPoints[i].x, emaPoints[i].y);
+            }
+            ctx.stroke();
+        }
+    }
+    
+    // 5. Draw current price dashed line and label badge
+    ctx.strokeStyle = priceLineColor;
+    ctx.setLineDash([4, 4]);
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(margin.left, yLive);
+    ctx.lineTo(width - margin.right, yLive);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    
+    ctx.fillStyle = badgeBgColor;
+    ctx.fillRect(width - margin.right + 2, yLive - badgeH / 2, badgeW, badgeH);
+    ctx.strokeStyle = goldColor;
+    ctx.lineWidth = 1;
+    ctx.strokeRect(width - margin.right + 2, yLive - badgeH / 2, badgeW, badgeH);
+    
+    ctx.fillStyle = badgeTextColor;
+    ctx.font = '10px "Roboto", sans-serif';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText(liveBadgeText, axisCenterX, yLive);
+
+    // Refined 3px deep-green / gold endpoint dot on the right tip of the curve
+    if (chartMode === 'curve' && lastCurvePt) {
+        const bgCol = style.getPropertyValue('--bg').trim() || '#f5f3ee';
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(lastCurvePt.x, lastCurvePt.y, 4.5, 0, Math.PI * 2);
+        ctx.fillStyle = bgCol;
+        ctx.fill();
+
+        ctx.beginPath();
+        ctx.arc(lastCurvePt.x, lastCurvePt.y, 3, 0, Math.PI * 2);
+        ctx.fillStyle = '#2c3a30';
+        ctx.fill();
+        ctx.strokeStyle = goldColor;
+        ctx.lineWidth = 1.2;
+        ctx.stroke();
+        ctx.restore();
+    }
+    
+    // 6. Handle hover interactions
+    let statsCandle = visibleCandles[visibleCandles.length - 1];
+    let isHoveringActive = false;
+    
+    if (mouseX >= margin.left && mouseX <= margin.left + plotW && mouseY >= margin.top && mouseY <= baseY) {
+        const k = Math.floor((mouseX - margin.left) / candleSpace);
+        const hoverIdx = k - rightOffset;
+        if (hoverIdx >= 0 && hoverIdx < visibleCandles.length) {
+            statsCandle = visibleCandles[hoverIdx];
+            isHoveringActive = true;
+            hoverIndex = hoverIdx;
+        }
+    } else {
+        hoverIndex = -1;
+    }
+    
+    // 7. Draw crosshair guidelines and tooltip
+    if (isHoveringActive) {
+        const hoverX = margin.left + (hoverIndex + rightOffset) * candleSpace + candleW / 2;
+        
+        ctx.strokeStyle = crosshairColor;
+        ctx.lineWidth = 1;
+        ctx.setLineDash([3, 3]);
+        
+        ctx.beginPath();
+        ctx.moveTo(hoverX, margin.top);
+        ctx.lineTo(hoverX, baseY);
+        ctx.stroke();
+        
+        ctx.beginPath();
+        ctx.moveTo(margin.left, mouseY);
+        ctx.lineTo(width - margin.right, mouseY);
+        ctx.stroke();
+        ctx.setLineDash([]);
+        
+        const hoverPrice = yMax - (mouseY - margin.top) / chartH * (yMax - yMin);
+        ctx.fillStyle = badgeBgColor;
+        ctx.fillRect(width - margin.right + 2, mouseY - 9, badgeW, 18);
+        ctx.fillStyle = badgeTextColor;
+        ctx.font = '10px "Roboto", sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText(formatAxisValue(hoverPrice, yScale.step, true), axisCenterX, mouseY);
+        
+        
+        const timeStr = fmtDate(statsCandle.time, activeSpanMs, true);
+        ctx.font = '10px "Roboto", sans-serif';
+        const timeBadgeW = ctx.measureText(timeStr).width + 12;
+        const timeBadgeH = 18;
+        const timeBadgeX = Math.max(margin.left, Math.min(width - margin.right - timeBadgeW, hoverX - timeBadgeW / 2));
+        const timeBadgeY = baseY + 2;
+        ctx.fillStyle = badgeBgColor;
+        ctx.fillRect(timeBadgeX, timeBadgeY, timeBadgeW, timeBadgeH);
+        ctx.fillStyle = badgeTextColor;
+        ctx.fillText(timeStr, timeBadgeX + timeBadgeW / 2, timeBadgeY + timeBadgeH / 2);
+    }
+}
+
+// Build full-width auto-timeframe candlesticks with GARCH volatility clustering & realistic price action
+function buildAutoCandles(nowTs) {
+    const now = nowTs || simNow();
+    const { start, end } = getAutoSpanBounds(now);
+    const count = getTargetCandleCount();
+    const totalSpan = Math.max(60000, end - start);
+    const stepMs = totalSpan / count;
+
+    activeSpanMs = totalSpan;
+    activeIntervalMs = stepMs;
+
+    const startVal = Math.max(0.00000001, getTargetPriceAt(start));
+    const endVal = Math.max(0.00000001, getTargetPriceAt(end));
+    const totalLogMove = Math.abs(Math.log(endVal / startVal));
+    const effectiveLogMove = Math.max(totalLogMove, 0.003);
+
+    // Macro swing excursion (~28% of net move) allows real pullbacks & brief EMA20 breaks while keeping bottom-left to top-right trajectory
+    const bridgeAmp = effectiveLogMove * 0.05; // our calculation: curve follows the NAV points, no large invented swings
+    const barSigma = Math.max(0.00006, (effectiveLogMove * 0.42) / Math.sqrt(count));
+    activeBarSigma = barSigma;
+
+    const seedKey = `${Math.floor(start / 86400000)}_${FULL_DATA.length}_${Math.round(startVal)}_v2`;
+    const { bridge, volProfile } = getNormalizedBridge(seedKey);
+    const microRng = createSeededRng((Math.floor(start / 86400000) ^ 0x9E3779B9) >>> 0);
+
+    // Add a subtle, zero-endpoint bar-level random walk so individual bars have authentic bull/bear alternation (~55-58% bull)
+    const microWalk = new Array(count + 1);
+    microWalk[0] = 0;
+    for (let i = 1; i <= count; i++) {
+        const localVol = sampleSeries(volProfile, i / count);
+        microWalk[i] = microWalk[i - 1] + nextGaussian(microRng) * localVol;
+    }
+    const microEnd = microWalk[count];
+    const microScale = (effectiveLogMove * 0.008) / Math.sqrt(count);
+
+    // Compute continuous vertex prices along the combined macro + micro bridged log-price trajectory
+    // Floor at startVal so the starting candle & curve anchor cleanly at the bottom-left corner
+    const vertices = new Array(count + 1);
+    for (let i = 0; i <= count; i++) {
+        const u = i / count;
+        const t = start + u * totalSpan;
+        const baseVal = Math.max(0.00000001, getTargetPriceAt(t));
+        const macroOffset = (i === 0 || i === count) ? 0 : sampleSeries(bridge, u) * bridgeAmp;
+        const microOffset = (i === 0 || i === count) ? 0 : (microWalk[i] - u * microEnd) * microScale;
+        const rawV = Math.max(0.00000001, baseVal * Math.exp(macroOffset + microOffset));
+        vertices[i] = i === 0 ? startVal : Math.max(startVal, rawV);
+    }
+
+    currentPrice = Math.max(startVal, endVal);
+    vertices[count] = currentPrice;
+
+    chartCandles = [];
+    for (let i = 0; i < count; i++) {
+        const stepTime = start + i * stepMs;
+        const nextStepTime = start + (i + 1) * stepMs;
+        const openVal = vertices[i];
+        const closeVal = vertices[i + 1];
+        const localVol = sampleSeries(volProfile, (i + 0.5) / count);
+
+        let highVal = Math.max(openVal, closeVal);
+        let lowVal = Math.min(openVal, closeVal);
+
+        // Exponential-distributed wicks scaled by local volatility cluster (mix of shaved trend bars & rejection tails)
+        const rH = microRng();
+        const rL = microRng();
+        const isLast = i === count - 1;
+        const wickMult = barSigma * localVol * (isLast ? 0.32 : 0.52);
+        const upperWick = rH < 0.14 ? 0.03 * wickMult : -Math.log(Math.max(0.06, rH)) * 0.42 * wickMult;
+        const lowerWick = rL < 0.14 ? 0.03 * wickMult : -Math.log(Math.max(0.06, rL)) * 0.46 * wickMult;
+
+        highVal *= Math.exp(upperWick);
+        if (i === 0) {
+            lowVal = startVal;
+        } else {
+            lowVal = Math.max(startVal, lowVal * Math.exp(-lowerWick));
+        }
+        if (lowVal < 0.00000001) lowVal = 0.00000001;
+
+        chartCandles.push({
+            time: stepTime,
+            endTime: nextStepTime,
+            open: openVal,
+            high: highVal,
+            low: lowVal,
+            close: closeVal
+        });
+    }
+}
+
+// ==========================================
+// 4. Update values in top-left ticker
+// ==========================================
+let lastMCFormatted = "";
+let lastRateFormatted = "";
+
+// Cache DOM elements to optimize performance
+const mcTickerEl = document.getElementById('market-cap-ticker');
+const rateEl = document.getElementById('rate-ticker');
+const chartMcTickerEl = document.getElementById('ov-chart-total-value');
+const chartRateEl = document.getElementById('ov-chart-rate-ticker');
+
+function updateTicker() {
+    if (document.hidden) { requestAnimationFrame(updateTicker); return; }
+
+    const now = simNow();
+    let valuePerSecond = 0;
+
+    for (let i = 0; i < FULL_DATA.length - 1; i++) {
+        if (now >= FULL_DATA[i].timestamp && now < FULL_DATA[i + 1].timestamp) {
+            const timeDiffSec = (FULL_DATA[i + 1].timestamp - FULL_DATA[i].timestamp) / 1000;
+            valuePerSecond = (FULL_DATA[i + 1].value - FULL_DATA[i].value) / timeDiffSec;
+            break;
+        }
+    }
+    
+    // Unified real-time valuation (always 2 decimal places for CNY)
+    const fundValue = getTargetPriceAt(now);
+    currentPrice = Math.max(0.00000001, fundValue);
+    updateActiveCandle(now);
+
+    const fundFixed = fundValue.toFixed(2);
+    const [fundInt, fundDec] = fundFixed.split('.');
+    const formattedFundInt = fundInt.replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    const formattedMC = CURRENCY_SYMBOL + `${formattedFundInt}.${fundDec}`;
+
+    // Format rate of drift (8 decimal places)
+    if (!isFinite(valuePerSecond) || valuePerSecond === 0) {
+        lastRateFormatted = "+" + CURRENCY_SYMBOL + "0.00000000/s";
+    } else {
+        const abs = Math.abs(valuePerSecond);
+        const sign = valuePerSecond >= 0 ? ("+" + CURRENCY_SYMBOL) : ("-" + CURRENCY_SYMBOL);
+        lastRateFormatted = sign + abs.toFixed(8) + "/s";
+    }
+
+    if (formattedMC !== lastMCFormatted) {
+        if (mcTickerEl) mcTickerEl.textContent = formattedMC;
+        if (chartMcTickerEl) chartMcTickerEl.textContent = formattedMC;
+        lastMCFormatted = formattedMC;
+        if (typeof window.__syncLivePortfolioValues === 'function') {
+            window.__syncLivePortfolioValues(fundValue, valuePerSecond);
+        }
+    }
+    
+    if (rateEl) rateEl.textContent = lastRateFormatted;
+    if (chartRateEl) chartRateEl.textContent = lastRateFormatted;
+
+    requestAnimationFrame(updateTicker);
+}
+
+// ==========================================
+// 5. Event binding and initialization
+// ==========================================
+// Bind Canvas interactive hover events
+canvas.addEventListener('mousemove', (e) => {
+    const rect = canvas.getBoundingClientRect();
+    mouseX = e.clientX - rect.left;
+    mouseY = e.clientY - rect.top;
+});
+canvas.addEventListener('mouseleave', () => {
+    mouseX = -1;
+    mouseY = -1;
+    hoverIndex = -1;
+});
+
+window.addEventListener('resize', resize);
+window.addEventListener('load', resize);
+
+// Initialize chart and ticker
+resize();
+buildAutoCandles();
+updateTicker();
+
+// Render frame drawing loop
+function frame() {
+    const overviewEl = document.getElementById('ov-overview-view');
+    const stageCheckEl = document.getElementById('chart-stage');
+    if ((!overviewEl || !overviewEl.hidden) && (!stageCheckEl || !stageCheckEl.hidden)) {
+        if (!width || !height || width === 0 || height === 0 || canvas.width === 0 || canvas.height === 0) {
+            resize();
+        }
+        draw();
+    }
+    requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+
+
+const footerYearEl = document.getElementById('footer-year');
+if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
+
+// ==========================================
+// 6. Portfolio Overview Section Engine
+// ==========================================
+
+(function initPortfolioOverview() {
+    const cfg = typeof PORTFOLIO_OVERVIEW_CONFIG !== 'undefined' ? PORTFOLIO_OVERVIEW_CONFIG : null;
+    if (!cfg) return;
+
+    const fmtMoney = (n) => CURRENCY_SYMBOL + Number(n).toLocaleString('en-US', {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+    });
+    // 1. Sync Currency Unit
+    const totalUnitEl = document.getElementById('ov-total-unit');
+    if (totalUnitEl) totalUnitEl.textContent = cfg.currency;
+
+
+
+    // 5. Asset Class Drill-Down View & Sortable Table
+    const overviewView = document.getElementById('ov-overview-view');
+    const detailView = document.getElementById('ov-detail-view');
+    const detailBackBtn = document.getElementById('ov-detail-back');
+    const detailEyebrow = document.getElementById('ov-detail-eyebrow');
+    const detailValue = document.getElementById('ov-detail-value');
+    const detailUnit = document.getElementById('ov-detail-unit');
+    const tableHead = document.getElementById('ov-holdings-thead');
+    const tableBody = document.getElementById('ov-holdings-tbody');
+    let activeAssetId = null;
+    let sortKey = 'value';
+    let sortDir = 'desc';
+
+    const escapeHtml = (str) => String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+
+    const sortChevronsSvg = `
+        <span class="ov-sort-icon" aria-hidden="true">
+            <svg class="ov-sort-up" viewBox="0 0 8 5"><path d="M4 0.5L7.5 4.5H0.5L4 0.5Z" fill="currentColor"/></svg>
+            <svg class="ov-sort-down" viewBox="0 0 8 5"><path d="M4 4.5L0.5 0.5H7.5L4 4.5Z" fill="currentColor"/></svg>
+        </span>`;
+
+    function renderDetailTable() {
+        if (!activeAssetId || !tableHead || !tableBody) return;
+        const holdingsGroup = (cfg.assetHoldings && cfg.assetHoldings[activeAssetId]) || null;
+        if (!holdingsGroup) return;
+
+        const rawRows = Array.isArray(holdingsGroup.rows) ? holdingsGroup.rows : [];
+        if (rawRows.length === 0) {
+            tableHead.innerHTML = '';
+            tableBody.innerHTML = '<tr><td colspan="5" style="padding:28px 16px;text-align:center;color:var(--ink-muted);">No holdings recorded in this asset class yet. Add entries to HOLDINGS in portfolio-data.js.</td></tr>';
+            return;
+        }
+        const distinctSectors = new Set(rawRows.map(r => r.sector)).size;
+        const distinctCountries = new Set(rawRows.map(r => r.country)).size;
+
+        const hasLedgerData = rawRows.some(r => r.costBasis > 0 || r.buyCount > 0);
+        const columns = hasLedgerData ? [
+            { key: 'name', label: holdingsGroup.entityColLabel || 'Holding', isNum: false },
+            { key: 'ticker', label: 'Ticker', isNum: false },
+            { key: 'value', label: `Value (${cfg.currency})`, isNum: true },
+            { key: 'costBasis', label: `Cost (${cfg.currency})`, isNum: true },
+            { key: 'avgCost', label: 'Avg Cost', isNum: true },
+            { key: 'buyCount', label: 'Buys', isNum: true },
+            { key: 'returnPct', label: 'Return', isNum: true },
+            { key: 'weightPct', label: holdingsGroup.weightColLabel || 'Weight', isNum: true },
+            { key: 'country', label: `Country (${distinctCountries})`, isNum: false }
+        ] : [
+            { key: 'name', label: holdingsGroup.entityColLabel || 'Holding', isNum: false },
+            { key: 'value', label: `Value (${cfg.currency})`, isNum: true },
+            { key: 'sector', label: `${holdingsGroup.categoryColLabel || 'Sector'} (${distinctSectors})`, isNum: false },
+            { key: 'weightPct', label: holdingsGroup.weightColLabel || 'Weight', isNum: true },
+            { key: 'country', label: `Country (${distinctCountries})`, isNum: false }
+        ];
+
+        tableHead.innerHTML = `<tr>${columns.map(col => {
+            const isSorted = sortKey === col.key;
+            const cls = `ov-th-btn${isSorted ? ' is-sorted' : ''}`;
+            const dirAttr = isSorted ? ` data-dir="${sortDir}"` : '';
+            return `<th class="${col.isNum ? 'is-num' : ''}" scope="col">
+                <button type="button" class="${cls}" data-sort-key="${col.key}"${dirAttr}>
+                    <span>${escapeHtml(col.label)}</span>
+                    ${sortChevronsSvg}
+                </button>
+            </th>`;
+        }).join('')}</tr>`;
+
+        tableHead.querySelectorAll('.ov-th-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const key = btn.getAttribute('data-sort-key');
+                if (sortKey === key) {
+                    sortDir = sortDir === 'asc' ? 'desc' : 'asc';
+                } else {
+                    sortKey = key;
+                    sortDir = (key === 'value' || key === 'weightPct' || key === 'costBasis' || key === 'avgCost' || key === 'buyCount' || key === 'returnPct') ? 'desc' : 'asc';
+                }
+                renderDetailTable();
+            });
+        });
+
+        const sorted = [...rawRows].sort((a, b) => {
+            const va = a[sortKey];
+            const vb = b[sortKey];
+            let cmp = 0;
+            if (typeof va === 'number' && typeof vb === 'number') {
+                cmp = va - vb;
+            } else {
+                cmp = String(va).localeCompare(String(vb), 'en', { sensitivity: 'base' });
+            }
+            return sortDir === 'asc' ? cmp : -cmp;
+        });
+
+        tableBody.innerHTML = sorted.map((row) => {
+            if (hasLedgerData) {
+                const avgStr = (row.avgCost !== null && isFinite(row.avgCost)) ? fmtMoney(row.avgCost) : '&mdash;';
+                const retStr = (row.returnPct !== null && isFinite(row.returnPct))
+                    ? `<span class="${row.returnPct >= 0 ? 'ov-ret-pos' : 'ov-ret-neg'}">${row.returnPct >= 0 ? '+' : ''}${row.returnPct.toFixed(2)}%</span>`
+                    : '&mdash;';
+                const clickableCls = row.txs && row.txs.length > 0 ? ' class="is-clickable" data-trace-ticker="' + escapeHtml(row.ticker) + '"' : '';
+                const hint = row.txs && row.txs.length > 0 ? '<span class="ov-trace-hint">&#8599;</span>' : '';
+                return `
+                    <tr${clickableCls}>
+                        <td class="ov-td-name">${escapeHtml(row.name)}${hint}</td>
+                        <td class="font-mono" style="color:var(--ink-muted);font-size:12px;">${escapeHtml(row.ticker || '—')}</td>
+                        <td class="ov-td-val is-num font-mono">${fmtMoney(row.value)}</td>
+                        <td class="is-num font-mono">${row.costBasis > 0 ? fmtMoney(row.costBasis) : '&mdash;'}</td>
+                        <td class="is-num font-mono">${avgStr}</td>
+                        <td class="is-num font-mono">${row.buyCount > 0 ? row.buyCount : '&mdash;'}</td>
+                        <td class="is-num font-mono">${retStr}</td>
+                        <td class="ov-td-weight is-num font-mono">${Number(row.weightPct).toFixed(2)}%</td>
+                        <td class="ov-td-country">${escapeHtml(row.country)}</td>
+                    </tr>
+                `;
+            }
+            return `
+                <tr>
+                    <td class="ov-td-name">${escapeHtml(row.name)}</td>
+                    <td class="ov-td-val is-num font-mono">${fmtMoney(row.value)}</td>
+                    <td class="ov-td-sector">${escapeHtml(row.sector)}</td>
+                    <td class="ov-td-weight is-num font-mono">${Number(row.weightPct).toFixed(2)}%</td>
+                    <td class="ov-td-country">${escapeHtml(row.country)}</td>
+                </tr>
+            `;
+        }).join('');
+
+        if (hasLedgerData) {
+            tableBody.querySelectorAll('tr[data-trace-ticker]').forEach(tr => {
+                tr.addEventListener('click', () => {
+                    const tk = tr.getAttribute('data-trace-ticker');
+                    const match = sorted.find(r => r.ticker === tk);
+                    if (match && typeof window.__openAssetTraceDrawer === 'function') {
+                        window.__openAssetTraceDrawer(match);
+                    }
+                });
+            });
+        }
+    }
+
+    const equitiesBtn = document.getElementById('ov-equities-btn');
+    if (equitiesBtn) {
+        equitiesBtn.addEventListener('click', () => {
+            if (detailView && !detailView.hidden && activeAssetId === 'equities') {
+                closeAssetDetail();
+                setRouteHash('#/');
+            } else {
+                openAssetDetail('equities');
+                if (detailDisplayMode === 'treemap') renderTreemap();
+                setRouteHash('#/equities');
+            }
+        });
+    }
+
+    function openAssetDetail(assetId) {
+        if (equitiesBtn) equitiesBtn.classList.toggle('is-active', assetId === 'equities');
+        const assetMeta = (cfg.assetClasses || []).find(a => a.id === assetId);
+        if (!assetMeta || !overviewView || !detailView) return;
+
+        activeAssetId = assetId;
+        sortKey = 'value';
+        sortDir = 'desc';
+
+        const liveNow = typeof getTargetPriceAt === 'function' ? getTargetPriceAt(simNow()) : cfg.totalMarketValue;
+        if (detailEyebrow) detailEyebrow.textContent = assetMeta.label;
+        if (detailValue) detailValue.textContent = fmtMoney(assetMeta.value);
+        if (detailUnit) detailUnit.textContent = cfg.currency;
+
+        const topScreenEl = document.querySelector('.top-screen');
+        renderDetailTable();
+        overviewView.hidden = true;
+        detailView.hidden = false;
+        if (topScreenEl) topScreenEl.classList.add('is-detail-open');
+        document.body.classList.add('is-detail-open');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function closeAssetDetail() {
+        if (equitiesBtn) equitiesBtn.classList.remove('is-active');
+        if (!overviewView || !detailView || detailView.hidden) return;
+        const topScreenEl = document.querySelector('.top-screen');
+        detailView.hidden = true;
+        overviewView.hidden = false;
+        if (topScreenEl) topScreenEl.classList.remove('is-detail-open');
+        document.body.classList.remove('is-detail-open');
+        activeAssetId = null;
+        if (typeof resize === 'function') resize();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    const liveShareEls = Array.from(document.querySelectorAll('[data-live-share]'));
+    window.__syncLivePortfolioValues = function(liveTotal) {
+        for (let i = 0; i < liveShareEls.length; i++) {
+            const el = liveShareEls[i];
+            const pct = parseFloat(el.getAttribute('data-live-share'));
+            if (!isNaN(pct)) {
+                el.textContent = fmtMoney(liveTotal * pct / 100);
+            }
+        }
+        if (activeAssetId && detailValue) {
+            const meta = (cfg.assetClasses || []).find(a => a.id === activeAssetId);
+            if (meta) detailValue.textContent = fmtMoney(meta.value);
+        }
+    };
+
+
+
+    // ---------------------------------------------------------------------
+    // Feature 11: Asset Detail View — Table | Treemap Toggle & Squarified Layout
+    // ---------------------------------------------------------------------
+    const detailViewToggle = document.getElementById('ov-detail-view-toggle');
+    const tableWrapEl = document.getElementById('ov-table-wrap');
+    const treemapWrapEl = document.getElementById('ov-treemap-wrap');
+    const treemapCanvasEl = document.getElementById('ov-treemap-canvas');
+    const tmTooltipEl = document.getElementById('ov-tm-tooltip');
+    let detailDisplayMode = 'table';
+
+    function layoutTreemap(items, x, y, w, h, out) {
+        if (!items.length || w <= 0 || h <= 0) return;
+        if (items.length === 1) {
+            out.push({ item: items[0], x, y, w, h });
+            return;
+        }
+        const total = items.reduce((acc, it) => acc + it.value, 0);
+        if (total <= 0) return;
+        let acc = 0;
+        let splitIdx = 1;
+        for (let i = 0; i < items.length - 1; i++) {
+            acc += items[i].value;
+            if (acc >= total * 0.45) { splitIdx = i + 1; break; }
+        }
+        const leftItems = items.slice(0, splitIdx);
+        const rightItems = items.slice(splitIdx);
+        const leftRatio = leftItems.reduce((a, b) => a + b.value, 0) / total;
+        if (w >= h) {
+            const lw = w * leftRatio;
+            layoutTreemap(leftItems, x, y, lw, h, out);
+            layoutTreemap(rightItems, x + lw, y, w - lw, h, out);
+        } else {
+            const lh = h * leftRatio;
+            layoutTreemap(leftItems, x, y, w, lh, out);
+            layoutTreemap(rightItems, x, y + lh, w, h - lh, out);
+        }
+    }
+
+    function renderTreemap() {
+        if (!activeAssetId || !treemapCanvasEl) return;
+        const holdingsGroup = (cfg.assetHoldings && cfg.assetHoldings[activeAssetId]) || null;
+        if (!holdingsGroup || !Array.isArray(holdingsGroup.rows)) return;
+        const rows = [...holdingsGroup.rows].sort((a, b) => b.value - a.value);
+        const maxVal = rows[0] ? rows[0].value : 1;
+        const rects = [];
+        layoutTreemap(rows, 0, 0, 100, 100, rects);
+
+        treemapCanvasEl.innerHTML = rects.map((r, idx) => {
+            const ratio = Math.sqrt(r.item.value / maxVal);
+            let bg, fg;
+            if (ratio > 0.78) { bg = '#2c3a30'; fg = '#f5f3ee'; }
+            else if (ratio > 0.58) { bg = '#3e5343'; fg = '#f5f3ee'; }
+            else if (ratio > 0.42) { bg = '#5b7160'; fg = '#f5f3ee'; }
+            else if (ratio > 0.28) { bg = '#b9c0b6'; fg = '#211f1a'; }
+            else { bg = '#dcd8ce'; fg = '#211f1a'; }
+            const compact = (r.w * r.h) < 110;
+            return `<div class="ov-tm-tile" data-tm-idx="${idx}" style="left:${r.x.toFixed(3)}%;top:${r.y.toFixed(3)}%;width:${r.w.toFixed(3)}%;height:${r.h.toFixed(3)}%;background:${bg};color:${fg};">
+                <div class="ov-tm-name">${escapeHtml(r.item.name)}</div>
+                ${compact ? '' : `<div class="ov-tm-meta font-mono"><span class="ov-tm-val">${fmtMoney(r.item.value)}</span><span class="ov-tm-pct">${Number(r.item.weightPct).toFixed(2)}%</span></div>`}
+            </div>`;
+        }).join('');
+
+        treemapCanvasEl.querySelectorAll('.ov-tm-tile').forEach(tile => {
+            const idx = parseInt(tile.getAttribute('data-tm-idx'), 10);
+            const item = rects[idx] && rects[idx].item;
+            if (!item) return;
+            tile.addEventListener('pointerenter', (e) => {
+                if (!tmTooltipEl || !treemapWrapEl) return;
+                tmTooltipEl.innerHTML = `<div style="font-weight:600;margin-bottom:2px;">${escapeHtml(item.name)}</div>
+                    <div class="font-mono" style="color:var(--gold-light);">${fmtMoney(item.value)} &middot; ${Number(item.weightPct).toFixed(2)}%</div>
+                    <div style="opacity:0.8;font-size:10.5px;">${escapeHtml(item.sector)} &middot; ${escapeHtml(item.country)}</div>`;
+                tmTooltipEl.classList.add('visible');
+                const wr = treemapWrapEl.getBoundingClientRect();
+                tmTooltipEl.style.left = Math.min(wr.width - 210, Math.max(8, e.clientX - wr.left + 12)) + 'px';
+                tmTooltipEl.style.top = Math.max(8, e.clientY - wr.top - 56) + 'px';
+            });
+            tile.addEventListener('pointermove', (e) => {
+                if (!tmTooltipEl || !treemapWrapEl) return;
+                const wr = treemapWrapEl.getBoundingClientRect();
+                tmTooltipEl.style.left = Math.min(wr.width - 210, Math.max(8, e.clientX - wr.left + 12)) + 'px';
+                tmTooltipEl.style.top = Math.max(8, e.clientY - wr.top - 56) + 'px';
+            });
+            tile.addEventListener('pointerleave', () => {
+                if (tmTooltipEl) tmTooltipEl.classList.remove('visible');
+            });
+        });
+    }
+
+    if (detailViewToggle) {
+        detailViewToggle.querySelectorAll('.ov-mini-toggle-btn[data-detail-mode]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const nextMode = btn.getAttribute('data-detail-mode');
+                if (nextMode !== 'table' && nextMode !== 'treemap') return;
+                detailDisplayMode = nextMode;
+                detailViewToggle.querySelectorAll('.ov-mini-toggle-btn').forEach(b => {
+                    const active = b.getAttribute('data-detail-mode') === detailDisplayMode;
+                    b.classList.toggle('is-active', active);
+                    b.setAttribute('aria-pressed', active ? 'true' : 'false');
+                });
+                if (tableWrapEl) tableWrapEl.hidden = (detailDisplayMode === 'treemap');
+                if (treemapWrapEl) treemapWrapEl.hidden = (detailDisplayMode !== 'treemap');
+                if (detailDisplayMode === 'treemap') renderTreemap();
+            });
+        });
+    }
+
+    // ---------------------------------------------------------------------
+    // Feature 2: Partner Letter Slide-Over Drawer
+    // ---------------------------------------------------------------------
+    const letterBtn = document.getElementById('ov-letter-btn');
+    const letterDrawer = document.getElementById('ov-letter-drawer');
+    const letterBackdrop = document.getElementById('ov-letter-backdrop');
+    const letterClose = document.getElementById('ov-letter-close');
+
+    function openLetterDrawer() {
+        if (!letterDrawer || !letterBackdrop) return;
+        letterDrawer.classList.add('open');
+        letterBackdrop.classList.add('open');
+        letterDrawer.setAttribute('aria-hidden', 'false');
+    }
+    function closeLetterDrawer() {
+        if (!letterDrawer || !letterBackdrop) return;
+        letterDrawer.classList.remove('open');
+        letterBackdrop.classList.remove('open');
+        letterDrawer.setAttribute('aria-hidden', 'true');
+    }
+    const brandHome = document.getElementById('ov-brand-home');
+
+    // ---------------------------------------------------------------------
+    // Unified Live Sync Hook: Cards + Top 5 + Feature 8 (Milestone) + Feature 3 (KPI Strip) + Feature 7 (Scale) + Feature 9 (Tick)
+    // ---------------------------------------------------------------------
+    const kpiIncPct = document.getElementById('ov-kpi-inception-pct');
+    const kpiIncAbs = document.getElementById('ov-kpi-inception-abs');
+    const kpiCagrEl = document.getElementById('ov-kpi-cagr');
+    const kpiProjEl = document.getElementById('ov-kpi-proj-target');
+    const kpiTodayEl = document.getElementById('ov-kpi-today');
+    const kpiPaceEl = document.getElementById('ov-kpi-daily-pace');
+    const kpiMddEl = document.getElementById('ov-kpi-mdd');
+
+    function computeCurrentRate() {
+        const now = simNow();
+        for (let i = 0; i < FULL_DATA.length - 1; i++) {
+            if (now >= FULL_DATA[i].timestamp && now < FULL_DATA[i + 1].timestamp) {
+                return (FULL_DATA[i + 1].value - FULL_DATA[i].value) / ((FULL_DATA[i + 1].timestamp - FULL_DATA[i].timestamp) / 1000);
+            }
+        }
+        return 0;
+    }
+
+    const baseSyncFn = window.__syncLivePortfolioValues;
+    window.__syncLivePortfolioValues = function(liveTotal, ratePerSec) {
+        if (typeof baseSyncFn === 'function') baseSyncFn(liveTotal);
+        const rate = (typeof ratePerSec === 'number' && isFinite(ratePerSec)) ? ratePerSec : computeCurrentRate();
+
+        // Feature 3: Institutional KPI Strip on NAV Chart View
+        if (FULL_DATA && FULL_DATA.length > 0) {
+            const nowTs = simNow();
+            const startTs = FULL_DATA[0].timestamp;
+            const totalPrincipal = getCumulativePrincipalAt(nowTs);
+            const gainAbs = liveTotal - totalPrincipal;
+            // Deposit-adjusted TWR over the (simulated) 10-year history
+            const gainPct = totalPrincipal > 0 ? gainAbs / totalPrincipal * 100 : 0;
+            if (kpiIncPct) {
+                kpiIncPct.textContent = `${gainPct >= 0 ? '+' : ''}${gainPct.toFixed(2)}%`;
+                kpiIncPct.classList.toggle('is-pos', gainPct >= 0);
+                kpiIncPct.classList.toggle('is-neg', gainPct < 0);
+            }
+            if (kpiIncAbs) kpiIncAbs.textContent = `${gainAbs >= 0 ? '+' : '-'}${fmtMoney(Math.abs(gainAbs))}`;
+
+            const elapsedDays = Math.max(1, (nowTs - startTs) / 86400000);
+            const cagrVal = elapsedDays >= 365
+                ? Math.pow(1 + gainPct / 100, 365 / elapsedDays) - 1
+                : gainPct / 100;
+            if (kpiCagrEl) kpiCagrEl.textContent = `${cagrVal >= 0 ? '+' : ''}${(cagrVal * 100).toFixed(2)}%`;
+            if (kpiProjEl) kpiProjEl.textContent = `Since ${FULL_DATA[0].year}`;
+
+            const nowD = new Date(simNow());
+            const utcStartMs = Date.UTC(nowD.getUTCFullYear(), nowD.getUTCMonth(), nowD.getUTCDate());
+            const todayBase = getTargetPriceAt(utcStartMs);
+            const todayGain = Math.max(0, liveTotal - todayBase);
+            if (kpiTodayEl) kpiTodayEl.textContent = '+' + fmtMoney(todayGain);
+            if (kpiPaceEl) kpiPaceEl.textContent = '+' + fmtMoney(Math.max(0, rate * 86400)) + '/d';
+
+            if (kpiMddEl) {
+                // Our calculation: peak-to-trough on the real NAV points
+                // up to now, not on the generated chart candles.
+                let peak = -Infinity, maxDd = 0;
+                const pts = FULL_DATA.filter(d => d.timestamp <= nowTs).map(d => d.value);
+                pts.push(liveTotal);
+                for (const v of pts) {
+                    if (v > peak) peak = v;
+                    if (peak > 0) maxDd = Math.max(maxDd, (peak - v) / peak);
+                }
+                kpiMddEl.textContent = `-${(maxDd * 100).toFixed(2)}%`;
+            }
+        }
+    };
+
+    // Initial sync immediately
+    const liveInitialTotal = typeof getTargetPriceAt === 'function' ? getTargetPriceAt(simNow()) : cfg.totalMarketValue;
+    window.__syncLivePortfolioValues(liveInitialTotal, computeCurrentRate());
+
+    // ---------------------------------------------------------------------
+    // Feature 1 (New): Partner Letter Tabs (Letter | Governance & Risk)
+    // ---------------------------------------------------------------------
+    const letterTabs = document.getElementById('ov-letter-tabs');
+    const letterPanelLetter = document.getElementById('ov-letter-panel-letter');
+    const letterPanelGov = document.getElementById('ov-letter-panel-governance');
+    const letterPanelLedger = document.getElementById('ov-letter-panel-ledger');
+    const letterKickerEl = document.getElementById('ov-letter-kicker');
+    (function renderPartnerMemorandum() {
+        const memo = typeof PARTNER_MEMORANDUM_CONTENT !== 'undefined' ? PARTNER_MEMORANDUM_CONTENT : DEFAULT_PARTNER_MEMORANDUM;
+        if (!memo) return;
+        if (letterKickerEl && memo.kicker) letterKickerEl.textContent = memo.kicker;
+        if (letterTabs && memo.tabs) {
+            const tabL = letterTabs.querySelector('[data-letter-tab="letter"]');
+            const tabG = letterTabs.querySelector('[data-letter-tab="governance"]');
+            if (tabL && memo.tabs.letter) tabL.textContent = memo.tabs.letter;
+            if (tabG && memo.tabs.governance) tabG.textContent = memo.tabs.governance;
+        }
+        if (letterPanelLetter && memo.letter) {
+            const L = memo.letter;
+            const pillarsHtml = (L.pillars || []).map(p =>
+                `<div class="ov-letter-pillar"><strong>${escapeHtml(p.heading)}</strong> &mdash; ${escapeHtml(p.body)}</div>`
+            ).join('');
+            letterPanelLetter.innerHTML = `
+                <div class="ov-letter-date">${escapeHtml(L.date)}</div>
+                <h2 class="ov-letter-title font-display" id="ov-letter-title">${escapeHtml(L.title)}</h2>
+                <p>${escapeHtml(L.salutation)}</p>
+                <p>${escapeHtml(L.intro)}</p>
+                <blockquote class="ov-letter-quote">${escapeHtml(L.quote)}</blockquote>
+                <div class="ov-letter-pillars">${pillarsHtml}</div>
+                <p>${escapeHtml(L.closing)}</p>
+                <div class="ov-letter-sign">
+                    ${escapeHtml(L.signoffName)}
+                    <span>${escapeHtml(L.signoffRole)}</span>
+                </div>
+            `;
+        }
+        if (letterPanelGov && memo.governance) {
+            const G = memo.governance;
+            const metricsHtml = (G.metrics || []).map(m => `
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">${escapeHtml(m.key)}</span>
+                    <span class="ov-gov-v font-mono">${escapeHtml(m.value)}</span>
+                    <span class="ov-gov-note">${escapeHtml(m.note)}</span>
+                </div>
+            `).join('');
+            const pillarsHtml = (G.pillars || []).map(p =>
+                `<div class="ov-letter-pillar"><strong>${escapeHtml(p.heading)}</strong> &mdash; ${escapeHtml(p.body)}</div>`
+            ).join('');
+            letterPanelGov.innerHTML = `
+                <div class="ov-letter-date">${escapeHtml(G.date)}</div>
+                <h2 class="ov-letter-title font-display">${escapeHtml(G.title)}</h2>
+                <p>${escapeHtml(G.intro)}</p>
+                <div class="ov-gov-grid">${metricsHtml}</div>
+                <div class="ov-letter-pillars">${pillarsHtml}</div>
+            `;
+        }
+    })();
+
+    (function renderGlobalLedgerPanel() {
+        if (!letterPanelLedger) return;
+        const txs = (typeof ALL_TRANSACTIONS !== 'undefined' && Array.isArray(ALL_TRANSACTIONS)) ? ALL_TRANSACTIONS : [];
+        if (txs.length === 0) {
+            letterPanelLedger.innerHTML = '<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>No transactions recorded in ledger.js yet.</p>';
+            return;
+        }
+        const totalDeposits = txs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
+        const totalBuys = txs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
+        const rowsHtml = [...txs].reverse().map(t => {
+            const badgeCls = t.type === 'buy' ? 'is-buy' : (t.type === 'deposit' ? 'is-deposit' : (t.type === 'sell' ? 'is-sell' : ''));
+            const shStr = t.shares > 0 ? t.shares.toLocaleString('en-US', { maximumFractionDigits: 4 }) : '&mdash;';
+            return `
+                <tr>
+                    <td class="font-mono">${escapeHtml(t.date)}</td>
+                    <td><span class="ov-tx-badge ${badgeCls}">${escapeHtml(t.rawType)}</span></td>
+                    <td class="font-mono">${escapeHtml(t.ticker)}</td>
+                    <td class="is-num font-mono">${fmtMoney(t.amount)}</td>
+                    <td class="is-num font-mono">${shStr}</td>
+                    <td>${escapeHtml(t.note || '—')}</td>
+                </tr>
+            `;
+        }).join('');
+        letterPanelLedger.innerHTML = `
+            <div class="ov-letter-date">Append-Only Event Ledger &middot; ${txs.length} Entries</div>
+            <h2 class="ov-letter-title font-display">Full Capital &amp; Trade History</h2>
+            <div class="ov-gov-grid" style="margin-bottom:14px;">
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Cumulative Deposits</span>
+                    <span class="ov-gov-v font-mono">${fmtMoney(totalDeposits)}</span>
+                    <span class="ov-gov-note">Total cash transferred in</span>
+                </div>
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Total Deployed</span>
+                    <span class="ov-gov-v font-mono">${fmtMoney(totalBuys)}</span>
+                    <span class="ov-gov-note">Gross capital invested</span>
+                </div>
+            </div>
+            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Yearly Summary</h3>
+            <table class="ov-ledger-table" style="margin-top:0;margin-bottom:18px;">
+                <thead>
+                    <tr>
+                        <th>Year</th>
+                        <th class="is-num">Deposits</th>
+                        <th class="is-num">Deployed</th>
+                        <th class="is-num">Dividends</th>
+                        <th class="is-num">Year-End NAV</th>
+                        <th class="is-num">Annual TWR</th>
+                    </tr>
+                </thead>
+                <tbody>${(() => {
+                    const yearsSet = new Set();
+                    txs.forEach(t => yearsSet.add(t.date.slice(0, 4)));
+                    if (typeof FULL_DATA !== 'undefined') FULL_DATA.forEach(d => yearsSet.add(String(d.year)));
+                    const years = Array.from(yearsSet).filter(y => y.length === 4).sort().reverse();
+                    const nowTs = simNow();
+                    const dataStart = (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0) ? FULL_DATA[0].timestamp : 0;
+                    return years.map(yrStr => {
+                        const yNum = parseInt(yrStr, 10);
+                        const yTxs = txs.filter(t => t.date.startsWith(yrStr));
+                        const yDep = yTxs.filter(t => t.type === 'deposit').reduce((s, t) => s + t.amount, 0);
+                        const yBuy = yTxs.filter(t => t.type === 'buy').reduce((s, t) => s + t.amount, 0);
+                        const yDiv = yTxs.filter(t => t.type === 'dividend').reduce((s, t) => s + t.amount, 0);
+                        const yStart = Math.max(dataStart, new Date(yNum, 0, 1).getTime());
+                        const yEnd = Math.min(nowTs, new Date(yNum + 1, 0, 1).getTime());
+                        let navStr = '&mdash;', twrStr = '&mdash;', twrCls = '';
+                        if (typeof FULL_DATA !== 'undefined' && FULL_DATA.length > 0 && yEnd > yStart) {
+                            const endVal = getTargetPriceAt(yEnd);
+                            const yrRet = getDepositAdjustedReturn(yStart, yEnd);
+                            const pct = yrRet.twr * 100;
+                            navStr = fmtMoney(endVal);
+                            twrStr = `${pct >= 0 ? '+' : ''}${pct.toFixed(2)}%`;
+                            twrCls = pct >= 0 ? 'ov-ret-pos' : 'ov-ret-neg';
+                        }
+                        return `<tr>
+                            <td class="font-mono">${escapeHtml(yrStr)}</td>
+                            <td class="is-num font-mono">${fmtMoney(yDep)}</td>
+                            <td class="is-num font-mono">${fmtMoney(yBuy)}</td>
+                            <td class="is-num font-mono">${fmtMoney(yDiv)}</td>
+                            <td class="is-num font-mono">${navStr}</td>
+                            <td class="is-num font-mono ${twrCls}">${twrStr}</td>
+                        </tr>`;
+                    }).join('');
+                })()}</tbody>
+            </table>
+            <h3 style="font-size:12px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-muted);margin:14px 0 6px;">Chronological Transactions</h3>
+            <table class="ov-ledger-table" style="margin-top:0;">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Type</th>
+                        <th>Asset</th>
+                        <th class="is-num">Amount (${escapeHtml(cfg.currency)})</th>
+                        <th class="is-num">Shares</th>
+                        <th>Note</th>
+                    </tr>
+                </thead>
+                <tbody>${rowsHtml}</tbody>
+            </table>
+        `;
+    })();
+
+    const traceDrawer = document.getElementById('ov-trace-drawer');
+    const traceBackdrop = document.getElementById('ov-trace-backdrop');
+    const traceClose = document.getElementById('ov-trace-close');
+    const traceBody = document.getElementById('ov-trace-body');
+
+    function closeTraceDrawer() {
+        if (!traceDrawer || !traceBackdrop) return;
+        traceDrawer.classList.remove('open');
+        traceBackdrop.classList.remove('open');
+        traceDrawer.setAttribute('aria-hidden', 'true');
+    }
+    if (traceClose) traceClose.addEventListener('click', closeTraceDrawer);
+    if (traceBackdrop) traceBackdrop.addEventListener('click', closeTraceDrawer);
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && traceDrawer && traceDrawer.classList.contains('open')) {
+            closeTraceDrawer();
+        }
+    });
+
+    window.__openAssetTraceDrawer = function(row) {
+        if (!traceDrawer || !traceBackdrop || !traceBody || !row) return;
+        const avgStr = (row.avgCost !== null && isFinite(row.avgCost)) ? fmtMoney(row.avgCost) : '&mdash;';
+        const sharesStr = row.shares > 0 ? row.shares.toLocaleString('en-US', { maximumFractionDigits: 4 }) : '&mdash;';
+        const retStr = (row.returnPct !== null && isFinite(row.returnPct))
+            ? `${row.returnPct >= 0 ? '+' : ''}${row.returnPct.toFixed(2)}%`
+            : '&mdash;';
+        const pnlStr = row.costBasis > 0
+            ? `${row.pnl >= 0 ? '+' : '-'}${fmtMoney(Math.abs(row.pnl))}`
+            : '&mdash;';
+        const txsHtml = (row.txs || []).map(t => {
+            const unitPx = (t.shares > 0 && t.amount > 0) ? fmtMoney(t.amount / t.shares) : '&mdash;';
+            const sh = t.shares > 0 ? t.shares.toLocaleString('en-US', { maximumFractionDigits: 4 }) : '&mdash;';
+            const badgeCls = t.type === 'buy' ? 'is-buy' : (t.type === 'sell' ? 'is-sell' : '');
+            return `
+                <tr>
+                    <td class="font-mono">${escapeHtml(t.date)}</td>
+                    <td><span class="ov-tx-badge ${badgeCls}">${escapeHtml(t.rawType)}</span></td>
+                    <td class="is-num font-mono">${sh}</td>
+                    <td class="is-num font-mono">${fmtMoney(t.amount)}</td>
+                    <td class="is-num font-mono">${unitPx}</td>
+                    <td>${escapeHtml(t.note || '—')}</td>
+                </tr>
+            `;
+        }).join('');
+
+        traceBody.innerHTML = `
+            <div class="ov-letter-date">${escapeHtml(row.sector)} &middot; ${escapeHtml(row.country)}</div>
+            <h2 class="ov-letter-title font-display" id="ov-trace-title">${escapeHtml(row.name)}</h2>
+            <div class="ov-gov-grid" style="margin-bottom:16px;">
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Current Value</span>
+                    <span class="ov-gov-v font-mono">${fmtMoney(row.value)}</span>
+                    <span class="ov-gov-note">${Number(row.weightPct).toFixed(2)}% of portfolio</span>
+                </div>
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Cumulative Cost</span>
+                    <span class="ov-gov-v font-mono">${fmtMoney(row.costBasis)}</span>
+                    <span class="ov-gov-note">${row.buyCount} buys since ${escapeHtml(row.firstBuyDate || '—')}</span>
+                </div>
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Avg Cost / Share</span>
+                    <span class="ov-gov-v font-mono">${avgStr}</span>
+                    <span class="ov-gov-note">${sharesStr} shares held</span>
+                </div>
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Unrealized Return</span>
+                    <span class="ov-gov-v font-mono ${row.pnl >= 0 ? 'ov-ret-pos' : 'ov-ret-neg'}">${retStr}</span>
+                    <span class="ov-gov-note">${pnlStr}</span>
+                </div>
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Holding Age</span>
+                    <span class="ov-gov-v font-mono">${(() => {
+                        if (!row.firstBuyDate) return '&mdash;';
+                        const parts = row.firstBuyDate.split('-').map(Number);
+                        const startMs = new Date(parts[0], (parts[1] || 1) - 1, parts[2] || 1).getTime();
+                        const days = Math.max(0, Math.floor((simNow() - startMs) / 86400000));
+                        return days >= 365 ? `${(days / 365.25).toFixed(2)} yrs` : `${days} days`;
+                    })()}</span>
+                    <span class="ov-gov-note">First bought ${escapeHtml(row.firstBuyDate || '—')}</span>
+                </div>
+                <div class="ov-gov-item">
+                    <span class="ov-gov-k">Dividends / YoC</span>
+                    <span class="ov-gov-v font-mono">${fmtMoney(row.dividends || 0)}</span>
+                    <span class="ov-gov-note">${row.costBasis > 0 ? ((row.dividends || 0) / row.costBasis * 100).toFixed(2) : '0.00'}% Yield on Cost</span>
+                </div>
+            </div>
+            <table class="ov-ledger-table">
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>Type</th>
+                        <th class="is-num">Shares</th>
+                        <th class="is-num">Amount</th>
+                        <th class="is-num">Unit Price</th>
+                        <th>Note</th>
+                    </tr>
+                </thead>
+                <tbody>${txsHtml}</tbody>
+            </table>
+        `;
+        traceDrawer.classList.add('open');
+        traceBackdrop.classList.add('open');
+        traceDrawer.setAttribute('aria-hidden', 'false');
+    };
+    let activeLetterTab = 'letter';
+
+    function setLetterTab(tabName, updateHash) {
+        activeLetterTab = (tabName === 'governance' || tabName === 'ledger') ? tabName : 'letter';
+        if (letterTabs) {
+            letterTabs.querySelectorAll('.ov-letter-tab[data-letter-tab]').forEach(t => {
+                const active = t.getAttribute('data-letter-tab') === activeLetterTab;
+                t.classList.toggle('is-active', active);
+                t.setAttribute('aria-selected', active ? 'true' : 'false');
+            });
+        }
+        if (letterPanelLetter) letterPanelLetter.hidden = (activeLetterTab !== 'letter');
+        if (letterPanelGov) letterPanelGov.hidden = (activeLetterTab !== 'governance');
+        if (letterPanelLedger) letterPanelLedger.hidden = (activeLetterTab !== 'ledger');
+        if (updateHash && letterDrawer && letterDrawer.classList.contains('open')) {
+            setRouteHash(activeLetterTab === 'governance' ? '#/letter/governance' : '#/letter');
+        }
+    }
+    if (letterTabs) {
+        letterTabs.querySelectorAll('.ov-letter-tab[data-letter-tab]').forEach(tab => {
+            tab.addEventListener('click', () => setLetterTab(tab.getAttribute('data-letter-tab'), true));
+        });
+    }
+
+    // ---------------------------------------------------------------------
+    // Feature 6 (New): Shareable Hash Routing & Browser Back/Forward Support
+    // Routes: #/ (overview), #/nav, #/equities, #/fixed_income, #/real_estate, #/infrastructure, #/letter, #/letter/governance
+    // ---------------------------------------------------------------------
+    let isApplyingRoute = false;
+    function setRouteHash(targetHash) {
+        if (isApplyingRoute) return;
+        if (window.location.hash !== targetHash) {
+            window.location.hash = targetHash;
+        }
+    }
+
+    // Navigation triggers with hash routing
+    if (detailBackBtn) {
+        detailBackBtn.addEventListener('click', () => {
+            closeAssetDetail();
+            setRouteHash('#/');
+        });
+    }
+    if (letterBtn) {
+        letterBtn.addEventListener('click', () => {
+            openLetterDrawer();
+            setRouteHash(activeLetterTab === 'governance' ? '#/letter/governance' : '#/letter');
+        });
+    }
+    const handleCloseLetter = () => {
+        closeLetterDrawer();
+        if (window.location.hash.startsWith('#/letter')) setRouteHash('#/');
+    };
+    if (letterClose) letterClose.addEventListener('click', handleCloseLetter);
+    if (letterBackdrop) letterBackdrop.addEventListener('click', handleCloseLetter);
+    if (brandHome) {
+        brandHome.addEventListener('click', () => {
+            closeLetterDrawer();
+            closeAssetDetail();
+            setRouteHash('#/');
+        });
+    }
+
+    const VALID_ASSET_IDS = new Set((cfg.assetClasses || []).map(a => a.id));
+
+    function applyHashRoute() {
+        isApplyingRoute = true;
+        try {
+            const raw = (window.location.hash || '').replace(/^#\/?/, '').toLowerCase();
+            if (VALID_ASSET_IDS.has(raw)) {
+                closeLetterDrawer();
+                if (activeAssetId !== raw || (detailView && detailView.hidden)) {
+                    openAssetDetail(raw);
+                    if (detailDisplayMode === 'treemap') renderTreemap();
+                }
+            } else if (raw === 'letter' || raw === 'letter/governance') {
+                if (detailView && !detailView.hidden) closeAssetDetail();
+                setLetterTab(raw === 'letter/governance' ? 'governance' : 'letter', false);
+                openLetterDrawer();
+            } else {
+                closeLetterDrawer();
+                if (detailView && !detailView.hidden) closeAssetDetail();
+            }
+        } finally {
+            isApplyingRoute = false;
+        }
+    }
+
+    window.addEventListener('hashchange', applyHashRoute);
+    if (window.location.hash && window.location.hash !== '#/') {
+        applyHashRoute();
+    }
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+            if (letterDrawer && letterDrawer.classList.contains('open')) {
+                closeLetterDrawer();
+                if (window.location.hash.startsWith('#/letter')) setRouteHash('#/');
+
+            } else if (detailView && !detailView.hidden) {
+                closeAssetDetail();
+                setRouteHash('#/');
+            }
+        }
+    });
+})();
+</script>
+<script>
+/* ===== Spliced existing pages (Capital Activity / Monthly Report /
+   Financial Statements / Cash & Purchases) on the base layout ===== */
+(function(){
+  const kind = window.__HOME_KIND || 'total';
+  const eye = document.getElementById('ov-eyebrow-text');
+  if (eye) eye.textContent = kind==='short' ? 'SHORT-TERM INVESTMENT'
+    : kind==='long' ? 'LONG-TERM INVESTMENT' : 'TOTAL MARKET VALUE';
+  const HASH = {total:'#/', short:'#/short-term', long:'#/long-term'};
+  document.querySelectorAll('[data-home]').forEach(b=>{
+    if (b.dataset.home===kind) b.classList.add('is-active');
+    b.addEventListener('click',()=>{
+      const target = HASH[b.dataset.home];
+      if (b.dataset.home===kind) { location.hash = target; return; }
+      location.hash = target; location.reload();
+    });
+  });
+  const SUB = {
+    short:[['Capital Activity','#/short-term/daily-log'],['Monthly Report','#/short-term/monthly-report'],['Financial Statements','#/short-term/financial-statements']],
+    long:[['Equity Holdings','#/equities'],['Cash & Purchases','#/long-term/cash-and-purchases'],['Financial Statements','#/long-term/financial-statements']]
+  };
+  if (kind!=='total') {
+    const ov = document.getElementById('ov-overview-view');
+    const row = document.createElement('div');
+    row.className = 'ov-mini-toggle'; row.style.marginBottom = '18px';
+    row.innerHTML = SUB[kind].map(([l,h])=>`<button type="button" class="ov-mini-toggle-btn" data-go="${h}">${l}</button>`).join('<span class="ov-mini-sep"></span>');
+    ov.insertBefore(row, ov.firstChild);
+    row.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{ location.hash=b.dataset.go; }));
+  }
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const fmt=v=>(+v||0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+  const mo=v=>'$'+fmt(v), sg=v=>((+v||0)<0?'-$':'+$')+fmt(Math.abs(+v||0));
+  const sh=v=>(+v||0).toLocaleString('en-US',{maximumFractionDigits:4});
+  const cls=v=>(+v||0)>=0?'ov-ret-pos':'ov-ret-neg';
+  let cache=null;
+  const load=()=>cache||(cache=Promise.all(['daily-log','monthly-reports','cash-and-purchases','long-term-valuations','prices']
+    .map(n=>fetch('data/'+n+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]).catch(()=>[])))
+    .then(([daily,monthly,cash,vals,prices])=>({daily,monthly,cash,vals,prices})));
+  const tbl=(head,rows)=>`<div class="ov-table-wrap"><table class="ov-holdings-table"><thead><tr>${
+    head.map(h=>h[0]==='!'?`<th class="is-num">${h.slice(1)}</th>`:`<th>${h}</th>`).join('')
+    }</tr></thead><tbody>${rows}</tbody></table></div>`;
+  const PAGES={
+    '#/short-term/daily-log':['short','SHORT-TERM INVESTMENT','Capital Activity',S=>
+      tbl(['Date','Trade','!P&amp;L','!Closing Balance'],
+        [...S.daily].sort((a,b)=>String(b.date).localeCompare(String(a.date)))
+        .flatMap(r=>(r.trades&&r.trades.length?r.trades:[{symbol:'Initial funding',pnl:r.closingBalance}])
+          .map((t,i,a)=>`<tr><td>${esc(r.date)} ${esc(t.time||'')}</td><td>${esc(t.symbol)} ${esc(t.period||'')}</td>
+            <td class="is-num ${cls(t.pnl)}">${sg(t.pnl)}</td>
+            <td class="is-num">${mo(r.closingBalance-a.slice(i+1).reduce((s,x)=>s+(+x.pnl||0),0))}</td></tr>`)).join('')
+        ||'<tr><td colspan="4">No records yet.</td></tr>')],
+    '#/short-term/monthly-report':['short','SHORT-TERM INVESTMENT','Monthly Report',S=>
+      tbl(['','!USD'],[...S.monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(r=>
+        `<tr><td><strong>${esc(r.title||r.date)}</strong></td><td class="is-num"></td></tr>
+         <tr><td>Beginning Principal</td><td class="is-num">${mo(r.beginningPrincipal)}</td></tr>
+         <tr><td>Monthly P&amp;L</td><td class="is-num ${cls(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
+         ${r.beginningPrincipal>0?`<tr><td>Net Return</td><td class="is-num ${cls(r.monthlyPnl)}">${(r.monthlyPnl>=0?'+':'')+(r.monthlyPnl/r.beginningPrincipal*100).toFixed(2)}%</td></tr>`:''}
+         <tr><td>Transferred to Long-Term</td><td class="is-num ov-ret-neg">-${mo(r.transferredToLongTerm)}</td></tr>
+         <tr><td><strong>Retained Principal</strong></td><td class="is-num"><strong>${mo(r.retainedPrincipal)}</strong></td></tr>`).join(''))],
+    '#/short-term/financial-statements':['short','SHORT-TERM INVESTMENT','Financial Statements',S=>
+      tbl(['','!USD'],[...S.monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date))).map(r=>
+        `<tr><td><strong>${esc(r.title||r.date)} — Statement of Income</strong></td><td class="is-num"></td></tr>
+         <tr><td>Realized Trading Gains / (Losses)</td><td class="is-num ${cls(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
+         <tr><td><strong>Statement of Changes in Equity</strong></td><td class="is-num"></td></tr>
+         <tr><td>Beginning Principal</td><td class="is-num">${mo(r.beginningPrincipal)}</td></tr>
+         <tr><td>Add: Net Profit / (Loss)</td><td class="is-num ${cls(r.monthlyPnl)}">${sg(r.monthlyPnl)}</td></tr>
+         <tr><td>Less: Transferred to Long-Term</td><td class="is-num ov-ret-neg">-${mo(r.transferredToLongTerm)}</td></tr>
+         <tr><td><strong>Ending Principal (Retained)</strong></td><td class="is-num"><strong>${mo(r.retainedPrincipal)}</strong></td></tr>`).join(''))],
+    '#/long-term/cash-and-purchases':['long','LONG-TERM INVESTMENT','Cash &amp; Purchases',S=>{
+      let bal=0;const j=[];
+      for(const r of [...S.cash].sort((a,b)=>String(a.date).localeCompare(String(b.date)))){
+        if(+r.cashInflow){bal+=+r.cashInflow;
+          j.push(`<tr><td>${esc(r.date)}</td><td>Cash Inflow</td><td class="is-num"></td><td class="is-num"></td><td class="is-num">${sg(r.cashInflow)}</td><td class="is-num">${mo(bal)}</td></tr>`);}
+        for(const i of r.items||[]){if(!+i.amount&&!+i.shares)continue;bal-=+i.amount||0;
+          j.push(`<tr><td>${esc(r.date)}</td><td>${esc(i.ticker||i.asset)}</td><td class="is-num">${sh(i.shares)}</td>
+            <td class="is-num">${+i.shares>0?mo(i.amount/i.shares):'—'}</td><td class="is-num">${sg(-i.amount)}</td><td class="is-num">${mo(bal)}</td></tr>`);}
+      }
+      return tbl(['Date','Description','!Shares','!Price','!Amount','!Balance'],j.reverse().join('')); }],
+    '#/long-term/financial-statements':['long','LONG-TERM INVESTMENT','Financial Statements',S=>{
+      let inflow=0,bought=0;const shares={};
+      for(const r of S.cash){inflow+=+r.cashInflow||0;
+        for(const i of r.items||[]){shares[i.ticker]=(shares[i.ticker]||0)+(+i.shares||0);bought+=+i.amount||0;}}
+      const cash=inflow-bought;
+      const total=cash+Object.entries(shares).reduce((s,[t,q])=>s+q*(+S.prices[t]||0),0);
+      const un=total-cash-bought;
+      return tbl(['','!USD'],
+        `<tr><td><strong>Balance Sheet — Assets</strong></td><td class="is-num"></td></tr>
+         <tr><td>Cash and Cash Equivalents</td><td class="is-num">${mo(cash)}</td></tr>
+         <tr><td>Investments, at Cost</td><td class="is-num">${mo(bought)}</td></tr>
+         <tr><td>Unrealized Appreciation / (Depreciation)</td><td class="is-num ${cls(un)}">${sg(un)}</td></tr>
+         <tr><td><strong>Total Assets</strong></td><td class="is-num"><strong>${mo(total)}</strong></td></tr>
+         <tr><td><strong>Liabilities and Equity</strong></td><td class="is-num"></td></tr>
+         <tr><td>Total Liabilities</td><td class="is-num">${mo(0)}</td></tr>
+         <tr><td>Capital Contributions (Cumulative)</td><td class="is-num">${mo(inflow)}</td></tr>
+         <tr><td>Retained Earnings / Unrealized Gain</td><td class="is-num ${cls(total-inflow)}">${sg(total-inflow)}</td></tr>
+         <tr><td><strong>Total Liabilities and Equity</strong></td><td class="is-num"><strong>${mo(total)}</strong></td></tr>
+         <tr><td><strong>Statement of Income</strong></td><td class="is-num"></td></tr>
+         <tr><td>Dividends and Interest</td><td class="is-num">${mo(0)}</td></tr>
+         <tr><td>Realized Gains / (Losses)</td><td class="is-num">${mo(0)}</td></tr>
+         <tr><td>Unrealized Gains / (Losses)</td><td class="is-num ${cls(un)}">${sg(un)}</td></tr>`); }]
+  };
+  const view=document.getElementById('splice-view');
+  document.getElementById('splice-back').addEventListener('click',()=>{
+    const p=PAGES[location.hash];location.hash=p?HASH[p[0]]:'#/';
+    if(p&&p[0]!==kind)location.reload();
+  });
+  function apply(){
+    const p=PAGES[location.hash];
+    const top=document.querySelector('.top-screen');
+    if(!p){view.hidden=true;const c=document.querySelector('.ov-container');if(c)c.style.display='';return;}
+    load().then(S=>{
+      if(!PAGES[location.hash])return;
+      const cont=document.querySelector('.ov-container');if(cont)cont.style.display='none';
+      document.getElementById('ov-detail-view').hidden=true;
+      if(top)top.classList.add('is-detail-open');
+      document.getElementById('splice-eyebrow').textContent=p[1];
+      document.getElementById('splice-title').innerHTML=p[2];
+      document.getElementById('splice-nav').innerHTML=SUB[p[0]]
+        .map(([l,h])=>`<button type="button" class="ov-mini-toggle-btn${h===location.hash?' is-active':''}" data-go="${h}">${l}</button>`)
+        .join('<span class="ov-mini-sep"></span>');
+      document.querySelectorAll('#splice-nav [data-go]').forEach(b=>
+        b.addEventListener('click',()=>{location.hash=b.dataset.go;}));
+      document.getElementById('splice-body').innerHTML=p[3](S);
+      view.hidden=false;window.scrollTo(0,0);
+    });
+  }
+  addEventListener('hashchange',()=>{
+    const h=location.hash;
+    const want=h==='#/short-term'?'short':h==='#/long-term'?'long':(h==='#/'||h===''?'total':null);
+    if(want&&want!==kind){location.reload();return;}
+    apply();
+  });
+  apply();
+})();
+</script>
+</body>
+
+</html>
