@@ -2947,7 +2947,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     (function renderLedger(){
         const letterPanelLedger=document.getElementById('ov-letter-panel-ledger');
         if (!letterPanelLedger) return;
-        const txs = (typeof ALL_TRANSACTIONS !== 'undefined' && Array.isArray(ALL_TRANSACTIONS)) ? ALL_TRANSACTIONS : [];
+        const txs = []; // ledger records cleared by owner; framework kept
         if (txs.length === 0) {
             letterPanelLedger.innerHTML = '<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>No transactions recorded in ledger.js yet.</p>';
             return;
