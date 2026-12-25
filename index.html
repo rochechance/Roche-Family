@@ -2761,16 +2761,9 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                 overviewView.style.flexDirection = 'column';
                 overviewView.style.height = (window.innerHeight - hh) + 'px';
                 const wrap = document.querySelector('.ov-chart-stage-wrap');
-                if (wrap) { wrap.style.flex = '1'; wrap.style.minHeight = '0'; wrap.style.height = 'auto';
-                    wrap.style.display = 'flex'; wrap.style.alignItems = 'center'; }
+                if (wrap) { wrap.style.flex = '1'; wrap.style.minHeight = '0'; wrap.style.height = 'auto'; }
                 const stage = document.getElementById('chart-stage');
-                if (stage) { // fixed aspect ratio, never stretched
-                    stage.style.width = '100%';
-                    stage.style.aspectRatio = '16 / 7';
-                    stage.style.maxHeight = '100%';
-                    stage.style.height = 'auto';
-                    stage.style.flex = 'none';
-                }
+                if (stage) { stage.style.height = '100%'; stage.style.flex = '1'; }
                 if (typeof resize === 'function') resize();
             };
             fitFirstScreen();
@@ -3407,9 +3400,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
 (function(){
   const kind = window.__HOME_KIND || 'total';
   const eye = document.getElementById('ov-eyebrow-text');
-  if (eye) eye.textContent = kind==='short' ? 'SHORT-TERM INVESTMENT'
-    : kind==='long' ? '' : 'TOTAL MARKET VALUE';
-  if (kind==='long' && eye) eye.style.display='none';
+  if (eye) eye.style.display='none';
   const HASH = {total:'#/', short:'#/short-term', long:'#/long-term'};
   document.querySelectorAll('[data-home]').forEach(b=>{
     if (b.dataset.home===kind) b.classList.add('is-active');
