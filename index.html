@@ -86,8 +86,8 @@
         .top-screen {
             position: relative;
             width: 100%;
-            height: calc(100vh - 44px);
-            height: calc(100dvh - 44px);
+            height: 100vh;
+            height: 100dvh;
             display: flex;
             flex-direction: column;
             background: var(--bg);
@@ -95,8 +95,8 @@
         }
         .top-screen.is-detail-open {
             height: auto;
-            min-height: calc(100vh - 44px);
-            min-height: calc(100dvh - 44px);
+            min-height: 100vh;
+            min-height: 100dvh;
             overflow: visible;
         }
 
@@ -441,8 +441,8 @@
         @media (max-width: 1080px) {
             .top-screen {
                 height: auto;
-                min-height: calc(100vh - 44px);
-                min-height: calc(100dvh - 44px);
+                min-height: 100vh;
+                min-height: 100dvh;
                 overflow: visible;
             }
         }
@@ -1024,10 +1024,6 @@
 </section>
 </div>
 
-<!-- Footer -->
-<footer class="z50">
-    <span>&copy; <span id="footer-year">2026</span> <span class="accent">Chance Roche &amp; Family</span>. All rights reserved.</span>
-</footer>
 
 
 <div class="ov-drawer-backdrop" id="ov-letter-backdrop"></div>
@@ -2619,8 +2615,8 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             const nav = detailView.querySelector('.ov-detail-nav');
             if (nav) { nav.style.justifyContent = 'flex-end'; nav.style.margin = '24px 0 14px'; }
             if (treemapWrapEl) { treemapWrapEl.style.borderTop = 'none'; treemapWrapEl.style.paddingTop = '0';
-                treemapWrapEl.style.height = 'calc(100dvh - 130px)'; treemapWrapEl.style.minHeight = '420px'; }
-            if (tableWrapEl) { tableWrapEl.style.borderTop = 'none'; tableWrapEl.style.minHeight = 'calc(100dvh - 130px)'; }
+                treemapWrapEl.style.height = 'calc(100dvh - 86px)'; treemapWrapEl.style.minHeight = '420px'; }
+            if (tableWrapEl) { tableWrapEl.style.borderTop = 'none'; tableWrapEl.style.minHeight = 'calc(100dvh - 86px)'; }
             if (typeof resize === 'function') setTimeout(resize, 50);
             detailView.style.position = 'static';
             const dh = detailView.querySelector('.ov-detail-header');
