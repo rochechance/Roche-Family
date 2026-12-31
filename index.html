@@ -1080,7 +1080,7 @@ document.addEventListener('keydown', e => {
 
 // Currency & Real-Time Clock Defaults (CNY)
 const CURRENCY_CODE = (typeof PORTFOLIO_CURRENCY !== 'undefined' && PORTFOLIO_CURRENCY) ? PORTFOLIO_CURRENCY : 'CNY';
-const CURRENCY_SYMBOL = CURRENCY_CODE === 'CNY' || CURRENCY_CODE === 'JPY' ? '¥' : '$';
+const CURRENCY_SYMBOL = CURRENCY_CODE === 'IRR' ? '' : (CURRENCY_CODE === 'CNY' || CURRENCY_CODE === 'JPY' ? '¥' : '$');
 if (typeof simNow !== 'function') {
     // Simulated clock: starts at __FUTURE_NOW (2076-12-21) and then
     // advances in real time, so the ticker interpolates into the
@@ -2878,8 +2878,8 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
                 rows.push([r.date,'Transfer Short-Term → Long-Term',-(r.transferredToLongTerm||0)]);
                 rows.push([r.date,'Short-Term — Monthly profit',+(r.monthlyPnl||0)]);
             }
-            rows.push(['2026-12-21','Capital — Long-Term initial funding',100000000]);
-            rows.push(['2026-12-21','Capital — Short-Term initial funding',100000000]);
+            rows.push(['2026-12-21','Capital — Long-Term initial funding',147500000]);
+            rows.push(['2026-12-21','Capital — Short-Term initial funding',147500000]);
             el.innerHTML='<div class="ov-letter-date">Event Ledger</div>'
                 +'<h2 class="ov-letter-title font-display">Transaction History</h2>'
                 +'<table class="ov-ledger-table"><thead><tr><th>Date</th><th>Entry</th><th class="is-num">Amount</th></tr></thead><tbody>'
