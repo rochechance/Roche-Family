@@ -2859,7 +2859,39 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
 
     (function renderLedger(){
         const el=document.getElementById('ov-letter-panel-ledger'); if(!el)return;
-        el.innerHTML='<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>No transactions recorded in ledger.js yet.</p>';
+        el.innerHTML='<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>Loading…</p>';
+        const esc=v=>String(v??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+        const money=v=>(v<0?'-$':'+$')+Math.abs(v).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+        // Parent-company ledger across the two subsidiaries, one
+        // entry per line, no categories: short-term monthly profit,
+        // transfer to long-term, long-term receives it, long-term
+        // purchases. Built from the same simulated monthly data the
+        // subpages use, newest first.
+        Promise.all([
+            fetch('data/monthly-reports.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[]),
+            fetch('data/cash-and-purchases.json',{cache:'no-cache'}).then(r=>r.ok?r.json():[])
+        ]).then(([monthly,cash])=>{
+            const buysByDate={};
+            for(const r of cash) buysByDate[r.date]=(r.items||[]).filter(i=>+i.amount>0);
+            const rows=[];
+            const months=[...monthly].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+            for(const r of months){
+                for(const i of [...(buysByDate[r.date]||[])].reverse())
+                    rows.push([r.date,`Long-Term — Buy ${i.ticker}`,-(+i.amount||0)]);
+                rows.push([r.date,'Long-Term — Received from Short-Term',+(r.transferredToLongTerm||0)]);
+                rows.push([r.date,'Transfer Short-Term → Long-Term',-(r.transferredToLongTerm||0)]);
+                rows.push([r.date,'Short-Term — Monthly profit',+(r.monthlyPnl||0)]);
+            }
+            rows.push(['2026-12-21','Capital — Long-Term initial funding',100000000]);
+            rows.push(['2026-12-21','Capital — Short-Term initial funding',100000000]);
+            el.innerHTML='<div class="ov-letter-date">Event Ledger</div>'
+                +'<h2 class="ov-letter-title font-display">Transaction History</h2>'
+                +'<table class="ov-ledger-table"><thead><tr><th>Date</th><th>Entry</th><th class="is-num">Amount</th></tr></thead><tbody>'
+                +rows.map(([d,label,amt])=>`<tr><td>${esc(d)}</td><td>${esc(label)}</td><td class="is-num ${amt>=0?'ov-ret-pos':'ov-ret-neg'}">${money(amt)}</td></tr>`).join('')
+                +'</tbody></table>';
+        }).catch(()=>{
+            el.innerHTML='<div class="ov-letter-date">Event Ledger</div><h2 class="ov-letter-title font-display">Transaction History</h2><p>Ledger data failed to load.</p>';
+        });
     })();
     const traceDrawer = document.getElementById('ov-trace-drawer');
     const traceBackdrop = document.getElementById('ov-trace-backdrop');
@@ -3075,7 +3107,7 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
       if(stage){stage.style.height='100%';stage.style.flex='1';}
       if(typeof resize==='function')resize();};
     fit();addEventListener('resize',fit);
-    row.style.cssText='display:flex;justify-content:flex-end;gap:14px;margin:24px 0 14px;min-height:calc(100dvh - 80px);align-items:flex-start';
+    row.style.cssText='display:flex;justify-content:flex-end;gap:14px;margin:24px 0 14px;align-items:flex-start';
     const top=document.querySelector('.top-screen');
     if(top){top.style.height='auto';top.style.overflow='visible';top.after(row);}else ov.after(row);
     row.style.padding='0 24px';
@@ -3133,16 +3165,22 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
       let inflow=0,bought=0;const shares={};
       for(const r of S.cash){inflow+=+r.cashInflow||0;
         for(const i of r.items||[]){shares[i.ticker]=(shares[i.ticker]||0)+(+i.shares||0);bought+=+i.amount||0;}}
-      const hs=(typeof PORTFOLIO_HOLDINGS!=='undefined'?PORTFOLIO_HOLDINGS:[]);
-      const cashH=hs.find(h=>/Cash/.test(h.name||''));
-      const cash=cashH?+cashH.value:inflow-bought;
-      const inv=hs.filter(h=>h!==cashH).reduce((a,h)=>a+(+h.value||0),0);
+      // Holdings values come from LATEST_VALUATION (same source as
+      // the long-term homepage treemap/table), cost from purchases.
+      const vals={};
+      if(typeof LATEST_VALUATION==='string')
+        for(const line of LATEST_VALUATION.trim().split('\n')){
+          const p=line.split(',').map(x=>x.trim()); vals[p[0]]=+p[1]||0;
+        }
+      const cash=vals.CASH||0;
+      const inv=Object.entries(vals).filter(([t])=>t!=='CASH')
+        .reduce((a,[,v])=>a+v,0);
       const total=cash+inv;
-      const un=total-cash-(hs.filter(h=>h!==cashH).reduce((a,h)=>a+(+h.cost||0),0)||bought);
+      const un=inv-bought;
       return tbl(['','!USD'],
         `<tr><td><strong>Balance Sheet — Assets</strong></td><td class="is-num"></td></tr>
          <tr><td>Cash and Cash Equivalents</td><td class="is-num">${mo(cash)}</td></tr>
-         <tr><td>Investments, at Cost</td><td class="is-num">${mo(hs.filter(h=>h!==cashH).reduce((a,h)=>a+(+h.cost||0),0)||bought)}</td></tr>
+         <tr><td>Investments, at Cost</td><td class="is-num">${mo(bought)}</td></tr>
          <tr><td>Unrealized Appreciation / (Depreciation)</td><td class="is-num ${cls(un)}">${sg(un)}</td></tr>
          <tr><td><strong>Total Assets</strong></td><td class="is-num"><strong>${mo(total)}</strong></td></tr>
          <tr><td><strong>Liabilities and Equity</strong></td><td class="is-num"></td></tr>
@@ -3164,8 +3202,18 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
     const p=PAGES[location.hash];
     const top=document.querySelector('.top-screen');
     const row2=document.getElementById('short-second-screen');
-    if(!p){view.hidden=true;const c=document.querySelector('.ov-container');if(c)c.style.display='';
-      if(row2)row2.style.display='flex';if(top)top.classList.remove('is-detail-open');return;}
+    if(!p){view.hidden=true;
+      // Long-term holdings live embedded under the chart with the
+      // top screen expanded (is-detail-open). Removing that class
+      // here re-clips the second screen on wide viewports, so only
+      // reset when the embedded detail view is not open.
+      const detail=document.getElementById('ov-detail-view');
+      const embeddedOpen=kind==='long'&&detail&&!detail.hidden;
+      const c=document.querySelector('.ov-container');
+      if(c&&!embeddedOpen)c.style.display='';
+      if(row2)row2.style.display='flex';
+      if(top&&!embeddedOpen)top.classList.remove('is-detail-open');
+      return;}
     if(row2)row2.style.display='none';
     load().then(S=>{
       if(!PAGES[location.hash])return;
