@@ -1086,7 +1086,15 @@ document.addEventListener('keydown', e => {
 const CURRENCY_CODE = (typeof PORTFOLIO_CURRENCY !== 'undefined' && PORTFOLIO_CURRENCY) ? PORTFOLIO_CURRENCY : 'CNY';
 const CURRENCY_SYMBOL = CURRENCY_CODE === 'CNY' || CURRENCY_CODE === 'JPY' ? '¥' : '$';
 if (typeof simNow !== 'function') {
-    window.simNow = function() { return window.__FUTURE_NOW || Date.now(); };
+    // Simulated clock: starts at __FUTURE_NOW (2076-12-21) and then
+    // advances in real time, so the ticker interpolates into the
+    // filled-in runway data after that date instead of freezing on
+    // the last point.
+    window.simNow = function() {
+        if (!window.__FUTURE_NOW) return Date.now();
+        const anchor = window.__REAL_ANCHOR || Date.now();
+        return window.__FUTURE_NOW + Math.max(0, Date.now() - anchor);
+    };
 }
 
 
@@ -1503,10 +1511,11 @@ function getAutoSpanBounds(now) {
         return { start: now - 86400000, end: now };
     }
     const start = FULL_DATA[0].timestamp;
-    const lastDataTs = FULL_DATA[FULL_DATA.length - 1].timestamp;
-    let end = Math.max(now, lastDataTs);
+    // Chart ends at simulated now; filled-in runway data after now
+    // is for the ticker to move into, not shown ahead of time.
+    let end = now;
     if (end <= start) {
-        end = lastDataTs > start ? lastDataTs : start + 86400000;
+        end = start + 86400000;
     }
     return { start, end };
 }
@@ -2211,7 +2220,10 @@ function buildAutoCandles(nowTs) {
     const barSigma = Math.max(0.00006, (effectiveLogMove * 0.42) / Math.sqrt(count));
     activeBarSigma = barSigma;
 
-    const seedKey = `${Math.floor(start / 86400000)}_${FULL_DATA.length}_${Math.round(startVal)}_v2`;
+    // Seed on points up to simulated epoch, not runway length, so
+    // extending the runway does not redraw the existing curve shape.
+    const seedPoints = FULL_DATA.filter(d => d.timestamp <= (window.__FUTURE_NOW || end)).length;
+    const seedKey = `${Math.floor(start / 86400000)}_${seedPoints}_${Math.round(startVal)}_v2`;
     const { bridge, volProfile } = getNormalizedBridge(seedKey);
     const microRng = createSeededRng((Math.floor(start / 86400000) ^ 0x9E3779B9) >>> 0);
 
@@ -2805,8 +2817,9 @@ if (footerYearEl) footerYearEl.textContent = String(new Date().getFullYear());
             const startTs = FULL_DATA[0].timestamp;
             const totalPrincipal = getCumulativePrincipalAt(nowTs);
             const gainAbs = liveTotal - totalPrincipal;
-            // Deposit-adjusted TWR over the (simulated) 10-year history
-            const gainPct = getDepositAdjustedReturn(startTs, FULL_DATA[FULL_DATA.length - 1].timestamp).twr * 100;
+            // Deposit-adjusted TWR from inception to simulated now
+            // (runway data after now must not leak into the KPI).
+            const gainPct = getDepositAdjustedReturn(startTs, nowTs).twr * 100;
             if (kpiIncPct) {
                 kpiIncPct.textContent = `${gainPct >= 0 ? '+' : ''}${gainPct.toFixed(2)}%`;
                 kpiIncPct.classList.toggle('is-pos', gainPct >= 0);
